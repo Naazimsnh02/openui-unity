@@ -90,7 +90,7 @@ namespace OpenUI.Lang.Tests
 
         public static List<string> Run(string caseDir, Library library)
         {
-            var program = File.ReadAllText(Path.Combine(caseDir, "input.oui"), Encoding.UTF8);
+            var program = File.ReadAllText(Path.Combine(caseDir, "input.oui"), Encoding.UTF8).Replace("\r\n", "\n");
             var spec = (OuiObject)Json.Parse(File.ReadAllText(Path.Combine(caseDir, "interactions.json"), Encoding.UTF8));
             return Run(program, spec, library);
         }

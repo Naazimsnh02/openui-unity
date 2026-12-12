@@ -16,7 +16,8 @@ namespace OpenUI.Lang.Tests
     {
         public static string PromptsDir => Path.Combine(GoldenTests.RequireRoot(), "prompts");
 
-        private static string Read(string path) => File.ReadAllText(path, new UTF8Encoding(false));
+        // Normalized: a git-URL install on Windows with core.autocrlf=true can check text out as CRLF.
+        private static string Read(string path) => File.ReadAllText(path, new UTF8Encoding(false)).Replace("\r\n", "\n");
 
         private static string ResourcesDir => Path.GetDirectoryName(Fixtures.StandardSpecPath);
 

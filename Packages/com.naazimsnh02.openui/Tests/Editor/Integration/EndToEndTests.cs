@@ -514,7 +514,7 @@ count = TextContent(""Count: "" + @Count(tickets.rows))
         public void InteractionFixturePassesThroughTheRealComponents(string caseName)
         {
             var caseDir = Path.Combine(FixturesDir, caseName);
-            var program = File.ReadAllText(Path.Combine(caseDir, "input.oui"));
+            var program = File.ReadAllText(Path.Combine(caseDir, "input.oui")).Replace("\r\n", "\n");
             var spec = (OuiObject)Json.Parse(File.ReadAllText(Path.Combine(caseDir, "interactions.json")));
             var library = FixtureLibrary();
             var registry = StandardLibrary.CreateRegistry();

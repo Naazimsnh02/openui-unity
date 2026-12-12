@@ -326,7 +326,7 @@ namespace OpenUI.Lang.Tests
         {
             var files = new Dictionary<string, string>();
             foreach (var f in Directory.GetFiles(caseDir))
-                files[Path.GetFileName(f)] = File.ReadAllText(f, Encoding.UTF8);
+                files[Path.GetFileName(f)] = File.ReadAllText(f, Encoding.UTF8).Replace("\r\n", "\n");
             return files;
         }
 

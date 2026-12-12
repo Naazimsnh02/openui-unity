@@ -60,7 +60,7 @@ namespace OpenUI.Editor.Net
             var total = new StreamUsage();
             try
             {
-                var systemPrompt = File.ReadAllText(Path.GetFullPath(SystemPromptPath), Encoding.UTF8);
+                var systemPrompt = File.ReadAllText(Path.GetFullPath(SystemPromptPath), Encoding.UTF8).Replace("\r\n", "\n");
                 var outDir = Path.Combine(OpenUISecrets.ProjectRoot, OutputDirectory);
                 Directory.CreateDirectory(outDir);
 

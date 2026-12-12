@@ -53,7 +53,7 @@ namespace OpenUI.UIToolkit.Tests
             for (var dir = new DirectoryInfo(Directory.GetCurrentDirectory()); dir != null; dir = dir.Parent)
             {
                 var path = Path.Combine(dir.FullName, "tests-data", "golden", "prompts", file);
-                if (File.Exists(path)) return File.ReadAllText(path, new UTF8Encoding(false));
+                if (File.Exists(path)) return File.ReadAllText(path, new UTF8Encoding(false)).Replace("\r\n", "\n");
             }
             Assert.Ignore("tests-data/golden/prompts not found (dev-only).");
             return null;

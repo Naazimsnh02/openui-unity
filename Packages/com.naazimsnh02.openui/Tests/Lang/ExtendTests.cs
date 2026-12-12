@@ -10,7 +10,8 @@ namespace OpenUI.Lang.Tests
     [TestFixture]
     public class ExtendTests
     {
-        private static string Read(string path) => File.ReadAllText(path, new UTF8Encoding(false));
+        // Normalized: a git-URL install on Windows with core.autocrlf=true can check text out as CRLF.
+        private static string Read(string path) => File.ReadAllText(path, new UTF8Encoding(false)).Replace("\r\n", "\n");
 
         private static OuiObject GoldenSpec() =>
             (OuiObject)Json.Parse(Read(Path.Combine(PromptParityTests.PromptsDir, "extended.spec.json")));
