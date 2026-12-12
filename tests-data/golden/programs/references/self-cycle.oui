@@ -1,0 +1,2 @@
+root = Stack([x])
+x = Stack([x, TextContent("inner")])

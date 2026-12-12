@@ -1,0 +1,11 @@
+// CompositeCardBlock: grid and carousel layouts, responsive, shared action, numeric and string gap.
+root = Stack([header, grid, carouselHeader, carousel])
+header = InlineHeader("Recommended laptops", "Based on your budget of $1,500")
+grid = CompositeCardBlock([l1, l2], "grid", true, @ToAssistant("Compare these two laptops"), "m")
+l1 = CompositeCardItem("mba-15", IconText(Icon("laptop", "devices"), "neutral", "m", "MacBook Air 15\"", "M3 · 16 GB · 512 GB", true), [Text("text", "18-hour battery, fanless, 1.51 kg"), TagBlock(["Best seller", "Free shipping"], "sm")], {price: BoldText("number", "$1,499"), button: Button("Add to cart", @ToAssistant("Add MacBook Air 15 to cart"), "primary")})
+l2 = CompositeCardItem("xps-14", IconText(Icon("laptop", "devices"), "neutral", "m", "Dell XPS 14", "Core Ultra 7 · 16 GB · 1 TB", true), [Text("text", "OLED 3.2K display, 1.68 kg"), TagBlock(["New", "Ships in 2 days"], "sm")], {price: BoldText("number", "$1,399"), button: Button("Add to cart", @ToAssistant("Add Dell XPS 14 to cart"), "primary")})
+carouselHeader = InlineHeader("Accessories")
+carousel = CompositeCardBlock([a1, a2, a3], "carousel", false, null, 12)
+a1 = CompositeCardItem("mouse", Text("text", "MX Master 3S", "Logitech"), [MetricIndicatorInline("4.8 ★", "9,214 reviews")], {price: MetricIndicatorWithStrikethrough("$79.99", "Holiday deal", "$99.99", {direction: "down", value: 20})})
+a2 = CompositeCardItem("hub", Text("text", "USB-C Hub 7-in-1", "Anker"), [MetricIndicatorInline("4.6 ★", "21,880 reviews")], {price: MetricIndicatorWithStrikethrough("$35.99", "Holiday deal", "$49.99", {direction: "down", value: 28})})
+a3 = CompositeCardItem("sleeve", Text("text", "Laptop Sleeve 15\"", "Bellroy"), [MetricIndicatorInline("4.7 ★", "1,302 reviews")], {price: MetricIndicatorWithStrikethrough("$69.00", "Price drop", "$79.00", {direction: "down", value: 13})})

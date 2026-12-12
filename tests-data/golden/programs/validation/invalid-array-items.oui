@@ -1,0 +1,1 @@
+root = Stack([BarChart(["Q1", "Q2", 3], [Series("Rev", [1, "two", 3, null])]), TagBlock(["ok", 7, null, "fine"])])

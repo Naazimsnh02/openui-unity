@@ -1,0 +1,35 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        "a string child",
+        42,
+        {
+          "k": 1
+        },
+        {
+          "type": "TextContent",
+          "props": {
+            "text": "real child"
+          }
+        },
+        [
+          {
+            "type": "TextContent",
+            "props": {
+              "text": "nested list"
+            }
+          }
+        ],
+        true
+      ]
+    }
+  },
+  "errors": [],
+  "errorObjects": [],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": false,
+  "state": {}
+}

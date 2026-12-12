@@ -1,0 +1,8 @@
+// TextContent: all five sizes, plain text and inline markdown.
+root = Stack([t1, t2, t3, t4, t5, t6])
+t1 = TextContent("Bitcoin closes the year above $93,000", "large-heavy")
+t2 = TextContent("BTC/USD finished 31 Dec 2024 at $93,429, up 121% year over year.", "large")
+t3 = TextContent("Spot ETF inflows totalled **$35.2B** in 2024, led by *IBIT* with $37.3B.")
+t4 = TextContent("Market data", "small-heavy")
+t5 = TextContent("Prices from Coinbase, 00:00 UTC close. Not investment advice.", "small")
+t6 = TextContent("Volatility (30d): 48.6%", "default")

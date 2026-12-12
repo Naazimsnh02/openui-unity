@@ -1,0 +1,33 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "TextContent",
+          "props": {
+            "text": "Line one\nLine two\t\"quoted\" é中"
+          }
+        },
+        {
+          "type": "TextContent",
+          "props": {
+            "text": "single 'quoted' and \\ backslash"
+          }
+        },
+        {
+          "type": "TextContent",
+          "props": {
+            "text": "emoji 😀 and unicode ü"
+          }
+        }
+      ]
+    }
+  },
+  "errors": [],
+  "errorObjects": [],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": false,
+  "state": {}
+}

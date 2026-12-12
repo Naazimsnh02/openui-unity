@@ -1,0 +1,8 @@
+// TextCallout: every variant, and the optional title and description.
+root = Stack([neutral, info, warning, success, danger, bare])
+neutral = TextCallout("neutral", "Tip", "Press / to search across all 1,284 SKUs.")
+info = TextCallout("info", "Restock arriving", "Container MSCU 7741203 docks in Hamburg on 23 Dec.")
+warning = TextCallout("warning", "Low stock", "Only 18 units of SKU HX-220 left at the Leeds warehouse.")
+success = TextCallout("success", "Order shipped", "PO-55120 left Shenzhen on 14 Dec 2024.")
+danger = TextCallout("danger", "Recall notice", "Batch B-0921 of the travel kettle must be pulled from shelves.")
+bare = TextCallout(null, null, "Inventory counts are updated hourly.")

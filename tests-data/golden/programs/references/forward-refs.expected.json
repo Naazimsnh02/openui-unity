@@ -1,0 +1,59 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "CardHeader",
+          "props": {
+            "title": "Revenue",
+            "subtitle": "FY2024"
+          }
+        },
+        {
+          "type": "BarChart",
+          "props": {
+            "labels": [
+              "Jan",
+              "Feb",
+              "Mar"
+            ],
+            "series": [
+              {
+                "type": "Series",
+                "props": {
+                  "category": "North America",
+                  "values": [
+                    120,
+                    135,
+                    150
+                  ]
+                }
+              },
+              {
+                "type": "Series",
+                "props": {
+                  "category": "EMEA",
+                  "values": [
+                    80,
+                    95,
+                    110
+                  ]
+                }
+              }
+            ],
+            "variant": "grouped",
+            "xLabel": "Month",
+            "yLabel": "Revenue ($k)"
+          }
+        }
+      ]
+    }
+  },
+  "errors": [],
+  "errorObjects": [],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": false,
+  "state": {}
+}

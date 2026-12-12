@@ -1,0 +1,14 @@
+{
+  "name": "OpenUI.Samples.Tests",
+  "rootNamespace": "OpenUI.Samples.Tests",
+  "references": [
+    "OpenUI.Lang", "OpenUI.UIToolkit", "OpenUI.Components", "OpenUI.Net",
+    "OpenUI.Samples.ChatDemo", "OpenUI.Samples.ComponentGallery", "OpenUI.Samples.CustomComponent", "OpenUI.Samples.WorldSpaceTerminal",
+    "UnityEngine.TestRunner", "UnityEditor.TestRunner"
+  ],
+  "includePlatforms": ["Editor"],
+  "overrideReferences": true,
+  "precompiledReferences": ["nunit.framework.dll"],
+  "defineConstraints": ["UNITY_INCLUDE_TESTS"],
+  "autoReferenced": false
+}

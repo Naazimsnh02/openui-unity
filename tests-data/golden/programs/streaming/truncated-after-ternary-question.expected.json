@@ -1,0 +1,23 @@
+{
+  "root": null,
+  "errors": [
+    {
+      "code": "no-root",
+      "statementId": "root"
+    }
+  ],
+  "errorObjects": [
+    {
+      "source": "parser",
+      "code": "no-root",
+      "statementId": "root",
+      "component": "Stack"
+    }
+  ],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": false,
+  "state": {
+    "$on": true
+  }
+}

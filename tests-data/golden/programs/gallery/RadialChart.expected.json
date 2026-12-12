@@ -1,0 +1,51 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "TextContent",
+          "props": {
+            "text": "Fitness rings · Tuesday 17 Dec",
+            "size": "large-heavy"
+          }
+        },
+        {
+          "type": "Card",
+          "props": {
+            "children": [
+              {
+                "type": "CardHeader",
+                "props": {
+                  "title": "Goal completion (%)",
+                  "subtitle": "Move 620/700 kcal · Exercise 42/30 min · Stand 9/12 h"
+                }
+              },
+              {
+                "type": "RadialChart",
+                "props": {
+                  "labels": [
+                    "Move",
+                    "Exercise",
+                    "Stand"
+                  ],
+                  "values": [
+                    88.6,
+                    140,
+                    75
+                  ]
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "errors": [],
+  "errorObjects": [],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": false,
+  "state": {}
+}

@@ -1,0 +1,2 @@
+# Program goldens are compared byte for byte; this one tests CRLF input on purpose.
+programs/grammar/crlf-line-endings.oui -text

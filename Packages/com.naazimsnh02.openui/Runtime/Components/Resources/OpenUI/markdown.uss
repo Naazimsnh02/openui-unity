@@ -1,0 +1,213 @@
+/*
+ * MarkdownView and CodeView (shared by TextContent, MarkDownRenderer, Callout, Steps, CodeBlock).
+ *
+ * Local properties (not global tokens):
+ *   --oui-md-link, --oui-md-code-text, --oui-md-code-background: read from C# through
+ *     CustomStyleResolvedEvent and baked into rich text (links, inline code), which cannot use var().
+ *   --oui-code-background, --oui-code-foreground, --oui-code-border, --oui-code-muted: code
+ *     surfaces are dark in both themes (react-ui uses VS Code Dark+), so token colors stay readable.
+ */
+
+.oui-markdown {
+    --oui-md-link: var(--oui-color-accent);
+    --oui-md-code-text: var(--oui-color-foreground);
+    --oui-md-code-background: var(--oui-color-muted-strong);
+    flex-shrink: 0;
+    color: var(--oui-color-foreground);
+}
+
+.oui-markdown .unity-label {
+    margin: 0;
+    padding: 0;
+    white-space: normal;
+}
+
+.oui-markdown__p {
+    color: var(--oui-color-foreground);
+}
+
+/* Prefixed with .oui-markdown so they beat ".oui-markdown .unity-label { margin: 0 }" above. */
+.oui-markdown .oui-markdown__p,
+.oui-markdown .oui-markdown__list,
+.oui-markdown .oui-markdown__quote,
+.oui-markdown .oui-markdown__table,
+.oui-markdown .oui-markdown__code {
+    margin-top: var(--oui-space-3);
+}
+
+.oui-markdown .oui-markdown__h {
+    margin-top: var(--oui-space-5);
+    margin-bottom: var(--oui-space-1);
+    color: var(--oui-color-foreground);
+    -unity-font-style: bold;
+}
+
+.oui-markdown__h1 { font-size: var(--oui-font-size-2xl); }
+.oui-markdown__h2 { font-size: var(--oui-font-size-xl); }
+.oui-markdown__h3 { font-size: var(--oui-font-size-lg); }
+.oui-markdown__h4,
+.oui-markdown__h5,
+.oui-markdown__h6 { font-size: var(--oui-font-size-md); }
+
+.oui-markdown__hr {
+    height: var(--oui-border-width);
+    margin-top: var(--oui-space-5);
+    margin-bottom: var(--oui-space-2);
+    background-color: var(--oui-color-border);
+    flex-shrink: 0;
+}
+
+/* First block: no leading space (blocks only get margin-top). */
+.oui-markdown .oui-markdown__first {
+    margin-top: 0;
+}
+
+.oui-markdown__list {
+    flex-shrink: 0;
+}
+
+.oui-markdown .oui-markdown__li {
+    flex-direction: row;
+    margin-top: var(--oui-space-1);
+}
+
+.oui-markdown .oui-markdown__marker {
+    min-width: 18px;
+    margin-right: var(--oui-space-1-5);
+    color: var(--oui-color-muted-foreground);
+    -unity-text-align: upper-right;
+    flex-shrink: 0;
+}
+
+.oui-markdown .oui-markdown__list--ordered .oui-markdown__marker {
+    min-width: 22px;
+    -unity-font-style: normal;
+}
+
+.oui-markdown__li-body {
+    flex-grow: 1;
+    flex-shrink: 1;
+    min-width: 0;
+}
+
+.oui-markdown .oui-markdown__li-body .oui-markdown__list {
+    margin-top: 0;
+}
+
+.oui-markdown__quote {
+    padding: var(--oui-space-1) 0 var(--oui-space-1) var(--oui-space-4);
+    border-left-width: 3px;
+    border-color: var(--oui-color-border-strong);
+}
+
+.oui-markdown__quote .unity-label {
+    color: var(--oui-color-muted-foreground);
+    -unity-font-style: italic;
+}
+
+.oui-markdown__table {
+    flex-shrink: 0;
+    border-width: var(--oui-border-width);
+    border-color: var(--oui-color-border);
+    border-radius: var(--oui-radius-xl);
+    overflow: hidden;
+}
+
+.oui-markdown__tr {
+    flex-direction: row;
+    border-bottom-width: var(--oui-border-width);
+    border-color: var(--oui-color-border);
+}
+
+.oui-markdown__tr--last {
+    border-bottom-width: 0;
+}
+
+.oui-markdown__tr--head {
+    background-color: var(--oui-color-muted);
+}
+
+.oui-markdown__tr--even {
+    background-color: var(--oui-color-surface-raised);
+}
+
+.oui-markdown .oui-markdown__td {
+    flex-grow: 1;
+    flex-shrink: 1;
+    flex-basis: 0;
+    min-width: 64px;
+    padding: var(--oui-space-2) var(--oui-space-3);
+    font-size: var(--oui-font-size-sm);
+}
+
+.oui-markdown__tr--head .oui-markdown__td {
+    color: var(--oui-color-muted-foreground);
+    -unity-font-style: bold;
+}
+
+/* Code surfaces ----------------------------------------------------------------------------- */
+.oui-code {
+    --oui-code-background: #16161D;
+    --oui-code-foreground: #D4D4D4;
+    --oui-code-border: #2A2A33;
+    --oui-code-muted: #8B8B96;
+    flex-shrink: 0;
+    border-radius: var(--oui-radius-lg);
+    border-width: var(--oui-border-width);
+    border-color: var(--oui-code-border);
+    background-color: var(--oui-code-background);
+    overflow: hidden;
+}
+
+.oui-code__header {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding: var(--oui-space-1) var(--oui-space-1) var(--oui-space-1) var(--oui-space-3);
+    border-bottom-width: var(--oui-border-width);
+    border-color: var(--oui-code-border);
+}
+
+.oui-code .oui-code__language {
+    margin: 0;
+    padding: 0;
+    color: var(--oui-code-muted);
+    font-size: var(--oui-font-size-xs);
+    letter-spacing: var(--oui-letter-spacing-wide);
+}
+
+.oui-view .oui-code__copy {
+    min-height: 0;
+    height: 24px;
+    padding: 0 var(--oui-space-2);
+    border-width: 0;
+    border-radius: var(--oui-radius-sm);
+    background-color: rgba(0, 0, 0, 0);
+    color: var(--oui-code-muted);
+    font-size: var(--oui-font-size-xs);
+    -unity-font-style: normal;
+    -unity-text-align: middle-center;
+}
+
+.oui-view .oui-code__copy:hover {
+    background-color: rgba(255, 255, 255, 0.08);
+    color: var(--oui-code-foreground);
+}
+
+.oui-view .oui-code__copy--done {
+    color: var(--oui-color-success);
+}
+
+.oui-code__scroll .unity-scroll-view__content-container {
+    padding: var(--oui-space-3) var(--oui-space-4);
+}
+
+.oui-code .oui-code__text {
+    margin: 0;
+    padding: 0;
+    white-space: pre;
+    color: var(--oui-code-foreground);
+    font-size: var(--oui-font-size-sm);
+    -unity-font-style: normal;
+    -unity-font-definition: resource("OpenUI/fonts/JetBrainsMonoNL-Regular");
+}

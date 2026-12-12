@@ -1,0 +1,160 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "CardHeader",
+          "props": {
+            "title": "Order #A-30419",
+            "subtitle": "Placed 12 Dec 2024 · 3 items · $284.97"
+          }
+        },
+        {
+          "type": "Stack",
+          "props": {
+            "children": [
+              {
+                "type": "Tag",
+                "props": {
+                  "text": "Paid",
+                  "icon": {
+                    "type": "Icon",
+                    "props": {
+                      "name": "circle-check",
+                      "category": "status"
+                    }
+                  },
+                  "size": "md",
+                  "variant": "success"
+                }
+              },
+              {
+                "type": "Tag",
+                "props": {
+                  "text": "Shipped via UPS",
+                  "icon": {
+                    "type": "Icon",
+                    "props": {
+                      "name": "truck",
+                      "category": "shipping"
+                    }
+                  },
+                  "size": "md",
+                  "variant": "info"
+                }
+              },
+              {
+                "type": "Tag",
+                "props": {
+                  "text": "Fraud review",
+                  "icon": {
+                    "type": "Icon",
+                    "props": {
+                      "name": "shield-alert",
+                      "category": "security"
+                    }
+                  },
+                  "size": "md",
+                  "variant": "warning"
+                }
+              },
+              {
+                "type": "Tag",
+                "props": {
+                  "text": "1 item backordered",
+                  "size": "md",
+                  "variant": "danger"
+                }
+              },
+              {
+                "type": "Tag",
+                "props": {
+                  "text": "Gift wrap",
+                  "icon": {
+                    "type": "Icon",
+                    "props": {
+                      "name": "gift",
+                      "category": "shopping"
+                    }
+                  },
+                  "size": "md",
+                  "variant": "neutral"
+                }
+              }
+            ],
+            "direction": "row",
+            "gap": "s",
+            "align": "center",
+            "justify": "start",
+            "wrap": true
+          }
+        },
+        {
+          "type": "Stack",
+          "props": {
+            "children": [
+              {
+                "type": "Tag",
+                "props": {
+                  "text": "Small",
+                  "size": "sm",
+                  "variant": "neutral"
+                }
+              },
+              {
+                "type": "Tag",
+                "props": {
+                  "text": "Medium",
+                  "size": "md",
+                  "variant": "info"
+                }
+              },
+              {
+                "type": "Tag",
+                "props": {
+                  "text": "Large VIP",
+                  "icon": {
+                    "type": "Icon",
+                    "props": {
+                      "name": "crown",
+                      "category": "rewards"
+                    }
+                  },
+                  "size": "lg",
+                  "variant": "success"
+                }
+              }
+            ],
+            "direction": "row",
+            "gap": "s",
+            "align": "center"
+          }
+        },
+        {
+          "type": "Tag",
+          "props": {
+            "text": "Priority: high",
+            "icon": {
+              "type": "Icon",
+              "props": {
+                "name": "flag",
+                "category": "status"
+              }
+            },
+            "size": "sm",
+            "variant": "danger"
+          }
+        }
+      ]
+    }
+  },
+  "errors": [],
+  "errorObjects": [],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": false,
+  "state": {
+    "$priority": "high"
+  }
+}

@@ -1,0 +1,180 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "TextContent",
+          "props": {
+            "text": "Home energy · 18 Dec 2024",
+            "size": "large-heavy"
+          }
+        },
+        {
+          "type": "Card",
+          "props": {
+            "children": [
+              {
+                "type": "CardHeader",
+                "props": {
+                  "title": "Solar generation (kW)"
+                }
+              },
+              {
+                "type": "AreaChart",
+                "props": {
+                  "labels": [
+                    "06:00",
+                    "08:00",
+                    "10:00",
+                    "12:00",
+                    "14:00",
+                    "16:00",
+                    "18:00"
+                  ],
+                  "series": [
+                    {
+                      "type": "Series",
+                      "props": {
+                        "category": "PV output",
+                        "values": [
+                          0.1,
+                          1.2,
+                          3.4,
+                          4.6,
+                          3.9,
+                          1.5,
+                          0
+                        ]
+                      }
+                    }
+                  ],
+                  "variant": "natural",
+                  "xLabel": "Time",
+                  "yLabel": "kW",
+                  "height": 220
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "Card",
+          "props": {
+            "children": [
+              {
+                "type": "CardHeader",
+                "props": {
+                  "title": "Battery state of charge (%)"
+                }
+              },
+              {
+                "type": "AreaChart",
+                "props": {
+                  "labels": [
+                    "06:00",
+                    "08:00",
+                    "10:00",
+                    "12:00",
+                    "14:00",
+                    "16:00",
+                    "18:00"
+                  ],
+                  "series": [
+                    {
+                      "type": "Series",
+                      "props": {
+                        "category": "Battery",
+                        "values": [
+                          42,
+                          40,
+                          55,
+                          78,
+                          96,
+                          100,
+                          88
+                        ]
+                      }
+                    }
+                  ],
+                  "variant": "linear",
+                  "xLabel": "Time",
+                  "yLabel": "%"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "Card",
+          "props": {
+            "children": [
+              {
+                "type": "CardHeader",
+                "props": {
+                  "title": "Grid import vs export (kW)"
+                }
+              },
+              {
+                "type": "AreaChart",
+                "props": {
+                  "labels": [
+                    "06:00",
+                    "08:00",
+                    "10:00",
+                    "12:00",
+                    "14:00",
+                    "16:00",
+                    "18:00"
+                  ],
+                  "series": [
+                    {
+                      "type": "Series",
+                      "props": {
+                        "category": "Import",
+                        "values": [
+                          1.8,
+                          1.1,
+                          0,
+                          0,
+                          0,
+                          0.4,
+                          2.6
+                        ]
+                      }
+                    },
+                    {
+                      "type": "Series",
+                      "props": {
+                        "category": "Export",
+                        "values": [
+                          0,
+                          0,
+                          1.2,
+                          2.9,
+                          2.1,
+                          0,
+                          0
+                        ]
+                      }
+                    }
+                  ],
+                  "variant": "step",
+                  "xLabel": "Time",
+                  "yLabel": "kW",
+                  "height": 200
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "errors": [],
+  "errorObjects": [],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": false,
+  "state": {}
+}

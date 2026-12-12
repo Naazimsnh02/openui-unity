@@ -1,0 +1,1 @@
+root = Stack([TextContent(null), Callout(null, "T", "D"), Series(null, [1]), TextContent("survivor")])

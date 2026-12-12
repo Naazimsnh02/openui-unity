@@ -1,0 +1,72 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "BarChart",
+          "props": {
+            "labels": [
+              "Q1",
+              "Q2"
+            ],
+            "series": [
+              {
+                "type": "Series",
+                "props": {
+                  "category": "Rev",
+                  "values": [
+                    1,
+                    "two",
+                    3,
+                    null
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "TagBlock",
+          "props": {
+            "tags": [
+              "ok",
+              null,
+              "fine"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "errors": [
+    {
+      "code": "type-mismatch",
+      "statementId": "root"
+    },
+    {
+      "code": "type-mismatch",
+      "statementId": "root"
+    }
+  ],
+  "errorObjects": [
+    {
+      "source": "parser",
+      "code": "type-mismatch",
+      "statementId": "root",
+      "component": "BarChart",
+      "path": "/labels/2"
+    },
+    {
+      "source": "parser",
+      "code": "type-mismatch",
+      "statementId": "root",
+      "component": "TagBlock",
+      "path": "/tags/1"
+    }
+  ],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": false,
+  "state": {}
+}

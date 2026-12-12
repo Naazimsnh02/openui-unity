@@ -1,0 +1,3 @@
+user = Query("getUser", {id: 42}, {name: "Loading…", teamId: null})
+team = Query("getTeam", {id: user.teamId}, {name: "—", members: []}, 30)
+root = Stack([CardHeader(user.name, "Team " + team.name), TextContent(@Count(team.members) + " members")])

@@ -1,0 +1,205 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "InlineHeader",
+          "props": {
+            "heading": "Markets",
+            "description": "13 Dec 2024, 16:00 ET"
+          }
+        },
+        {
+          "type": "OverviewCardBlock",
+          "props": {
+            "items": [
+              {
+                "type": "OverviewCardItem",
+                "props": {
+                  "id": "btc",
+                  "top": {
+                    "type": "IconText",
+                    "props": {
+                      "icon": {
+                        "type": "Icon",
+                        "props": {
+                          "name": "bitcoin",
+                          "category": "finance"
+                        }
+                      },
+                      "iconVariant": "warning",
+                      "iconSize": "m",
+                      "title": "Bitcoin",
+                      "subtitle": "BTC",
+                      "bold": false,
+                      "layout": "horizontal"
+                    }
+                  },
+                  "bottom": {
+                    "type": "MetricIndicatorInline",
+                    "props": {
+                      "value": "$101,284",
+                      "subtext": "24h",
+                      "trend": {
+                        "direction": "up",
+                        "value": 2.6
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "type": "OverviewCardItem",
+                "props": {
+                  "id": "eth",
+                  "top": {
+                    "type": "IconText",
+                    "props": {
+                      "icon": {
+                        "type": "Icon",
+                        "props": {
+                          "name": "gem",
+                          "category": "finance"
+                        }
+                      },
+                      "iconVariant": "info",
+                      "iconSize": "m",
+                      "title": "Ethereum",
+                      "subtitle": "ETH",
+                      "bold": false,
+                      "layout": "horizontal"
+                    }
+                  },
+                  "bottom": {
+                    "type": "MetricIndicatorInline",
+                    "props": {
+                      "value": "$3,912",
+                      "subtext": "24h",
+                      "trend": {
+                        "direction": "down",
+                        "value": 1.4
+                      }
+                    }
+                  }
+                }
+              }
+            ],
+            "layout": "grid",
+            "responsive": true
+          }
+        },
+        {
+          "type": "OverviewCardBlock",
+          "props": {
+            "items": [
+              {
+                "type": "OverviewCardItem",
+                "props": {
+                  "id": "tsla",
+                  "top": {
+                    "type": "ImageText",
+                    "props": {
+                      "src": "https://images.unsplash.com/photo-1560958089-b8a1929cea89?w=96",
+                      "alt": "Electric car",
+                      "title": "Tesla",
+                      "subtitle": "NASDAQ: TSLA",
+                      "bold": false,
+                      "layout": "horizontal"
+                    }
+                  },
+                  "bottom": {
+                    "type": "MetricIndicatorInline",
+                    "props": {
+                      "value": "$436.23",
+                      "subtext": "today",
+                      "trend": {
+                        "direction": "up",
+                        "value": 4.1
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "type": "OverviewCardItem",
+                "props": {
+                  "id": "nvda",
+                  "top": {
+                    "type": "ImageText",
+                    "props": {
+                      "src": "https://images.unsplash.com/photo-1591799264318-7e6ef8ddb7ea?w=96",
+                      "alt": "GPU board",
+                      "title": "NVIDIA",
+                      "subtitle": "NASDAQ: NVDA",
+                      "bold": false,
+                      "layout": "horizontal"
+                    }
+                  },
+                  "bottom": {
+                    "type": "MetricIndicatorInline",
+                    "props": {
+                      "value": "$134.25",
+                      "subtext": "today",
+                      "trend": {
+                        "direction": "down",
+                        "value": 2.2
+                      }
+                    }
+                  }
+                }
+              }
+            ],
+            "layout": "grid",
+            "responsive": true
+          }
+        },
+        {
+          "type": "OverviewCardBlock",
+          "props": {
+            "items": [
+              {
+                "type": "OverviewCardItem",
+                "props": {
+                  "top": {
+                    "type": "Text",
+                    "props": {
+                      "variant": "text",
+                      "value": "Market status",
+                      "subtext": "NYSE",
+                      "subtextVariant": "text",
+                      "size": "sm"
+                    }
+                  }
+                }
+              },
+              {
+                "type": "OverviewCardItem",
+                "props": {
+                  "top": {
+                    "type": "Text",
+                    "props": {
+                      "variant": "text",
+                      "value": "Next open",
+                      "subtext": "Mon 9:30 ET",
+                      "subtextVariant": "text",
+                      "size": "sm"
+                    }
+                  }
+                }
+              }
+            ],
+            "layout": "grid",
+            "responsive": true
+          }
+        }
+      ]
+    }
+  },
+  "errors": [],
+  "errorObjects": [],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": false,
+  "state": {}
+}

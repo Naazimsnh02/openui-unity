@@ -1,0 +1,6 @@
+$count = 0
+$title = "Untitled"
+root = Stack([Buttons([inc, reset, both])])
+inc = Button("Add one", @Set($count, $count + 1))
+reset = Button("Reset", @Reset($count, $title), "secondary")
+both = Button("Rename and notify", Action([@Set($title, "Q4 report " + $count), @ToAssistant("Renamed", {count: $count})]), "tertiary")

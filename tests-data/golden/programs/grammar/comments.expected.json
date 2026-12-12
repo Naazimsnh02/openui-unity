@@ -1,0 +1,27 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "TextContent",
+          "props": {
+            "text": "not // a comment inside a string"
+          }
+        },
+        {
+          "type": "TextContent",
+          "props": {
+            "text": "nor # this one"
+          }
+        }
+      ]
+    }
+  },
+  "errors": [],
+  "errorObjects": [],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": false,
+  "state": {}
+}

@@ -1,0 +1,8 @@
+{
+  "name": "OpenUI.Demo",
+  "rootNamespace": "OpenUI.Demo",
+  "references": [
+    "OpenUI.Samples.ChatDemo", "OpenUI.Samples.ComponentGallery", "OpenUI.Samples.CustomComponent", "OpenUI.Samples.WorldSpaceTerminal"
+  ],
+  "autoReferenced": false
+}

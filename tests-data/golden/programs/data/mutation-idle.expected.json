@@ -1,0 +1,47 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "TextContent",
+          "props": {
+            "text": "Status: idle"
+          }
+        },
+        null,
+        {
+          "type": "Button",
+          "props": {
+            "label": "Create",
+            "action": {
+              "actions": [
+                {
+                  "action": "Run",
+                  "args": [
+                    "save"
+                  ]
+                },
+                {
+                  "action": "Reset",
+                  "args": [
+                    "$title"
+                  ]
+                }
+              ]
+            },
+            "variant": "primary"
+          }
+        }
+      ]
+    }
+  },
+  "errors": [],
+  "errorObjects": [],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": false,
+  "state": {
+    "$title": ""
+  }
+}

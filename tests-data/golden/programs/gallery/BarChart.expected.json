@@ -1,0 +1,155 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "TextContent",
+          "props": {
+            "text": "Acme SaaS · revenue by plan, 2024",
+            "size": "large-heavy"
+          }
+        },
+        {
+          "type": "Card",
+          "props": {
+            "children": [
+              {
+                "type": "CardHeader",
+                "props": {
+                  "title": "Quarterly revenue ($k)",
+                  "subtitle": "Grouped by plan"
+                }
+              },
+              {
+                "type": "BarChart",
+                "props": {
+                  "labels": [
+                    "Q1",
+                    "Q2",
+                    "Q3",
+                    "Q4"
+                  ],
+                  "series": [
+                    {
+                      "type": "Series",
+                      "props": {
+                        "category": "Starter",
+                        "values": [
+                          182,
+                          196,
+                          214,
+                          231
+                        ]
+                      }
+                    },
+                    {
+                      "type": "Series",
+                      "props": {
+                        "category": "Pro",
+                        "values": [
+                          540,
+                          588,
+                          642,
+                          705
+                        ]
+                      }
+                    },
+                    {
+                      "type": "Series",
+                      "props": {
+                        "category": "Enterprise",
+                        "values": [
+                          1210,
+                          1325,
+                          1388,
+                          1542
+                        ]
+                      }
+                    }
+                  ],
+                  "variant": "grouped",
+                  "xLabel": "Quarter",
+                  "yLabel": "Revenue ($k)",
+                  "height": 280
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "Card",
+          "props": {
+            "children": [
+              {
+                "type": "CardHeader",
+                "props": {
+                  "title": "Same data, stacked"
+                }
+              },
+              {
+                "type": "BarChart",
+                "props": {
+                  "labels": [
+                    "Q1",
+                    "Q2",
+                    "Q3",
+                    "Q4"
+                  ],
+                  "series": [
+                    {
+                      "type": "Series",
+                      "props": {
+                        "category": "Starter",
+                        "values": [
+                          182,
+                          196,
+                          214,
+                          231
+                        ]
+                      }
+                    },
+                    {
+                      "type": "Series",
+                      "props": {
+                        "category": "Pro",
+                        "values": [
+                          540,
+                          588,
+                          642,
+                          705
+                        ]
+                      }
+                    },
+                    {
+                      "type": "Series",
+                      "props": {
+                        "category": "Enterprise",
+                        "values": [
+                          1210,
+                          1325,
+                          1388,
+                          1542
+                        ]
+                      }
+                    }
+                  ],
+                  "variant": "stacked",
+                  "xLabel": "Quarter",
+                  "yLabel": "Revenue ($k)",
+                  "height": 240
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "errors": [],
+  "errorObjects": [],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": false,
+  "state": {}
+}

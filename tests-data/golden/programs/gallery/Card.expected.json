@@ -1,0 +1,230 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "Card",
+          "props": {
+            "children": [
+              {
+                "type": "CardHeader",
+                "props": {
+                  "title": "Fleet status · 18 Dec 2024",
+                  "subtitle": "Rotterdam depot"
+                }
+              },
+              {
+                "type": "TextContent",
+                "props": {
+                  "text": "142 of 150 trucks on the road; 8 in scheduled maintenance."
+                }
+              }
+            ],
+            "variant": "card",
+            "direction": "column",
+            "gap": "m",
+            "align": "stretch",
+            "justify": "start"
+          }
+        },
+        {
+          "type": "Card",
+          "props": {
+            "children": [
+              {
+                "type": "Card",
+                "props": {
+                  "children": [
+                    {
+                      "type": "TextContent",
+                      "props": {
+                        "text": "On-time",
+                        "size": "small"
+                      }
+                    },
+                    {
+                      "type": "TextContent",
+                      "props": {
+                        "text": "96.2%",
+                        "size": "large-heavy"
+                      }
+                    }
+                  ],
+                  "variant": "clear",
+                  "direction": "column",
+                  "gap": "xs",
+                  "align": "start",
+                  "justify": "center"
+                }
+              },
+              {
+                "type": "Card",
+                "props": {
+                  "children": [
+                    {
+                      "type": "TextContent",
+                      "props": {
+                        "text": "Avg. load",
+                        "size": "small"
+                      }
+                    },
+                    {
+                      "type": "TextContent",
+                      "props": {
+                        "text": "18.4 t",
+                        "size": "large-heavy"
+                      }
+                    }
+                  ],
+                  "variant": "clear",
+                  "direction": "column",
+                  "gap": "none",
+                  "align": "end",
+                  "justify": "end"
+                }
+              },
+              {
+                "type": "Card",
+                "props": {
+                  "children": [
+                    {
+                      "type": "TextContent",
+                      "props": {
+                        "text": "Fuel",
+                        "size": "small"
+                      }
+                    },
+                    {
+                      "type": "TextContent",
+                      "props": {
+                        "text": "31.7 L/100km",
+                        "size": "large-heavy"
+                      }
+                    }
+                  ],
+                  "variant": "clear",
+                  "direction": "column",
+                  "gap": "s",
+                  "align": "baseline",
+                  "justify": "around"
+                }
+              },
+              {
+                "type": "Card",
+                "props": {
+                  "children": [
+                    {
+                      "type": "TextContent",
+                      "props": {
+                        "text": "Incidents",
+                        "size": "small"
+                      }
+                    },
+                    {
+                      "type": "TextContent",
+                      "props": {
+                        "text": "2",
+                        "size": "large-heavy"
+                      }
+                    }
+                  ],
+                  "variant": "clear",
+                  "direction": "column",
+                  "gap": "xl",
+                  "align": "stretch",
+                  "justify": "evenly"
+                }
+              }
+            ],
+            "variant": "sunk",
+            "direction": "row",
+            "gap": "l",
+            "align": "center",
+            "justify": "between",
+            "wrap": true
+          }
+        },
+        {
+          "type": "Card",
+          "props": {
+            "children": [
+              {
+                "type": "Image",
+                "props": {
+                  "alt": "Route map Rotterdam–Antwerp",
+                  "src": "https://images.unsplash.com/photo-1524661135-423995f22d0b?w=800"
+                }
+              },
+              {
+                "type": "Stack",
+                "props": {
+                  "children": [
+                    {
+                      "type": "TextContent",
+                      "props": {
+                        "text": "Route NL-BE-07"
+                      }
+                    },
+                    {
+                      "type": "TextContent",
+                      "props": {
+                        "text": "Rotterdam → Antwerp · 101 km · 1 h 22 min",
+                        "size": "small"
+                      }
+                    }
+                  ]
+                }
+              }
+            ],
+            "variant": "card",
+            "direction": "row",
+            "gap": "2xl",
+            "align": "center",
+            "justify": "start",
+            "wrap": false
+          }
+        },
+        {
+          "type": "Card",
+          "props": {
+            "children": [
+              {
+                "type": "TextContent",
+                "props": {
+                  "text": "Driver shift handover moved to 06:30 from 6 Jan 2025."
+                }
+              }
+            ],
+            "variant": "clear"
+          }
+        },
+        {
+          "type": "Card",
+          "props": {
+            "children": [
+              {
+                "type": "TextContent",
+                "props": {
+                  "text": "No open alerts",
+                  "size": "small-heavy"
+                }
+              }
+            ],
+            "variant": "sunk",
+            "direction": "column",
+            "gap": "m",
+            "align": "center",
+            "justify": "center"
+          }
+        }
+      ]
+    }
+  },
+  "errors": [],
+  "errorObjects": [],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": false,
+  "state": {}
+}

@@ -1,0 +1,1 @@
+root = Stack([Button("Skip action", null, "primary", null, "small"), TextCallout(null, null, "Only a description"), CardHeader(null, "Only subtitle")])

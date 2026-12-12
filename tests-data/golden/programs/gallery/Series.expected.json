@@ -1,0 +1,119 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "TextContent",
+          "props": {
+            "text": "Coffee exports by origin (thousand 60-kg bags)",
+            "size": "large-heavy"
+          }
+        },
+        {
+          "type": "BarChart",
+          "props": {
+            "labels": [
+              "2020",
+              "2021",
+              "2022",
+              "2023",
+              "2024"
+            ],
+            "series": [
+              {
+                "type": "Series",
+                "props": {
+                  "category": "Brazil",
+                  "values": [
+                    44800,
+                    36900,
+                    39200,
+                    44600,
+                    41300
+                  ]
+                }
+              },
+              {
+                "type": "Series",
+                "props": {
+                  "category": "Vietnam",
+                  "values": [
+                    26600,
+                    25800,
+                    27100,
+                    26300,
+                    null
+                  ]
+                }
+              },
+              {
+                "type": "Series",
+                "props": {
+                  "category": "Colombia",
+                  "values": [
+                    12400,
+                    12100,
+                    11800,
+                    10900,
+                    12700
+                  ]
+                }
+              }
+            ],
+            "variant": "grouped",
+            "xLabel": "Crop year",
+            "yLabel": "Bags (k)"
+          }
+        },
+        {
+          "type": "LineChart",
+          "props": {
+            "labels": [
+              "2020",
+              "2021",
+              "2022",
+              "2023",
+              "2024"
+            ],
+            "series": [
+              {
+                "type": "Series",
+                "props": {
+                  "category": "Vietnam",
+                  "values": [
+                    26600,
+                    25800,
+                    27100,
+                    26300,
+                    null
+                  ]
+                }
+              },
+              {
+                "type": "Series",
+                "props": {
+                  "category": "Colombia",
+                  "values": [
+                    12400,
+                    12100,
+                    11800,
+                    10900,
+                    12700
+                  ]
+                }
+              }
+            ],
+            "variant": "linear"
+          }
+        }
+      ]
+    }
+  },
+  "errors": [],
+  "errorObjects": [],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": false,
+  "state": {}
+}

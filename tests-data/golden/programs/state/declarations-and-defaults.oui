@@ -1,0 +1,7 @@
+$name = "Ada Lovelace"
+$age = 36
+$tags = ["math", "poetry"]
+$prefs = {theme: "dark", compact: true}
+$nothing = null
+$expr = 10 * 1.5 + 1
+root = Stack([TextContent($name + " (" + $age + ")"), TagBlock($tags), TextContent("Theme: " + $prefs.theme), TextContent("" + $expr + $undeclared)])

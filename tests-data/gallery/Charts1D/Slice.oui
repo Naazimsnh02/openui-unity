@@ -1,0 +1,6 @@
+// Slice: category and value per slice, listed next to a PieChart of the same data.
+root = Stack([title, row])
+title = TextContent("Household budget · December 2024 (€3,420)", "large-heavy")
+row = Stack([chart, slices], "row", "l", "center")
+chart = PieChart(["Rent", "Groceries", "Transport", "Utilities", "Savings"], [1350, 620, 210, 290, 950], "donut")
+slices = Stack([Slice("Rent", 1350), Slice("Groceries", 620), Slice("Transport", 210), Slice("Utilities", 290), Slice("Savings", 950)], "column", "xs")

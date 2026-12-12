@@ -1,0 +1,30 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "Stack",
+          "props": {
+            "children": [
+              {
+                "type": "TextContent",
+                "props": {
+                  "text": "inner"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "errors": [],
+  "errorObjects": [],
+  "unresolved": [
+    "x"
+  ],
+  "orphans": [],
+  "incomplete": false,
+  "state": {}
+}

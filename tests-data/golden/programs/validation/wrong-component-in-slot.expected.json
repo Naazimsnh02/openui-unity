@@ -1,0 +1,56 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "Tabs",
+          "props": {
+            "items": [
+              {
+                "type": "TextContent",
+                "props": {
+                  "text": "not a TabItem"
+                }
+              },
+              {
+                "type": "TabItem",
+                "props": {
+                  "value": "ok",
+                  "trigger": "OK",
+                  "content": [
+                    {
+                      "type": "TextContent",
+                      "props": {
+                        "text": "fine"
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "Buttons",
+          "props": {
+            "buttons": [
+              {
+                "type": "Tag",
+                "props": {
+                  "text": "not a button"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "errors": [],
+  "errorObjects": [],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": false,
+  "state": {}
+}

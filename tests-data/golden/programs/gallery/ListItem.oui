@@ -1,0 +1,8 @@
+// ListItem: title only, subtitle, image, action label and single or multi-step actions, inside ListBlocks.
+root = Stack([header, listings, todo])
+header = CardHeader("Saved homes", "Austin, TX · 3 listings")
+listings = ListBlock([h1, h2, h3], "image")
+h1 = ListItem("2104 Travis Heights Blvd", "$865,000 · 3 bd · 2 ba · 1,940 sqft", {src: "https://images.unsplash.com/photo-1568605114967-8130f3a36994?w=300", alt: "Craftsman house with a porch"}, "Book tour", Action([@ToAssistant("Book a tour of 2104 Travis Heights Blvd", {listingId: "ATX-55102"}), @OpenUrl("https://homes.example.com/listing/ATX-55102")]))
+h2 = ListItem("88 Rainey St #1704", "$549,900 · 2 bd · 2 ba · condo", {src: "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=300", alt: "Downtown condo tower"}, "Details", @OpenUrl("https://homes.example.com/listing/ATX-60418"))
+h3 = ListItem("5507 Shoal Creek Blvd", "$1,295,000 · 4 bd · 3 ba", {src: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=300", alt: "Modern home with large windows"})
+todo = ListBlock([ListItem("Get mortgage pre-approval"), ListItem("Schedule inspection", "Before 20 Dec"), ListItem("Compare HOA fees", "Rainey St vs. Shoal Creek", null, "Ask")], "number", "small")

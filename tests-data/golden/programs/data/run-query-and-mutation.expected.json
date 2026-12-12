@@ -1,0 +1,63 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "Buttons",
+          "props": {
+            "buttons": [
+              {
+                "type": "Button",
+                "props": {
+                  "label": "Refund",
+                  "action": {
+                    "actions": [
+                      {
+                        "action": "Run",
+                        "args": [
+                          "refund"
+                        ]
+                      },
+                      {
+                        "action": "Run",
+                        "args": [
+                          "orders"
+                        ]
+                      }
+                    ]
+                  },
+                  "variant": "primary",
+                  "type": "destructive"
+                }
+              },
+              {
+                "type": "Button",
+                "props": {
+                  "label": "Refresh",
+                  "action": {
+                    "actions": [
+                      {
+                        "action": "Run",
+                        "args": [
+                          "orders"
+                        ]
+                      }
+                    ]
+                  },
+                  "variant": "secondary"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "errors": [],
+  "errorObjects": [],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": false,
+  "state": {}
+}

@@ -1,0 +1,93 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "TextContent",
+          "props": {
+            "text": "Choose your billing term",
+            "size": "large-heavy"
+          }
+        },
+        {
+          "type": "Form",
+          "props": {
+            "name": "billing",
+            "buttons": {
+              "type": "Buttons",
+              "props": {
+                "buttons": [
+                  {
+                    "type": "Button",
+                    "props": {
+                      "label": "Confirm",
+                      "action": {
+                        "actions": [
+                          {
+                            "action": "ToAssistant",
+                            "args": [
+                              "Confirm billing term"
+                            ]
+                          }
+                        ]
+                      },
+                      "variant": "primary"
+                    }
+                  }
+                ]
+              }
+            },
+            "fields": [
+              {
+                "type": "FormControl",
+                "props": {
+                  "label": "Billing",
+                  "input": {
+                    "type": "RadioGroup",
+                    "props": {
+                      "name": "term",
+                      "items": [
+                        {
+                          "type": "RadioItem",
+                          "props": {
+                            "label": "Monthly",
+                            "description": "$24 per month, cancel anytime",
+                            "value": "monthly"
+                          }
+                        },
+                        {
+                          "type": "RadioItem",
+                          "props": {
+                            "label": "Annual",
+                            "description": "$240 per year — save 17%",
+                            "value": "annual"
+                          }
+                        },
+                        {
+                          "type": "RadioItem",
+                          "props": {
+                            "label": "Two years",
+                            "description": "$432 every 2 years — save 25%",
+                            "value": "biennial"
+                          }
+                        }
+                      ],
+                      "defaultValue": "annual"
+                    }
+                  }
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "errors": [],
+  "errorObjects": [],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": false,
+  "state": {}
+}

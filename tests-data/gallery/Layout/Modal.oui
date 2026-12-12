@@ -1,0 +1,13 @@
+// Modal: title, $open binding, children and every size (sm, md, lg).
+$showEdit = false
+$showDelete = false
+$showReport = true
+root = Stack([title, actions, editModal, deleteModal, reportModal])
+title = TextContent("Patient: Maria Gonzales · MRN 00428817", "large-heavy")
+actions = Buttons([Button("Edit contact", @Set($showEdit, true), "secondary"), Button("Delete record", @Set($showDelete, true), "tertiary", "destructive")])
+editModal = Modal("Edit contact details", $showEdit, [editForm], "md")
+editForm = Form("contact", editBtns, [phoneField])
+phoneField = FormControl("Mobile phone", Input("phone", "+1 555 0100", "text", {required: true}))
+editBtns = Buttons([Button("Save", Action([@ToAssistant("Save contact"), @Set($showEdit, false)]), "primary")])
+deleteModal = Modal("Delete record?", $showDelete, [TextContent("This permanently removes 14 visits and 3 lab reports."), Buttons([Button("Delete", @Set($showDelete, false), "primary", "destructive")])], "sm")
+reportModal = Modal("Lab results · 12 Dec 2024", $showReport, [Table([Col("Test", ["HbA1c", "LDL", "eGFR"]), Col("Result", ["6.1 %", "128 mg/dL", "92 mL/min"]), Col("Flag", ["High", "High", "Normal"])])], "lg")

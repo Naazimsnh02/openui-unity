@@ -1,0 +1,7 @@
+// VisualCardItem: BoldText body, with and without id, background image and alt, with and without Tag.
+root = Stack([header, block])
+header = InlineHeader("New arrivals", "Autumn/Winter 2024 collection")
+block = VisualCardBlock([i1, i2, i3])
+i1 = VisualCardItem(BoldText("text", "Merino crew sweater", "$128 · 6 colours"), "merino-crew", "https://images.unsplash.com/photo-1434389677669-e08b4cac3105?w=800", Tag("New", null, "sm", "success"), "Folded knit sweaters")
+i2 = VisualCardItem(BoldText("text", "Waxed field jacket", "$345 · olive"), "field-jacket", "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=800", Tag("Low stock", null, "sm", "warning"), "Jacket on a hanger")
+i3 = VisualCardItem(BoldText("text", "Leather Chelsea boots", "$260 · 2 colours"), null, "https://images.unsplash.com/photo-1608256246200-53e635b5b65f?w=800", null, "Brown leather boots")

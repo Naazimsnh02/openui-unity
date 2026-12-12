@@ -1,0 +1,2 @@
+names = ["émile", "Zoë", "adam", "Bob", "", "10", "9", "Ångström", "zoe"]
+root = Stack([TagBlock(@Sort(names, "")), TagBlock(@Sort(names, "", "desc")), TagBlock(@Sort(["b", 2, "a", 1], ""))])

@@ -1,0 +1,191 @@
+[
+  {
+    "input": null,
+    "output": false
+  },
+  {
+    "input": true,
+    "output": true
+  },
+  {
+    "input": false,
+    "output": false
+  },
+  {
+    "input": 0,
+    "output": false
+  },
+  {
+    "input": {
+      "$number": "-0"
+    },
+    "output": false
+  },
+  {
+    "input": 1,
+    "output": true
+  },
+  {
+    "input": -1,
+    "output": true
+  },
+  {
+    "input": 2,
+    "output": true
+  },
+  {
+    "input": 0.5,
+    "output": true
+  },
+  {
+    "input": {
+      "$number": "NaN"
+    },
+    "output": false
+  },
+  {
+    "input": {
+      "$number": "Infinity"
+    },
+    "output": true
+  },
+  {
+    "input": {
+      "$number": "-Infinity"
+    },
+    "output": true
+  },
+  {
+    "input": 1000,
+    "output": true
+  },
+  {
+    "input": 16,
+    "output": true
+  },
+  {
+    "input": "",
+    "output": false
+  },
+  {
+    "input": " ",
+    "output": true
+  },
+  {
+    "input": "0",
+    "output": true
+  },
+  {
+    "input": "1",
+    "output": true
+  },
+  {
+    "input": "-1",
+    "output": true
+  },
+  {
+    "input": " 1 ",
+    "output": true
+  },
+  {
+    "input": "1.0",
+    "output": true
+  },
+  {
+    "input": "01",
+    "output": true
+  },
+  {
+    "input": "0x10",
+    "output": true
+  },
+  {
+    "input": "1e3",
+    "output": true
+  },
+  {
+    "input": "true",
+    "output": true
+  },
+  {
+    "input": "false",
+    "output": true
+  },
+  {
+    "input": "null",
+    "output": true
+  },
+  {
+    "input": "NaN",
+    "output": true
+  },
+  {
+    "input": "Infinity",
+    "output": true
+  },
+  {
+    "input": "abc",
+    "output": true
+  },
+  {
+    "input": "a",
+    "output": true
+  },
+  {
+    "input": [],
+    "output": true
+  },
+  {
+    "input": [
+      0
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      1
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      "1"
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      1,
+      2
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      null
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      []
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      "a"
+    ],
+    "output": true
+  },
+  {
+    "input": {},
+    "output": true
+  },
+  {
+    "input": {
+      "a": 1
+    },
+    "output": true
+  }
+]

@@ -1,0 +1,125 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "InlineHeader",
+          "props": {
+            "heading": "Dinner ideas",
+            "description": "Ready in 30 minutes"
+          }
+        },
+        {
+          "type": "CompositeCardBlock",
+          "props": {
+            "items": [
+              {
+                "type": "CompositeCardItem",
+                "props": {
+                  "id": "ramen",
+                  "header": {
+                    "type": "ImageTextLarge",
+                    "props": {
+                      "src": "https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=1200",
+                      "alt": "Bowl of miso ramen",
+                      "title": "Miso ramen with soft egg",
+                      "subtitle": "25 min · 640 kcal",
+                      "bold": true
+                    }
+                  },
+                  "body": [
+                    {
+                      "type": "TagBlock",
+                      "props": {
+                        "tags": [
+                          "Japanese",
+                          "Comfort"
+                        ],
+                        "size": "sm"
+                      }
+                    }
+                  ],
+                  "footer": {
+                    "button": {
+                      "type": "Button",
+                      "props": {
+                        "label": "Get recipe",
+                        "action": {
+                          "actions": [
+                            {
+                              "action": "ToAssistant",
+                              "args": [
+                                "Give me the miso ramen recipe"
+                              ]
+                            }
+                          ]
+                        },
+                        "variant": "secondary"
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "type": "CompositeCardItem",
+                "props": {
+                  "id": "salad",
+                  "header": {
+                    "type": "ImageTextLarge",
+                    "props": {
+                      "src": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=1200",
+                      "alt": "Grain bowl with vegetables",
+                      "title": "Roasted veg grain bowl",
+                      "subtitle": "20 min · 520 kcal",
+                      "bold": false
+                    }
+                  },
+                  "body": [
+                    {
+                      "type": "TagBlock",
+                      "props": {
+                        "tags": [
+                          "Vegan",
+                          "High protein"
+                        ],
+                        "size": "sm"
+                      }
+                    }
+                  ],
+                  "footer": {
+                    "button": {
+                      "type": "Button",
+                      "props": {
+                        "label": "Get recipe",
+                        "action": {
+                          "actions": [
+                            {
+                              "action": "ToAssistant",
+                              "args": [
+                                "Give me the grain bowl recipe"
+                              ]
+                            }
+                          ]
+                        },
+                        "variant": "secondary"
+                      }
+                    }
+                  }
+                }
+              }
+            ],
+            "layout": "grid",
+            "responsive": true
+          }
+        }
+      ]
+    }
+  },
+  "errors": [],
+  "errorObjects": [],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": false,
+  "state": {}
+}

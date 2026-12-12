@@ -1,0 +1,144 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "InlineHeader",
+          "props": {
+            "heading": "Your listening",
+            "description": "Spotify Wrapped 2024"
+          }
+        },
+        {
+          "type": "SnippetCardBlock",
+          "props": {
+            "items": [
+              {
+                "type": "SnippetCardItem",
+                "props": {
+                  "id": "artist-1",
+                  "lhs": {
+                    "type": "ImageText",
+                    "props": {
+                      "src": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=96",
+                      "alt": "Taylor Swift on stage",
+                      "title": "Taylor Swift",
+                      "subtitle": "Top artist · 312 hours",
+                      "bold": true,
+                      "layout": "horizontal",
+                      "imageSize": 48
+                    }
+                  },
+                  "rhs": {
+                    "type": "BoldText",
+                    "props": {
+                      "variant": "number",
+                      "value": "#1",
+                      "subtextVariant": "text",
+                      "size": "sm"
+                    }
+                  }
+                }
+              },
+              {
+                "type": "SnippetCardItem",
+                "props": {
+                  "id": "artist-2",
+                  "lhs": {
+                    "type": "ImageText",
+                    "props": {
+                      "src": "https://images.unsplash.com/photo-1516280440614-37939bbacd81?w=96",
+                      "alt": "Concert crowd",
+                      "title": "Fred again..",
+                      "subtitle": "118 hours",
+                      "bold": false,
+                      "layout": "horizontal",
+                      "imageSize": 40
+                    }
+                  },
+                  "rhs": {
+                    "type": "BoldText",
+                    "props": {
+                      "variant": "number",
+                      "value": "#2",
+                      "subtextVariant": "text",
+                      "size": "sm"
+                    }
+                  }
+                }
+              }
+            ],
+            "layout": "grid",
+            "responsive": true
+          }
+        },
+        {
+          "type": "OverviewCardBlock",
+          "props": {
+            "items": [
+              {
+                "type": "OverviewCardItem",
+                "props": {
+                  "id": "genre",
+                  "top": {
+                    "type": "ImageText",
+                    "props": {
+                      "src": "https://images.unsplash.com/photo-1459749411175-04bf5292ceea?w=128",
+                      "alt": "Indie pop vinyl",
+                      "title": "Indie pop",
+                      "subtitle": "Top genre",
+                      "bold": true,
+                      "layout": "vertical",
+                      "imageSize": 64
+                    }
+                  },
+                  "bottom": {
+                    "type": "MetricIndicatorInline",
+                    "props": {
+                      "value": "38%",
+                      "subtext": "of minutes"
+                    }
+                  }
+                }
+              },
+              {
+                "type": "OverviewCardItem",
+                "props": {
+                  "id": "podcast",
+                  "top": {
+                    "type": "ImageText",
+                    "props": {
+                      "src": "https://images.unsplash.com/photo-1478737270239-2f02b77fc618?w=128",
+                      "alt": "Podcast microphone",
+                      "title": "Hard Fork",
+                      "subtitle": "Top podcast",
+                      "bold": false,
+                      "layout": "vertical",
+                      "imageSize": 64
+                    }
+                  },
+                  "bottom": {
+                    "type": "MetricIndicatorInline",
+                    "props": {
+                      "value": "41 h",
+                      "subtext": "listened"
+                    }
+                  }
+                }
+              }
+            ],
+            "layout": "grid",
+            "responsive": true
+          }
+        }
+      ]
+    }
+  },
+  "errors": [],
+  "errorObjects": [],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": false,
+  "state": {}
+}

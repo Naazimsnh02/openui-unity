@@ -1,0 +1,124 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "TextContent",
+          "props": {
+            "text": "Pick your cabin — Hurtigruten coastal voyage, 7 nights",
+            "size": "large-heavy"
+          }
+        },
+        {
+          "type": "Form",
+          "props": {
+            "name": "cabin",
+            "buttons": {
+              "type": "Buttons",
+              "props": {
+                "buttons": [
+                  {
+                    "type": "Button",
+                    "props": {
+                      "label": "Continue",
+                      "action": {
+                        "actions": [
+                          {
+                            "action": "ToAssistant",
+                            "args": [
+                              "Continue cabin booking"
+                            ]
+                          }
+                        ]
+                      },
+                      "variant": "primary"
+                    }
+                  }
+                ]
+              }
+            },
+            "fields": [
+              {
+                "type": "FormControl",
+                "props": {
+                  "label": "Cabin category",
+                  "input": {
+                    "type": "OptionCards",
+                    "props": {
+                      "name": "cabin",
+                      "type": "single",
+                      "items": [
+                        {
+                          "type": "OptionCard",
+                          "props": {
+                            "value": "inside",
+                            "title": "Inside cabin",
+                            "subtitle": "From €1,890 per person",
+                            "topContent": {
+                              "type": "Icon",
+                              "props": {
+                                "name": "bed",
+                                "category": "travel"
+                              }
+                            }
+                          }
+                        },
+                        {
+                          "type": "OptionCard",
+                          "props": {
+                            "value": "seaview",
+                            "title": "Sea-view cabin",
+                            "subtitle": "From €2,340 per person",
+                            "topContent": {
+                              "type": "Image",
+                              "props": {
+                                "alt": "Sea-view cabin window over a fjord",
+                                "src": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e"
+                              }
+                            }
+                          }
+                        },
+                        {
+                          "type": "OptionCard",
+                          "props": {
+                            "value": "suite",
+                            "title": "Expedition suite",
+                            "subtitle": "From €4,120 per person",
+                            "topContent": {
+                              "type": "Icon",
+                              "props": {
+                                "name": "crown",
+                                "category": "travel"
+                              }
+                            },
+                            "disabled": false
+                          }
+                        },
+                        {
+                          "type": "OptionCard",
+                          "props": {
+                            "value": "owner",
+                            "title": "Owner's suite",
+                            "subtitle": "Sold out",
+                            "disabled": true
+                          }
+                        }
+                      ]
+                    }
+                  }
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "errors": [],
+  "errorObjects": [],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": false,
+  "state": {}
+}

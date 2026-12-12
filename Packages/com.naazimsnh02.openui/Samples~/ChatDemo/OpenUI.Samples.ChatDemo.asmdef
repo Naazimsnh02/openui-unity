@@ -1,0 +1,7 @@
+{
+  "name": "OpenUI.Samples.ChatDemo",
+  "rootNamespace": "OpenUI.Samples.ChatDemo",
+  "references": ["OpenUI.Lang", "OpenUI.UIToolkit", "OpenUI.Components", "OpenUI.Net"],
+  "allowUnsafeCode": false,
+  "autoReferenced": true
+}

@@ -1,0 +1,67 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "Separator",
+          "props": {
+            "orientation": "horizontal"
+          }
+        }
+      ]
+    }
+  },
+  "errors": [
+    {
+      "code": "type-mismatch",
+      "statementId": "root"
+    },
+    {
+      "code": "type-mismatch",
+      "statementId": "root"
+    },
+    {
+      "code": "type-mismatch",
+      "statementId": "root"
+    },
+    {
+      "code": "type-mismatch",
+      "statementId": "root"
+    }
+  ],
+  "errorObjects": [
+    {
+      "source": "parser",
+      "code": "type-mismatch",
+      "statementId": "root",
+      "component": "TextContent",
+      "path": "/text"
+    },
+    {
+      "source": "parser",
+      "code": "type-mismatch",
+      "statementId": "root",
+      "component": "Image",
+      "path": "/alt"
+    },
+    {
+      "source": "parser",
+      "code": "type-mismatch",
+      "statementId": "root",
+      "component": "Slider",
+      "path": "/min"
+    },
+    {
+      "source": "parser",
+      "code": "type-mismatch",
+      "statementId": "root",
+      "component": "Separator",
+      "path": "/decorative"
+    }
+  ],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": false,
+  "state": {}
+}

@@ -1,0 +1,1 @@
+root = Stack([TextContent(42), Image(true, "https://example.com/a.png"), Slider("volume", "continuous", "zero", 100), Separator("horizontal", "yes")])

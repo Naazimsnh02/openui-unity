@@ -1,0 +1,529 @@
+/*
+ * Cards: text primitives, icon/image text, metric indicators and the five card blocks.
+ * Look follows react-ui (genui-lib + components/*CardBlock). Type sizes: react 12/14/16/18 px map to
+ * --oui-font-size-sm/md/lg/xl. UI Toolkit has no `gap`, so spacing is margins and cell padding.
+ *
+ * New tokens (stream D3), defined per theme so dark and light both read well:
+ *   --oui-color-card             resting card fill (react sunk-light)
+ *   --oui-color-highlight        tinted fill for badges, indicators, gray cards (react highlight)
+ *   --oui-color-highlight-subtle zebra rows, header fills (react highlight-subtle)
+ *   --oui-color-scrim            darkening layer over background photos
+ *   --oui-color-on-image         text on photos
+ *   --oui-color-chip-on-image    tag/chevron chip fill on photos
+ */
+.oui-theme-dark {
+    --oui-color-card: rgba(255, 255, 255, 0.025);
+    --oui-color-highlight: rgba(255, 255, 255, 0.06);
+    --oui-color-highlight-subtle: rgba(255, 255, 255, 0.025);
+    --oui-color-scrim: rgba(0, 0, 0, 0.5);
+    --oui-color-on-image: #FFFFFF;
+    --oui-color-chip-on-image: rgba(0, 0, 0, 0.45);
+}
+
+.oui-theme-light {
+    --oui-color-card: rgba(9, 9, 11, 0.02);
+    --oui-color-highlight: rgba(9, 9, 11, 0.05);
+    --oui-color-highlight-subtle: rgba(9, 9, 11, 0.022);
+    --oui-color-scrim: rgba(0, 0, 0, 0.48);
+    --oui-color-on-image: #FFFFFF;
+    --oui-color-chip-on-image: rgba(0, 0, 0, 0.4);
+}
+
+/* Typography helpers ---------------------------------------------------------------------- */
+.oui-t-12 { font-size: var(--oui-font-size-sm); }
+.oui-t-14 { font-size: var(--oui-font-size-md); }
+.oui-t-16 { font-size: var(--oui-font-size-lg); }
+.oui-t-18 { font-size: var(--oui-font-size-xl); }
+.oui-t-bold { -unity-font-style: bold; }
+
+/* Text block (Text, BoldText, IconText/ImageText titles) ---------------------------------- */
+.oui-tb {
+    flex-direction: column;
+    align-items: flex-start;
+    flex-shrink: 1;
+    min-width: 0;
+}
+
+.oui-tb__primary,
+.oui-tb__secondary {
+    margin: 0;
+    padding: 0;
+    white-space: normal;
+    max-width: 100%;
+}
+
+.oui-tb__primary {
+    color: var(--oui-color-foreground);
+}
+
+.oui-tb__secondary {
+    color: var(--oui-color-muted-foreground);
+    margin-top: 1px;
+}
+
+.oui-tb__secondary--positive { color: var(--oui-color-success); }
+.oui-tb__secondary--negative { color: var(--oui-color-danger); }
+
+/* Icon badge ------------------------------------------------------------------------------- */
+.oui-icon-tag {
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 36px;
+    height: 36px;
+    border-radius: var(--oui-radius-lg);
+    background-color: var(--oui-color-highlight);
+    color: var(--oui-color-foreground);
+    font-size: 16px;
+}
+
+.oui-icon-tag--xs { width: 20px; height: 20px; border-radius: var(--oui-radius-sm); font-size: 12px; }
+.oui-icon-tag--s { width: 24px; height: 24px; border-radius: var(--oui-radius-md); font-size: 14px; }
+.oui-icon-tag--m { width: 32px; height: 32px; border-radius: var(--oui-radius-md); font-size: 14px; }
+.oui-icon-tag--l { width: 36px; height: 36px; border-radius: var(--oui-radius-lg); font-size: 16px; }
+.oui-icon-tag--xl { width: 40px; height: 40px; border-radius: var(--oui-radius-lg); font-size: 18px; }
+
+.oui-icon-tag--v-neutral { background-color: var(--oui-color-highlight); color: var(--oui-color-foreground); }
+.oui-icon-tag--v-info { background-color: var(--oui-color-info-soft); color: var(--oui-color-info); }
+.oui-icon-tag--v-success { background-color: var(--oui-color-success-soft); color: var(--oui-color-success); }
+.oui-icon-tag--v-warning { background-color: var(--oui-color-warning-soft); color: var(--oui-color-warning); }
+.oui-icon-tag--v-danger { background-color: var(--oui-color-danger-soft); color: var(--oui-color-danger); }
+.oui-icon-tag--v-inverted { background-color: var(--oui-color-foreground); color: var(--oui-color-background); }
+.oui-icon-tag--v-filled { background-color: var(--oui-color-accent); color: var(--oui-color-accent-foreground); }
+.oui-icon-tag--v-soft { background-color: var(--oui-color-accent-soft); color: var(--oui-color-accent); }
+
+/* IconText / ImageText / ImageTextLarge ---------------------------------------------------- */
+.oui-icon-text,
+.oui-image-text {
+    flex-direction: row;
+    align-items: flex-start;
+    min-width: 0;
+    flex-shrink: 1;
+}
+
+.oui-icon-text > .oui-icon-tag {
+    margin-top: 2px;
+    margin-right: var(--oui-space-3);
+}
+
+.oui-icon-text--vertical,
+.oui-image-text--vertical {
+    flex-direction: column;
+}
+
+.oui-icon-text--vertical > .oui-icon-tag {
+    margin-top: 0;
+    margin-right: 0;
+    margin-bottom: var(--oui-space-3);
+}
+
+.oui-image-text {
+    align-items: center;
+}
+
+.oui-image-text--vertical {
+    align-items: flex-start;
+}
+
+.oui-image-text__frame {
+    width: 40px;
+    height: 40px;
+    flex-shrink: 0;
+    border-radius: var(--oui-radius-lg);
+    overflow: hidden;
+    background-color: var(--oui-color-highlight);
+    margin-right: var(--oui-space-3);
+}
+
+.oui-image-text--vertical > .oui-image-text__frame {
+    margin-right: 0;
+    margin-bottom: var(--oui-space-3);
+}
+
+.oui-image-text__image,
+.oui-image-text-large__image {
+    flex-grow: 1;
+    width: 100%;
+    height: 100%;
+}
+
+.oui-image-text-large {
+    flex-direction: column;
+    width: 100%;
+    min-width: 0;
+}
+
+.oui-image-text-large__frame {
+    width: 100%;
+    height: 180px;
+    border-radius: var(--oui-radius-lg);
+    overflow: hidden;
+    background-color: var(--oui-color-highlight);
+    margin-bottom: var(--oui-space-3);
+}
+
+/* Metric indicators ------------------------------------------------------------------------ */
+.oui-metric {
+    flex-direction: column;
+    align-items: stretch;
+    min-width: 0;
+}
+
+.oui-metric__row {
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: flex-end;
+}
+
+.oui-metric__row > * {
+    margin: 0 var(--oui-space-1-5) 0 0;
+    padding: 0;
+}
+
+.oui-metric__value {
+    color: var(--oui-color-foreground);
+    font-size: var(--oui-font-size-lg);
+    -unity-font-style: bold;
+}
+
+.oui-metric--strikethrough .oui-metric__value {
+    font-size: var(--oui-font-size-xl);
+}
+
+.oui-metric__previous {
+    margin-bottom: 1px;
+}
+
+.oui-metric__previous-text {
+    color: var(--oui-color-muted-foreground);
+    font-size: var(--oui-font-size-md);
+    margin: 0;
+    padding: 0;
+}
+
+.oui-metric__strike {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 52%;
+    height: 1px;
+    background-color: var(--oui-color-muted-foreground);
+}
+
+.oui-metric__trend {
+    font-size: var(--oui-font-size-md);
+    margin-bottom: 1px;
+    -unity-font-style: bold;
+}
+
+.oui-metric__trend--up { color: var(--oui-color-success); }
+.oui-metric__trend--down { color: var(--oui-color-danger); }
+
+.oui-metric__subtext {
+    color: var(--oui-color-muted-foreground);
+    font-size: var(--oui-font-size-md);
+    white-space: normal;
+    margin: 0;
+    padding: 0;
+}
+
+.oui-metric--inline .oui-metric__subtext {
+    margin-bottom: 1px;
+}
+
+.oui-metric--strikethrough > .oui-metric__subtext {
+    margin-top: 2px;
+}
+
+/* Card blocks ------------------------------------------------------------------------------ */
+.oui-card-block {
+    width: 100%;
+    flex-shrink: 0;
+}
+
+.oui-card-block__track {
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: stretch;
+    width: 100%;
+}
+
+.oui-card-block--carousel .oui-card-block__track {
+    flex-wrap: nowrap;
+    width: auto;
+    padding: 2px 0;
+}
+
+.oui-card-block__scroll {
+    width: 100%;
+}
+
+.oui-card-block__scroll .unity-scroller--horizontal {
+    margin-top: var(--oui-space-1);
+}
+
+.oui-card-cell {
+    flex-direction: column;
+    align-items: stretch;
+    min-width: 0;
+}
+
+.oui-card-cell--standalone {
+    width: 100%;
+}
+
+.oui-item-card {
+    flex-grow: 1;
+    min-width: 0;
+    border-width: var(--oui-border-width);
+    border-color: var(--oui-color-border);
+    border-radius: 14px;
+    background-color: var(--oui-color-card);
+    padding: 10px;
+    overflow: hidden;
+    transition-property: scale, background-color, border-color;
+    transition-duration: 160ms, 160ms, 160ms;
+}
+
+.oui-item-card--clickable {
+    background-color: var(--oui-color-surface-raised);
+    border-color: var(--oui-color-border-strong);
+}
+
+.oui-item-card--clickable:hover {
+    scale: 0.995 0.995;
+    border-color: var(--oui-color-muted-foreground);
+}
+
+.oui-item-card--clickable:active {
+    scale: 0.985 0.985;
+}
+
+.oui-item-card--clickable:focus {
+    border-color: var(--oui-color-accent);
+}
+
+.oui-item-card__chevron {
+    color: var(--oui-color-muted-foreground);
+    font-size: 14px;
+    flex-shrink: 0;
+    margin-left: var(--oui-space-2);
+}
+
+/* Overview card */
+.oui-overview-card {
+    justify-content: space-between;
+    min-width: 150px;
+}
+
+.oui-overview-card__top-row {
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: space-between;
+    min-height: 24px;
+}
+
+.oui-overview-card__top {
+    flex-grow: 1;
+    flex-shrink: 1;
+    min-width: 0;
+}
+
+.oui-overview-card__bottom {
+    margin-top: var(--oui-space-4);
+}
+
+/* Snippet (value) card */
+.oui-snippet-card {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 12px;
+}
+
+.oui-snippet-card__lhs {
+    flex-grow: 1;
+    flex-shrink: 1;
+    min-width: 0;
+    overflow: hidden;
+}
+
+/* The value keeps its natural width (up to 60% of the card); the label wraps around it instead. */
+.oui-snippet-card__rhs {
+    flex-shrink: 0;
+    max-width: 60%;
+    min-width: 0;
+    margin-left: var(--oui-space-3);
+    align-items: flex-end;
+}
+
+.oui-snippet-card__rhs .oui-tb {
+    align-items: flex-end;
+}
+
+.oui-snippet-card__rhs .oui-tb__primary,
+.oui-snippet-card__rhs .oui-tb__secondary {
+    -unity-text-align: upper-right;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    overflow: hidden;
+}
+
+/* Composite card */
+.oui-composite-card {
+    padding: var(--oui-space-3);
+    border-radius: var(--oui-radius-2xl);
+    min-width: 200px;
+}
+
+.oui-composite-card__header {
+    flex-shrink: 0;
+    margin-bottom: var(--oui-space-3);
+}
+
+.oui-composite-card__body {
+    flex-grow: 1;
+}
+
+.oui-composite-card__body > .oui-slot--gap {
+    margin-top: var(--oui-space-3);
+}
+
+.oui-composite-card__footer {
+    margin-top: var(--oui-space-3);
+    flex-shrink: 0;
+}
+
+.oui-composite-card__button--gap {
+    margin-top: var(--oui-space-2);
+}
+
+.oui-composite-card__button .unity-button {
+    width: 100%;
+}
+
+/* Context card */
+.oui-context-card {
+    border-width: 0;
+    border-radius: var(--oui-radius-xl);
+    padding: var(--oui-space-3);
+    min-width: 180px;
+    background-color: var(--oui-color-highlight-subtle);
+}
+
+.oui-context-card--gray {
+    background-color: var(--oui-color-highlight);
+}
+
+.oui-context-card__vertical {
+    flex-grow: 1;
+    justify-content: space-between;
+}
+
+.oui-context-card__top {
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: space-between;
+    min-height: 24px;
+}
+
+.oui-context-card__title {
+    flex-grow: 1;
+    flex-shrink: 1;
+    color: var(--oui-color-muted-foreground);
+    font-size: var(--oui-font-size-md);
+    white-space: normal;
+    margin: 0;
+    padding: 0;
+}
+
+.oui-context-card__tag {
+    flex-shrink: 1;
+}
+
+/* react-ui: body text is "body heavy" (14px semibold), 16px below the title row. */
+.oui-context-card__body {
+    margin: var(--oui-space-4) 0 0 0;
+    padding: 0;
+    color: var(--oui-color-foreground);
+    font-size: var(--oui-font-size-md);
+    -unity-font-style: bold;
+}
+
+.oui-context-card__body .oui-markdown__p,
+.oui-context-card__body .unity-label {
+    color: var(--oui-color-foreground);
+    white-space: normal;
+}
+
+.oui-view .oui-context-card--image .oui-context-card__title {
+    color: var(--oui-color-on-image);
+    opacity: 0.9;
+}
+
+.oui-context-card--image .oui-context-card__body,
+.oui-context-card--image .oui-context-card__body .unity-label,
+.oui-context-card--image .oui-item-card__chevron {
+    color: var(--oui-color-on-image);
+}
+
+.oui-context-card--image .oui-tag,
+.oui-visual-card .oui-tag {
+    background-color: var(--oui-color-chip-on-image);
+    color: var(--oui-color-on-image);
+}
+
+/* Background photos (context and visual cards) */
+.oui-card-bg,
+.oui-card-bg__overlay {
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+}
+
+.oui-card-bg__overlay {
+    background-color: var(--oui-color-scrim);
+}
+
+/* Visual card */
+.oui-visual-card {
+    min-height: 280px;
+    padding: 0;
+    border-radius: var(--oui-radius-2xl);
+    background-color: var(--oui-color-highlight-subtle);
+    justify-content: space-between;
+}
+
+.oui-visual-card__top {
+    flex-direction: row;
+    align-items: flex-start;
+    min-height: 24px;
+    padding: var(--oui-space-3);
+}
+
+.oui-visual-card__spacer {
+    flex-grow: 1;
+}
+
+.oui-visual-card__chevron {
+    color: var(--oui-color-on-image);
+    background-color: var(--oui-color-chip-on-image);
+    border-radius: var(--oui-radius-md);
+    padding: var(--oui-space-1);
+    font-size: 14px;
+}
+
+.oui-visual-card__bottom {
+    margin: 0 var(--oui-space-3) var(--oui-space-3) var(--oui-space-3);
+    padding: var(--oui-space-2) 10px;
+    background-color: var(--oui-color-surface-raised);
+    border-width: var(--oui-border-width);
+    border-color: var(--oui-color-border);
+    border-radius: 10px;
+}
+
+.oui-generic-card {
+    padding: var(--oui-space-3);
+}

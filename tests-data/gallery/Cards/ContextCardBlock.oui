@@ -1,0 +1,11 @@
+// ContextCardBlock: grid and carousel layouts, responsive, shared action, numeric and string gap.
+root = Stack([header, grid, carouselHeader, carousel])
+header = InlineHeader("Neighbourhood guide", "Lisbon · picked for a 4-night stay")
+grid = ContextCardBlock([n1, n2], "grid", true, @ToAssistant("Compare these neighbourhoods for a family"), "l")
+n1 = ContextCardItem("alfama", "Alfama", "Lisbon's oldest district: **fado bars**, tiled facades and steep lanes down to the river.", "gray")
+n2 = ContextCardItem("principe-real", "Príncipe Real", "Leafy squares, concept stores and the best **sunset viewpoint** in town.", "gray")
+carouselHeader = InlineHeader("Day trips")
+carousel = ContextCardBlock([d1, d2, d3], "carousel", false, null, 8)
+d1 = ContextCardItem("sintra", Tag("40 min by train", Icon("train-front", "travel"), "sm", "info"), "**Sintra** — Pena Palace and Quinta da Regaleira.", null, "https://images.unsplash.com/photo-1585208798174-6cedd86e019a?w=800", "Pena Palace on a hill")
+d2 = ContextCardItem("cascais", Tag("35 min by train", Icon("train-front", "travel"), "sm", "info"), "**Cascais** — beaches and a seaside promenade.", null, "https://images.unsplash.com/photo-1555881400-74d7acaacd8b?w=800", "Cascais harbour")
+d3 = ContextCardItem("evora", Tag("1 h 30 by bus", Icon("bus", "travel"), "sm", "warning"), "**Évora** — Roman temple and the Chapel of Bones.", null, "https://images.unsplash.com/photo-1600256698484-7a0e2b5ba95d?w=800", "Roman temple in Évora")

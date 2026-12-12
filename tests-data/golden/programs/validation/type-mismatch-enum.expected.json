@@ -1,0 +1,76 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "TextContent",
+          "props": {
+            "text": "Huge text"
+          }
+        },
+        {
+          "type": "Button",
+          "props": {
+            "label": "Go"
+          }
+        },
+        {
+          "type": "Stack",
+          "props": {
+            "children": [
+              {
+                "type": "TextContent",
+                "props": {
+                  "text": "row"
+                }
+              }
+            ],
+            "gap": "m"
+          }
+        }
+      ]
+    }
+  },
+  "errors": [
+    {
+      "code": "type-mismatch",
+      "statementId": "root"
+    },
+    {
+      "code": "type-mismatch",
+      "statementId": "root"
+    },
+    {
+      "code": "type-mismatch",
+      "statementId": "root"
+    }
+  ],
+  "errorObjects": [
+    {
+      "source": "parser",
+      "code": "type-mismatch",
+      "statementId": "root",
+      "component": "TextContent",
+      "path": "/size"
+    },
+    {
+      "source": "parser",
+      "code": "type-mismatch",
+      "statementId": "root",
+      "component": "Button",
+      "path": "/variant"
+    },
+    {
+      "source": "parser",
+      "code": "type-mismatch",
+      "statementId": "root",
+      "component": "Stack",
+      "path": "/direction"
+    }
+  ],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": false,
+  "state": {}
+}

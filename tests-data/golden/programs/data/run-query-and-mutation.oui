@@ -1,0 +1,3 @@
+orders = Query("listOrders", {}, {rows: []})
+refund = Mutation("refundOrder", {id: "ORD-1009"})
+root = Stack([Buttons([Button("Refund", Action([@Run(refund), @Run(orders)]), "primary", "destructive"), Button("Refresh", @Run(orders), "secondary")])])

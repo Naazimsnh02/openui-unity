@@ -1,0 +1,9 @@
+// Callout: every variant, plus the visible binding for an auto-dismissing toast.
+$saved = true
+root = Stack([title, info, warning, error, success, neutral])
+title = TextContent("Payroll run · December 2024", "large-heavy")
+info = Callout("info", "Payroll scheduled", "312 employees will be paid on Friday 20 Dec 2024.")
+warning = Callout("warning", "Missing tax forms", "4 new hires have not submitted a W-4.")
+error = Callout("error", "Bank file rejected", "ACH file 2024-12-18-01 failed validation: routing number 02100002 is invalid.")
+success = Callout("success", "Changes saved", "Bonus amounts updated for 27 employees.", $saved)
+neutral = Callout("neutral", "Reminder", "Year-end W-2s are generated on 15 January 2025.")

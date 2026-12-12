@@ -1,0 +1,8 @@
+// OptionCards: single and multiple types, items, rules and defaultValue (string and list).
+root = Stack([title, setupForm])
+title = TextContent("Deploy a new server — Cloudline", "large-heavy")
+setupForm = Form("deploy", btns, [fRegion, fAddons, fEmpty])
+fRegion = FormControl("Region", OptionCards("region", "single", [OptionCard("fra1", "Frankfurt", "fra1 · 12 ms", Icon("map-pin", "travel")), OptionCard("nyc3", "New York", "nyc3 · 89 ms", Icon("map-pin", "travel"))], {required: true}, "fra1"))
+fAddons = FormControl("Add-ons", OptionCards("addons", "multiple", [OptionCard("backups", "Daily backups", "+$4.80/mo", Icon("database-backup", "tools")), OptionCard("monitoring", "Monitoring", "Free", Icon("activity", "tools"))], null, ["monitoring"]))
+fEmpty = FormControl("Firewall preset", OptionCards("firewall"))
+btns = Buttons([Button("Create server — $24/mo", @ToAssistant("Create server"), "primary")])

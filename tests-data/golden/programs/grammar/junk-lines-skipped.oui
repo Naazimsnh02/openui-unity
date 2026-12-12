@@ -1,0 +1,4 @@
+this line has no equals sign
+root = Stack([TextContent("ok")]);
+= orphan equals
+123 = "numeric name"

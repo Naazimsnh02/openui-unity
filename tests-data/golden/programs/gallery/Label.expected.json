@@ -1,0 +1,69 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "Label",
+          "props": {
+            "text": "Shipping address"
+          }
+        },
+        {
+          "type": "Card",
+          "props": {
+            "children": [
+              {
+                "type": "TextContent",
+                "props": {
+                  "text": "Hannah Becker\nKastanienallee 32, 10435 Berlin, Germany"
+                }
+              },
+              {
+                "type": "Label",
+                "props": {
+                  "text": "Delivery window: Tue 14 Jan, 09:00–13:00"
+                }
+              }
+            ],
+            "variant": "sunk"
+          }
+        },
+        {
+          "type": "Label",
+          "props": {
+            "text": "Billing contact"
+          }
+        },
+        {
+          "type": "Card",
+          "props": {
+            "children": [
+              {
+                "type": "Label",
+                "props": {
+                  "text": "finance@example.com"
+                }
+              },
+              {
+                "type": "Label",
+                "props": {
+                  "text": "VAT ID DE 812 345 678"
+                }
+              }
+            ],
+            "variant": "clear",
+            "direction": "row",
+            "gap": "l"
+          }
+        }
+      ]
+    }
+  },
+  "errors": [],
+  "errorObjects": [],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": false,
+  "state": {}
+}

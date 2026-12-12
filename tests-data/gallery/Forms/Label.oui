@@ -1,0 +1,4 @@
+// Label: plain text labels used standalone in a Stack and inside a Card.
+root = Stack([Label("Shipping address"), addrCard, Label("Billing contact"), billCard])
+addrCard = Card([TextContent("Hannah Becker\nKastanienallee 32, 10435 Berlin, Germany"), Label("Delivery window: Tue 14 Jan, 09:00–13:00")], "sunk")
+billCard = Card([Label("finance@example.com"), Label("VAT ID DE 812 345 678")], "clear", "row", "l")

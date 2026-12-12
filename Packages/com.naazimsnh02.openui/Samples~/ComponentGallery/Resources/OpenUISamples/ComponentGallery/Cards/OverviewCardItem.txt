@@ -1,0 +1,10 @@
+// OverviewCardItem: id or none, IconText, ImageText or Text on top, MetricIndicatorInline or nothing at the bottom.
+root = Stack([header, crypto, teams, plain])
+header = InlineHeader("Markets", "13 Dec 2024, 16:00 ET")
+crypto = OverviewCardBlock([btc, eth])
+btc = OverviewCardItem("btc", IconText(Icon("bitcoin", "finance"), "warning", "m", "Bitcoin", "BTC"), MetricIndicatorInline("$101,284", "24h", {direction: "up", value: 2.6}))
+eth = OverviewCardItem("eth", IconText(Icon("gem", "finance"), "info", "m", "Ethereum", "ETH"), MetricIndicatorInline("$3,912", "24h", {direction: "down", value: 1.4}))
+teams = OverviewCardBlock([tsla, nvda])
+tsla = OverviewCardItem("tsla", ImageText("https://images.unsplash.com/photo-1560958089-b8a1929cea89?w=96", "Electric car", "Tesla", "NASDAQ: TSLA"), MetricIndicatorInline("$436.23", "today", {direction: "up", value: 4.1}))
+nvda = OverviewCardItem("nvda", ImageText("https://images.unsplash.com/photo-1591799264318-7e6ef8ddb7ea?w=96", "GPU board", "NVIDIA", "NASDAQ: NVDA"), MetricIndicatorInline("$134.25", "today", {direction: "down", value: 2.2}))
+plain = OverviewCardBlock([OverviewCardItem(null, Text("text", "Market status", "NYSE")), OverviewCardItem(null, Text("text", "Next open", "Mon 9:30 ET"))])

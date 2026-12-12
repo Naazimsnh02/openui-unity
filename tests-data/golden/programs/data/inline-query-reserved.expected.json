@@ -1,0 +1,33 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "TextContent",
+          "props": {
+            "text": "after"
+          }
+        }
+      ]
+    }
+  },
+  "errors": [
+    {
+      "code": "inline-reserved",
+      "statementId": "root"
+    }
+  ],
+  "errorObjects": [
+    {
+      "source": "parser",
+      "code": "inline-reserved",
+      "statementId": "root",
+      "component": "Query"
+    }
+  ],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": false,
+  "state": {}
+}

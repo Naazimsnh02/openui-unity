@@ -1,0 +1,2 @@
+$q = Query("getCount", {}, {n: 5})
+root = Stack([TextContent("state read: " + $q)])

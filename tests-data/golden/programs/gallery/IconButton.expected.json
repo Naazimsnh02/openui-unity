@@ -1,0 +1,200 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "TextContent",
+          "props": {
+            "text": "Now playing: Midnight City — M83",
+            "size": "large-heavy"
+          }
+        },
+        {
+          "type": "Card",
+          "props": {
+            "children": [
+              {
+                "type": "TextContent",
+                "props": {
+                  "text": "Hurry Up, We're Dreaming · 4:03",
+                  "size": "small"
+                }
+              },
+              {
+                "type": "Stack",
+                "props": {
+                  "children": [
+                    {
+                      "type": "IconButton",
+                      "props": {
+                        "name": "Previous track",
+                        "icon": {
+                          "type": "Icon",
+                          "props": {
+                            "name": "skip-back",
+                            "category": "media"
+                          }
+                        },
+                        "action": {
+                          "actions": [
+                            {
+                              "action": "ToAssistant",
+                              "args": [
+                                "Previous track"
+                              ]
+                            }
+                          ]
+                        },
+                        "variant": "tertiary",
+                        "size": "small",
+                        "shape": "circle"
+                      }
+                    },
+                    {
+                      "type": "IconButton",
+                      "props": {
+                        "name": "Pause",
+                        "icon": {
+                          "type": "Icon",
+                          "props": {
+                            "name": "pause",
+                            "category": "media"
+                          }
+                        },
+                        "action": {
+                          "actions": [
+                            {
+                              "action": "ToAssistant",
+                              "args": [
+                                "Pause playback"
+                              ]
+                            }
+                          ]
+                        },
+                        "variant": "primary",
+                        "size": "large",
+                        "shape": "circle"
+                      }
+                    },
+                    {
+                      "type": "IconButton",
+                      "props": {
+                        "name": "Next track",
+                        "icon": {
+                          "type": "Icon",
+                          "props": {
+                            "name": "skip-forward",
+                            "category": "media"
+                          }
+                        },
+                        "action": {
+                          "actions": [
+                            {
+                              "action": "ToAssistant",
+                              "args": [
+                                "Next track"
+                              ]
+                            }
+                          ]
+                        },
+                        "variant": "tertiary",
+                        "size": "medium",
+                        "shape": "circle"
+                      }
+                    },
+                    {
+                      "type": "IconButton",
+                      "props": {
+                        "name": "Add to liked songs",
+                        "icon": {
+                          "type": "Icon",
+                          "props": {
+                            "name": "heart",
+                            "category": "social"
+                          }
+                        }
+                      }
+                    }
+                  ],
+                  "direction": "row",
+                  "gap": "s",
+                  "align": "center"
+                }
+              }
+            ],
+            "variant": "card",
+            "direction": "column"
+          }
+        },
+        {
+          "type": "Stack",
+          "props": {
+            "children": [
+              {
+                "type": "IconButton",
+                "props": {
+                  "name": "Share",
+                  "icon": {
+                    "type": "Icon",
+                    "props": {
+                      "name": "share-2",
+                      "category": "social"
+                    }
+                  },
+                  "action": {
+                    "actions": [
+                      {
+                        "action": "OpenUrl",
+                        "args": [
+                          "https://open.example.com/track/midnight-city"
+                        ]
+                      }
+                    ]
+                  },
+                  "variant": "secondary",
+                  "size": "extra-small",
+                  "shape": "square"
+                }
+              },
+              {
+                "type": "IconButton",
+                "props": {
+                  "name": "Queue",
+                  "icon": {
+                    "type": "Icon",
+                    "props": {
+                      "name": "list-music",
+                      "category": "media"
+                    }
+                  },
+                  "action": {
+                    "actions": [
+                      {
+                        "action": "ToAssistant",
+                        "args": [
+                          "Show queue"
+                        ]
+                      }
+                    ]
+                  },
+                  "variant": "secondary",
+                  "size": "small",
+                  "shape": "square"
+                }
+              }
+            ],
+            "direction": "row",
+            "gap": "xs"
+          }
+        }
+      ]
+    }
+  },
+  "errors": [],
+  "errorObjects": [],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": false,
+  "state": {}
+}

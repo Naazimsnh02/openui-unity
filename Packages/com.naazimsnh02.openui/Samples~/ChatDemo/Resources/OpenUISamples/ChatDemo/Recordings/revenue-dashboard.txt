@@ -1,0 +1,148 @@
+{"t":937,"text":"root = Stack([title"}
+{"t":1229,"text":", kpiBlock, chartCard, tableCard])\ntitle = InlineHeader(\"2025 Mon"}
+{"t":1279,"text":"thly Revenue\","}
+{"t":1329,"text":" \"Revenue performance January"}
+{"t":1379,"text":"–December 2025\")\nk"}
+{"t":1429,"text":"piBlock = Over"}
+{"t":1479,"text":"viewCardBlock(["}
+{"t":1529,"text":"k1, k2, k3"}
+{"t":1579,"text":", k4])"}
+{"t":1629,"text":"\nk1 = Overvi"}
+{"t":1679,"text":"ewCardItem(\"total\","}
+{"t":1729,"text":" k1top, k1m"}
+{"t":1779,"text":")\nk1top = Icon"}
+{"t":1829,"text":"Text("}
+{"t":1880,"text":"Icon(\"circle-doll"}
+{"t":1930,"text":"ar-sign\", \"finance"}
+{"t":1980,"text":"\"), \"neutral\", \""}
+{"t":2030,"text":"m\", \"Total Reven"}
+{"t":2080,"text":"ue\", \"F"}
+{"t":2130,"text":"Y 2025\")\nk1"}
+{"t":2180,"text":"m = MetricIndic"}
+{"t":2230,"text":"atorInline(\"$5"}
+{"t":2280,"text":".42"}
+{"t":2380,"text":"M\", \"vs 2024\", { direction: \"up\","}
+{"t":2430,"text":" value: 18 })\nk"}
+{"t":2480,"text":"2 = OverviewC"}
+{"t":2530,"text":"ardItem(\"avg\", k"}
+{"t":2580,"text":"2top, k2m)"}
+{"t":2630,"text":"\nk2top = IconText("}
+{"t":2680,"text":"Icon(\"calculator\","}
+{"t":2730,"text":" \"finance\"), \"neut"}
+{"t":2780,"text":"ral\", \"m\", \"Mon"}
+{"t":2830,"text":"thly Average\", \"Per"}
+{"t":2880,"text":" month\")\nk2m = M"}
+{"t":2930,"text":"etricIndicatorIn"}
+{"t":2980,"text":"line(\"$451."}
+{"t":3030,"text":"7K\", \"vs 2"}
+{"t":3080,"text":"024\", { direction: \"up"}
+{"t":3130,"text":"\", value: 18"}
+{"t":3180,"text":" })\nk3 = O"}
+{"t":3230,"text":"verviewCardItem(\""}
+{"t":3280,"text":"best\", k3top, k3"}
+{"t":3330,"text":"m)\nk3top = I"}
+{"t":3380,"text":"conText(Icon(\"tr"}
+{"t":3430,"text":"ophy\", \"aw"}
+{"t":3480,"text":"ards\"), \"neutral\","}
+{"t":3530,"text":" \"m\", \"Best Month"}
+{"t":3580,"text":"\", \"December\")\nk3m"}
+{"t":3630,"text":" = MetricIndicat"}
+{"t":3680,"text":"orInline(\"$612K\","}
+{"t":3730,"text":" \"v"}
+{"t":3780,"text":"s N"}
+{"t":3819,"text":"ov\", { direction: \"up"}
+{"t":3875,"text":"\", value: 9 })"}
+{"t":3931,"text":"\nk4 = Overview"}
+{"t":3981,"text":"CardItem(\"growth\","}
+{"t":4031,"text":" k4top, k4m)"}
+{"t":4081,"text":"\nk4top = IconText"}
+{"t":4131,"text":"(Icon(\"trending-"}
+{"t":4181,"text":"up\", \"finance\"), \""}
+{"t":4231,"text":"neutral\", \"m\", \""}
+{"t":4281,"text":"Avg MoM Grow"}
+{"t":4331,"text":"th\", \"J"}
+{"t":4381,"text":"an–Dec\")\nk"}
+{"t":4431,"text":"4m = MetricInd"}
+{"t":4481,"text":"icatorInline(\"4"}
+{"t":4531,"text":".1%\", \"month"}
+{"t":4581,"text":" over month\", { direction: \""}
+{"t":4681,"text":"up\", value: 4 })\nchartCard = Card"}
+{"t":4731,"text":"([CardHeader(\""}
+{"t":4781,"text":"Revenue Trend\", \""}
+{"t":4831,"text":"Monthly revenue v"}
+{"t":4881,"text":"s target"}
+{"t":4931,"text":" (USD th"}
+{"t":4981,"text":"ousands)\"), t"}
+{"t":5031,"text":"abs])\ntabs ="}
+{"t":5081,"text":" Tabs([TabIt"}
+{"t":5131,"text":"em(\"line"}
+{"t":5181,"text":"\", \"Line"}
+{"t":5231,"text":"\", [l"}
+{"t":5281,"text":"ineChart]), TabIt"}
+{"t":5331,"text":"em(\"bar\", \"B"}
+{"t":5381,"text":"ar\", [barChart])])"}
+{"t":5431,"text":"\nlineChart = Line"}
+{"t":5481,"text":"Chart(months, [revS"}
+{"t":5531,"text":"eries, targetSeries"}
+{"t":5581,"text":"], \"natural\", \"Month"}
+{"t":5681,"text":"\", \"Revenue ($K)\")\nbarChart ="}
+{"t":5731,"text":" BarChart(months, ["}
+{"t":5781,"text":"revSeries, targetS"}
+{"t":5831,"text":"eries], \"grouped\","}
+{"t":5881,"text":" \"Month\", \"Reven"}
+{"t":5931,"text":"ue ($K)\")\nrev"}
+{"t":5981,"text":"Series = Series(\""}
+{"t":6031,"text":"Revenue\", rev"}
+{"t":6081,"text":"enue)\ntargetSe"}
+{"t":6131,"text":"ries = Series(\"Target\","}
+{"t":6181,"text":" target)\ntableCard ="}
+{"t":6231,"text":" Card([CardHeader"}
+{"t":6281,"text":"(\"Monthly Break"}
+{"t":6331,"text":"down\", \"Revenue"}
+{"t":6381,"text":", target, and MoM change"}
+{"t":6431,"text":"\"), tbl])\nt"}
+{"t":6481,"text":"bl = Table([Col"}
+{"t":6531,"text":"(\"Month\", months), Col"}
+{"t":6581,"text":"(\"Revenue ($K"}
+{"t":6631,"text":")\", revenue, \"number"}
+{"t":6682,"text":"\"), Col(\"Target "}
+{"t":6732,"text":"($K)\", target, \"number"}
+{"t":6782,"text":"\"), Col(\"MoM"}
+{"t":6832,"text":" Change\", mom)"}
+{"t":6882,"text":"])\nmonths = [\"J"}
+{"t":6932,"text":"an\", \"Feb\", \""}
+{"t":6982,"text":"Mar\", \"Apr"}
+{"t":7032,"text":"\", \"May\", \"Jun"}
+{"t":7082,"text":"\", \"Jul\", \""}
+{"t":7132,"text":"Aug\", \"Sep\","}
+{"t":7182,"text":" \"Oct\", \"N"}
+{"t":7232,"text":"ov\", \"Dec\"]"}
+{"t":7282,"text":"\nrevenue = [352"}
+{"t":7332,"text":", 368"}
+{"t":7382,"text":", 395"}
+{"t":7432,"text":", 402, 428"}
+{"t":7482,"text":", 446"}
+{"t":7532,"text":", 439"}
+{"t":7582,"text":", 462"}
+{"t":7632,"text":", 481"}
+{"t":7682,"text":", 515"}
+{"t":7732,"text":", 561, 612]"}
+{"t":7782,"text":"\ntarget = [350"}
+{"t":7832,"text":", 360"}
+{"t":7882,"text":", 380, 400, "}
+{"t":7932,"text":"420, 440, 450"}
+{"t":8032,"text":", 460, 480, 500"}
+{"t":8082,"text":", 540, 590"}
+{"t":8132,"text":"]\nmom = [\"—"}
+{"t":8182,"text":"\", \"+4"}
+{"t":8232,"text":".5%\", \"+7."}
+{"t":8282,"text":"3%\", \"+1.8"}
+{"t":8332,"text":"%\", \"+6"}
+{"t":8382,"text":".5%\", \"+4."}
+{"t":8432,"text":"2%\", \"-1.6"}
+{"t":8482,"text":"%\", \"+5.2"}
+{"t":8532,"text":"%\", \"+4.1%"}
+{"t":8582,"text":"\", \"+7.1%\","}
+{"t":8632,"text":" \"+8.9%\", \""}
+{"t":8682,"text":"+9.1"}
+{"t":8730,"text":"%\"]"}

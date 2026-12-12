@@ -1,0 +1,8 @@
+// CheckBoxGroup: items, rules and a $binding to a Record<string, boolean>.
+root = Stack([title, consentForm])
+$notify = {email: true, sms: false}
+title = TextContent("Notification preferences", "large-heavy")
+consentForm = Form("consent", btns, [fNotify, fTerms])
+fNotify = FormControl("Notify me by", CheckBoxGroup("notify", [CheckBoxItem("Email", "Order updates and receipts", "email", true), CheckBoxItem("SMS", "Delivery-day texts to +49 151 2345 6789", "sms")], null, $notify))
+fTerms = FormControl("Legal", CheckBoxGroup("legal", [CheckBoxItem("I accept the Terms of Service", "Version 3.2, updated 1 Dec 2024", "tos"), CheckBoxItem("I agree to the Privacy Policy", "How we handle your data", "privacy")], {required: true}))
+btns = Buttons([Button("Save preferences", @ToAssistant("Save notification preferences"), "primary")])

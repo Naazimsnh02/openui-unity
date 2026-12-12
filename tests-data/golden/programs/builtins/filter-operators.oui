@@ -1,0 +1,2 @@
+rows = [{n: 1, s: "alpha"}, {n: "2", s: "beta"}, {n: 3, s: "alphabet"}, {n: null, s: null}]
+root = Stack([Table([Col("==", @Filter(rows, "n", "==", 2).s), Col("!=", @Filter(rows, "n", "!=", 1).s), Col(">", @Filter(rows, "n", ">", 1).s), Col("<=", @Filter(rows, "n", "<=", 1).s), Col("contains", @Filter(rows, "s", "contains", "alpha").s), Col("unknown op", @Filter(rows, "n", "~", 1).s)])])

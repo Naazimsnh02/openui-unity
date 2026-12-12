@@ -1,0 +1,27 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "TextContent",
+          "props": {
+            "text": "Count without @: ",
+            "size": [
+              1,
+              2
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "errors": [],
+  "errorObjects": [],
+  "unresolved": [
+    "Count"
+  ],
+  "orphans": [],
+  "incomplete": false,
+  "state": {}
+}

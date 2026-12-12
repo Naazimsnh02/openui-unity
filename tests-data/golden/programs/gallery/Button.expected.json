@@ -1,0 +1,161 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "CardHeader",
+          "props": {
+            "title": "Invoice INV-2024-0187",
+            "subtitle": "Acme Logistics GmbH · due 15 Jan 2025 · €12,480.00"
+          }
+        },
+        {
+          "type": "Buttons",
+          "props": {
+            "buttons": [
+              {
+                "type": "Button",
+                "props": {
+                  "label": "Pay €12,480.00",
+                  "action": {
+                    "actions": [
+                      {
+                        "action": "OpenUrl",
+                        "args": [
+                          "https://billing.example.com/pay/INV-2024-0187"
+                        ]
+                      },
+                      {
+                        "action": "ToAssistant",
+                        "args": [
+                          "I paid invoice INV-2024-0187",
+                          {
+                            "invoice": "INV-2024-0187",
+                            "amount": 12480
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  "variant": "primary",
+                  "type": "normal",
+                  "size": "large"
+                }
+              },
+              {
+                "type": "Button",
+                "props": {
+                  "label": "Preview PDF",
+                  "action": {
+                    "actions": [
+                      {
+                        "action": "OpenUrl",
+                        "args": [
+                          "https://billing.example.com/invoices/INV-2024-0187.pdf"
+                        ]
+                      }
+                    ]
+                  },
+                  "variant": "secondary",
+                  "type": "normal",
+                  "size": "medium"
+                }
+              },
+              {
+                "type": "Button",
+                "props": {
+                  "label": "Remind me tomorrow",
+                  "variant": "tertiary",
+                  "type": "normal",
+                  "size": "small"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "Buttons",
+          "props": {
+            "buttons": [
+              {
+                "type": "Button",
+                "props": {
+                  "label": "XS",
+                  "action": {
+                    "actions": [
+                      {
+                        "action": "ToAssistant",
+                        "args": [
+                          "Extra small"
+                        ]
+                      }
+                    ]
+                  },
+                  "variant": "secondary",
+                  "type": "normal",
+                  "size": "extra-small"
+                }
+              },
+              {
+                "type": "Button",
+                "props": {
+                  "label": "Ask about late fees"
+                }
+              }
+            ],
+            "direction": "row"
+          }
+        },
+        {
+          "type": "Card",
+          "props": {
+            "children": [
+              {
+                "type": "TextContent",
+                "props": {
+                  "text": "Voiding an invoice cannot be undone.",
+                  "size": "small"
+                }
+              },
+              {
+                "type": "Buttons",
+                "props": {
+                  "buttons": [
+                    {
+                      "type": "Button",
+                      "props": {
+                        "label": "Void invoice",
+                        "action": {
+                          "actions": [
+                            {
+                              "action": "ToAssistant",
+                              "args": [
+                                "Void invoice INV-2024-0187"
+                              ]
+                            }
+                          ]
+                        },
+                        "variant": "primary",
+                        "type": "destructive",
+                        "size": "medium"
+                      }
+                    }
+                  ],
+                  "direction": "column"
+                }
+              }
+            ],
+            "variant": "sunk"
+          }
+        }
+      ]
+    }
+  },
+  "errors": [],
+  "errorObjects": [],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": false,
+  "state": {}
+}

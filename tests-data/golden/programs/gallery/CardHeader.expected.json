@@ -1,0 +1,98 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "Card",
+          "props": {
+            "children": [
+              {
+                "type": "CardHeader",
+                "props": {
+                  "title": "Monthly active users",
+                  "subtitle": "Nov 2024 · all platforms"
+                }
+              },
+              {
+                "type": "TextContent",
+                "props": {
+                  "text": "2,481,330 MAU, up 4.7% from October."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "Card",
+          "props": {
+            "children": [
+              {
+                "type": "CardHeader",
+                "props": {
+                  "title": "Top referrers"
+                }
+              },
+              {
+                "type": "Table",
+                "props": {
+                  "columns": [
+                    {
+                      "type": "Col",
+                      "props": {
+                        "label": "Source",
+                        "data": [
+                          "google.com",
+                          "news.ycombinator.com",
+                          "t.co"
+                        ]
+                      }
+                    },
+                    {
+                      "type": "Col",
+                      "props": {
+                        "label": "Visits",
+                        "data": [
+                          182400,
+                          41250,
+                          18920
+                        ],
+                        "type": "number"
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "Card",
+          "props": {
+            "children": [
+              {
+                "type": "CardHeader",
+                "props": {
+                  "subtitle": "Data refreshed every 15 minutes"
+                }
+              },
+              {
+                "type": "TextContent",
+                "props": {
+                  "text": "Last sync 09:45 UTC"
+                }
+              }
+            ],
+            "variant": "sunk"
+          }
+        }
+      ]
+    }
+  },
+  "errors": [],
+  "errorObjects": [],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": false,
+  "state": {}
+}

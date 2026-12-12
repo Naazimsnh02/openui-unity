@@ -1,0 +1,5 @@
+// SingleStackedBarChart: one bar split into labelled shares.
+root = Stack([title, disk, votes])
+title = TextContent("Storage and survey breakdowns", "large-heavy")
+disk = Card([CardHeader("MacBook storage · 512 GB", "118 GB free"), SingleStackedBarChart(["Apps", "Photos", "Documents", "System", "Free"], [142, 96, 61, 95, 118])])
+votes = Card([CardHeader("Customer survey (n = 2,140)", "How likely are you to recommend us?"), SingleStackedBarChart(["Promoters", "Passives", "Detractors"], [1284, 556, 300])])

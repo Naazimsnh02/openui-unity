@@ -1,0 +1,128 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "TextContent",
+          "props": {
+            "text": "Filter laptops",
+            "size": "large-heavy"
+          }
+        },
+        {
+          "type": "Form",
+          "props": {
+            "name": "laptopFilters",
+            "buttons": {
+              "type": "Buttons",
+              "props": {
+                "buttons": [
+                  {
+                    "type": "Button",
+                    "props": {
+                      "label": "Apply filters",
+                      "action": {
+                        "actions": [
+                          {
+                            "action": "ToAssistant",
+                            "args": [
+                              "Apply laptop filters"
+                            ]
+                          }
+                        ]
+                      },
+                      "variant": "primary"
+                    }
+                  }
+                ]
+              }
+            },
+            "fields": [
+              {
+                "type": "FormControl",
+                "props": {
+                  "label": "Price range (USD)",
+                  "input": {
+                    "type": "Slider",
+                    "props": {
+                      "name": "price",
+                      "variant": "continuous",
+                      "min": 0,
+                      "max": 3000,
+                      "step": 50,
+                      "defaultValue": [
+                        250,
+                        900
+                      ],
+                      "label": "Price",
+                      "rules": {
+                        "required": true
+                      },
+                      "value": {
+                        "$binding": "$price"
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "type": "FormControl",
+                "props": {
+                  "label": "Memory (GB)",
+                  "input": {
+                    "type": "Slider",
+                    "props": {
+                      "name": "ram",
+                      "variant": "discrete",
+                      "min": 8,
+                      "max": 64,
+                      "step": 8,
+                      "defaultValue": [
+                        16
+                      ],
+                      "label": "RAM"
+                    }
+                  }
+                }
+              },
+              {
+                "type": "FormControl",
+                "props": {
+                  "label": "Minimum rating",
+                  "input": {
+                    "type": "Slider",
+                    "props": {
+                      "name": "rating",
+                      "variant": "discrete",
+                      "min": 1,
+                      "max": 5
+                    }
+                  }
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "TextContent",
+          "props": {
+            "text": "Showing laptops from $250 to $900",
+            "size": "small"
+          }
+        }
+      ]
+    }
+  },
+  "errors": [],
+  "errorObjects": [],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": false,
+  "state": {
+    "$price": [
+      250,
+      900
+    ]
+  }
+}

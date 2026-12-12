@@ -1,0 +1,7 @@
+// MetricIndicatorWithStrikethrough: price with previous value, subtext and up/down trend, as a CompositeCardItem footer price.
+root = Stack([header, deals])
+header = InlineHeader("Black Friday deals", "Ends Monday 2 Dec, 23:59")
+deals = CompositeCardBlock([d1, d2, d3])
+d1 = CompositeCardItem("headphones", Text("text", "Sony WH-1000XM5", "Noise-cancelling headphones"), [Text("text", "30 h battery · multipoint")], {price: MetricIndicatorWithStrikethrough("$298", "Lowest price in 90 days", "$399", {direction: "down", value: 25}), button: Button("Buy now", @OpenUrl("https://shop.example.com/sony-wh1000xm5"), "primary")})
+d2 = CompositeCardItem("kindle", Text("text", "Kindle Paperwhite", "16 GB · 7\" display"), [Text("text", "Waterproof · 12 weeks battery")], {price: MetricIndicatorWithStrikethrough("$124.99", "Price went up after launch", "$109.99", {direction: "up", value: 13.6}), button: Button("Buy now", @OpenUrl("https://shop.example.com/kindle-paperwhite"), "primary")})
+d3 = CompositeCardItem("tile", Text("text", "Tile Mate 4-pack", "Bluetooth trackers"), [Text("text", "Works with iOS and Android")], {price: MetricIndicatorWithStrikethrough("$59.99", "Member price"), button: Button("Buy now", @OpenUrl("https://shop.example.com/tile-mate"), "primary")})

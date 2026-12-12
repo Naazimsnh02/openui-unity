@@ -1,0 +1,6 @@
+root = Stack([used])
+used = TextContent("Rendered")
+unused = TextContent("Never rendered")
+alsoUnused = Card([unused])
+$state = "states are never orphans"
+q = Query("listOrders", {}, {rows: []})

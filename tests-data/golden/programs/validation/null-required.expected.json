@@ -1,0 +1,56 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "TextContent",
+          "props": {
+            "text": "survivor"
+          }
+        }
+      ]
+    }
+  },
+  "errors": [
+    {
+      "code": "null-required",
+      "statementId": "root"
+    },
+    {
+      "code": "null-required",
+      "statementId": "root"
+    },
+    {
+      "code": "null-required",
+      "statementId": "root"
+    }
+  ],
+  "errorObjects": [
+    {
+      "source": "parser",
+      "code": "null-required",
+      "statementId": "root",
+      "component": "TextContent",
+      "path": "/text"
+    },
+    {
+      "source": "parser",
+      "code": "null-required",
+      "statementId": "root",
+      "component": "Callout",
+      "path": "/variant"
+    },
+    {
+      "source": "parser",
+      "code": "null-required",
+      "statementId": "root",
+      "component": "Series",
+      "path": "/category"
+    }
+  ],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": false,
+  "state": {}
+}

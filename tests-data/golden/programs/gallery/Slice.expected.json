@@ -1,0 +1,96 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "TextContent",
+          "props": {
+            "text": "Household budget · December 2024 (€3,420)",
+            "size": "large-heavy"
+          }
+        },
+        {
+          "type": "Stack",
+          "props": {
+            "children": [
+              {
+                "type": "PieChart",
+                "props": {
+                  "labels": [
+                    "Rent",
+                    "Groceries",
+                    "Transport",
+                    "Utilities",
+                    "Savings"
+                  ],
+                  "values": [
+                    1350,
+                    620,
+                    210,
+                    290,
+                    950
+                  ],
+                  "variant": "donut"
+                }
+              },
+              {
+                "type": "Stack",
+                "props": {
+                  "children": [
+                    {
+                      "type": "Slice",
+                      "props": {
+                        "category": "Rent",
+                        "value": 1350
+                      }
+                    },
+                    {
+                      "type": "Slice",
+                      "props": {
+                        "category": "Groceries",
+                        "value": 620
+                      }
+                    },
+                    {
+                      "type": "Slice",
+                      "props": {
+                        "category": "Transport",
+                        "value": 210
+                      }
+                    },
+                    {
+                      "type": "Slice",
+                      "props": {
+                        "category": "Utilities",
+                        "value": 290
+                      }
+                    },
+                    {
+                      "type": "Slice",
+                      "props": {
+                        "category": "Savings",
+                        "value": 950
+                      }
+                    }
+                  ],
+                  "direction": "column",
+                  "gap": "xs"
+                }
+              }
+            ],
+            "direction": "row",
+            "gap": "l",
+            "align": "center"
+          }
+        }
+      ]
+    }
+  },
+  "errors": [],
+  "errorObjects": [],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": false,
+  "state": {}
+}

@@ -1,0 +1,56 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "TextContent",
+          "props": {
+            "text": "Bitcoin closes the year above $93,000",
+            "size": "large-heavy"
+          }
+        },
+        {
+          "type": "TextContent",
+          "props": {
+            "text": "BTC/USD finished 31 Dec 2024 at $93,429, up 121% year over year.",
+            "size": "large"
+          }
+        },
+        {
+          "type": "TextContent",
+          "props": {
+            "text": "Spot ETF inflows totalled **$35.2B** in 2024, led by *IBIT* with $37.3B."
+          }
+        },
+        {
+          "type": "TextContent",
+          "props": {
+            "text": "Market data",
+            "size": "small-heavy"
+          }
+        },
+        {
+          "type": "TextContent",
+          "props": {
+            "text": "Prices from Coinbase, 00:00 UTC close. Not investment advice.",
+            "size": "small"
+          }
+        },
+        {
+          "type": "TextContent",
+          "props": {
+            "text": "Volatility (30d): 48.6%",
+            "size": "default"
+          }
+        }
+      ]
+    }
+  },
+  "errors": [],
+  "errorObjects": [],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": false,
+  "state": {}
+}

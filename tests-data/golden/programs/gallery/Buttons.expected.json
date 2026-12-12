@@ -1,0 +1,151 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "TextContent",
+          "props": {
+            "text": "Order #A-58213 shipped",
+            "size": "large-heavy"
+          }
+        },
+        {
+          "type": "Card",
+          "props": {
+            "children": [
+              {
+                "type": "TextContent",
+                "props": {
+                  "text": "2× Merino Crew Sweater (Navy, M) · $178.00 · arriving Thu 16 Jan"
+                }
+              },
+              {
+                "type": "Buttons",
+                "props": {
+                  "buttons": [
+                    {
+                      "type": "Button",
+                      "props": {
+                        "label": "Track package",
+                        "action": {
+                          "actions": [
+                            {
+                              "action": "OpenUrl",
+                              "args": [
+                                "https://track.example.com/A-58213"
+                              ]
+                            }
+                          ]
+                        },
+                        "variant": "primary"
+                      }
+                    },
+                    {
+                      "type": "Button",
+                      "props": {
+                        "label": "View receipt",
+                        "action": {
+                          "actions": [
+                            {
+                              "action": "ToAssistant",
+                              "args": [
+                                "Show receipt for A-58213"
+                              ]
+                            }
+                          ]
+                        },
+                        "variant": "secondary"
+                      }
+                    }
+                  ],
+                  "direction": "row"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "Card",
+          "props": {
+            "children": [
+              {
+                "type": "TextContent",
+                "props": {
+                  "text": "Need help with this order?"
+                }
+              },
+              {
+                "type": "Buttons",
+                "props": {
+                  "buttons": [
+                    {
+                      "type": "Button",
+                      "props": {
+                        "label": "Start a return",
+                        "action": {
+                          "actions": [
+                            {
+                              "action": "ToAssistant",
+                              "args": [
+                                "Start a return for A-58213"
+                              ]
+                            }
+                          ]
+                        },
+                        "variant": "secondary"
+                      }
+                    },
+                    {
+                      "type": "Button",
+                      "props": {
+                        "label": "Chat with support",
+                        "action": {
+                          "actions": [
+                            {
+                              "action": "ToAssistant",
+                              "args": [
+                                "Contact support"
+                              ]
+                            }
+                          ]
+                        },
+                        "variant": "tertiary"
+                      }
+                    },
+                    {
+                      "type": "Button",
+                      "props": {
+                        "label": "Cancel order",
+                        "action": {
+                          "actions": [
+                            {
+                              "action": "ToAssistant",
+                              "args": [
+                                "Cancel order A-58213"
+                              ]
+                            }
+                          ]
+                        },
+                        "variant": "primary",
+                        "type": "destructive"
+                      }
+                    }
+                  ],
+                  "direction": "column"
+                }
+              }
+            ],
+            "variant": "sunk"
+          }
+        }
+      ]
+    }
+  },
+  "errors": [],
+  "errorObjects": [],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": false,
+  "state": {}
+}

@@ -1,0 +1,32 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "EntityList",
+          "props": {
+            "rows": [
+              {
+                "left": "Visits",
+                "right": "12,480"
+              },
+              {
+                "left": "Bounce",
+                "rig": null,
+                "?": null
+              }
+            ],
+            "size": "default"
+          }
+        }
+      ]
+    }
+  },
+  "errors": [],
+  "errorObjects": [],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": true,
+  "state": {}
+}

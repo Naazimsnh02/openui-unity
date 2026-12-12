@@ -1,0 +1,2 @@
+root = Stack([row, row, Card([row])])
+row = Stack([Tag("Shared", null, "sm", "info"), TextContent("Referenced three times")], "row")

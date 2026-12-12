@@ -1,0 +1,74 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "TextContent",
+          "props": {
+            "text": "Open tickets: 2"
+          }
+        },
+        {
+          "type": "Table",
+          "props": {
+            "columns": [
+              {
+                "type": "Col",
+                "props": {
+                  "label": "ID",
+                  "data": [
+                    "T-1",
+                    "T-2"
+                  ]
+                }
+              },
+              {
+                "type": "Col",
+                "props": {
+                  "label": "Title",
+                  "data": [
+                    "Login fails",
+                    "Typo on pricing page"
+                  ]
+                }
+              },
+              {
+                "type": "Col",
+                "props": {
+                  "label": "Priority",
+                  "data": [
+                    {
+                      "type": "Tag",
+                      "props": {
+                        "text": "high",
+                        "size": "sm",
+                        "variant": "danger"
+                      }
+                    },
+                    {
+                      "type": "Tag",
+                      "props": {
+                        "text": "low",
+                        "size": "sm",
+                        "variant": "neutral"
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "errors": [],
+  "errorObjects": [],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": false,
+  "state": {
+    "$status": "open"
+  }
+}

@@ -1,0 +1,3 @@
+root = Stack([Table([Col("Name", data.rows.name), Col("City", data.rows.address.city), Col("First tag", firsts)]), TextContent(data.rows[1].name + " / " + data.meta["total"] + " / " + data.rows.length)])
+data = {rows: [{name: "Ada", address: {city: "London"}, tags: ["math"]}, {name: "Grace", address: {city: "Arlington"}, tags: ["navy", "cobol"]}, {name: "Linus", tags: []}], meta: {total: 3}}
+firsts = @Each(data.rows, "r", r.tags[0])

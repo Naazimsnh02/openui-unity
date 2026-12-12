@@ -1,0 +1,1 @@
+root = Stack([TextContent("Before"), Sparkline([1, 2, 3]), TextContent("After"), Card([Gauge(0.7)])])

@@ -1,0 +1,9 @@
+// Series: category name and values, including null for missing data, reused across charts.
+root = Stack([title, bars, lines])
+title = TextContent("Coffee exports by origin (thousand 60-kg bags)", "large-heavy")
+years = ["2020", "2021", "2022", "2023", "2024"]
+brazil = Series("Brazil", [44800, 36900, 39200, 44600, 41300])
+vietnam = Series("Vietnam", [26600, 25800, 27100, 26300, null])
+colombia = Series("Colombia", [12400, 12100, 11800, 10900, 12700])
+bars = BarChart(years, [brazil, vietnam, colombia], "grouped", "Crop year", "Bags (k)")
+lines = LineChart(years, [vietnam, colombia], "linear")

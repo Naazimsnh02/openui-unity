@@ -1,0 +1,1 @@
+root = Stack([Table([Col("v", [1 -2, -3, 4 - -5, -0.5e1, [1, -2].length])])])

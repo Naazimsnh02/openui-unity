@@ -1,0 +1,10 @@
+// ChipItem: value, label, optional icon and disabled.
+root = Stack([title, dietForm])
+title = TextContent("Dinner reservation — Osteria Marina, Sat 18 Jan, 20:00", "large-heavy")
+dietForm = Form("diet", btns, [fDiet])
+fDiet = FormControl("Dietary needs", Chips("dietary", "multiple", [cVegan, cGluten, cNuts, cHalal]), "Halal is not available at this location")
+cVegan = ChipItem("vegan", "Vegan", Icon("leaf", "food"))
+cGluten = ChipItem("gluten-free", "Gluten-free", Icon("wheat-off", "food"), false)
+cNuts = ChipItem("nut-allergy", "Nut allergy", Icon("nut", "food"))
+cHalal = ChipItem("halal", "Halal", null, true)
+btns = Buttons([Button("Confirm reservation", @ToAssistant("Confirm reservation"), "primary")])

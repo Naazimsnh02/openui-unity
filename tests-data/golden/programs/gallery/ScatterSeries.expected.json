@@ -1,0 +1,118 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "TextContent",
+          "props": {
+            "text": "Customer segments · annual spend vs visits",
+            "size": "large-heavy"
+          }
+        },
+        {
+          "type": "ScatterChart",
+          "props": {
+            "datasets": [
+              {
+                "type": "ScatterSeries",
+                "props": {
+                  "name": "Loyal",
+                  "points": [
+                    {
+                      "type": "Point",
+                      "props": {
+                        "x": 48,
+                        "y": 2140
+                      }
+                    },
+                    {
+                      "type": "Point",
+                      "props": {
+                        "x": 52,
+                        "y": 2380
+                      }
+                    },
+                    {
+                      "type": "Point",
+                      "props": {
+                        "x": 61,
+                        "y": 2910
+                      }
+                    },
+                    {
+                      "type": "Point",
+                      "props": {
+                        "x": 44,
+                        "y": 1980
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "type": "ScatterSeries",
+                "props": {
+                  "name": "Occasional",
+                  "points": [
+                    {
+                      "type": "Point",
+                      "props": {
+                        "x": 12,
+                        "y": 410
+                      }
+                    },
+                    {
+                      "type": "Point",
+                      "props": {
+                        "x": 9,
+                        "y": 360
+                      }
+                    },
+                    {
+                      "type": "Point",
+                      "props": {
+                        "x": 15,
+                        "y": 520
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "type": "ScatterSeries",
+                "props": {
+                  "name": "New (< 90 days)",
+                  "points": [
+                    {
+                      "type": "Point",
+                      "props": {
+                        "x": 3,
+                        "y": 85
+                      }
+                    },
+                    {
+                      "type": "Point",
+                      "props": {
+                        "x": 5,
+                        "y": 140
+                      }
+                    }
+                  ]
+                }
+              }
+            ],
+            "xLabel": "Visits per year",
+            "yLabel": "Spend ($)"
+          }
+        }
+      ]
+    }
+  },
+  "errors": [],
+  "errorObjects": [],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": false,
+  "state": {}
+}

@@ -1,0 +1,127 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "TextContent",
+          "props": {
+            "text": "Cloud spend · November 2024 ($48,310)",
+            "size": "large-heavy"
+          }
+        },
+        {
+          "type": "Stack",
+          "props": {
+            "children": [
+              {
+                "type": "Card",
+                "props": {
+                  "children": [
+                    {
+                      "type": "CardHeader",
+                      "props": {
+                        "title": "By service"
+                      }
+                    },
+                    {
+                      "type": "PieChart",
+                      "props": {
+                        "labels": [
+                          "Compute",
+                          "Storage",
+                          "Database",
+                          "Networking",
+                          "Other"
+                        ],
+                        "values": [
+                          21480,
+                          9320,
+                          11050,
+                          4120,
+                          2340
+                        ],
+                        "variant": "pie",
+                        "appearance": "circular"
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "type": "Card",
+                "props": {
+                  "children": [
+                    {
+                      "type": "CardHeader",
+                      "props": {
+                        "title": "By team"
+                      }
+                    },
+                    {
+                      "type": "PieChart",
+                      "props": {
+                        "labels": [
+                          "Platform",
+                          "Data",
+                          "Growth",
+                          "Mobile"
+                        ],
+                        "values": [
+                          19870,
+                          15240,
+                          8150,
+                          5050
+                        ],
+                        "variant": "donut"
+                      }
+                    }
+                  ]
+                }
+              }
+            ],
+            "direction": "row",
+            "gap": "m",
+            "align": "start",
+            "justify": "start",
+            "wrap": true
+          }
+        },
+        {
+          "type": "Card",
+          "props": {
+            "children": [
+              {
+                "type": "CardHeader",
+                "props": {
+                  "title": "Budget used"
+                }
+              },
+              {
+                "type": "PieChart",
+                "props": {
+                  "labels": [
+                    "Spent",
+                    "Remaining"
+                  ],
+                  "values": [
+                    48310,
+                    11690
+                  ],
+                  "variant": "donut",
+                  "appearance": "semiCircular"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "errors": [],
+  "errorObjects": [],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": false,
+  "state": {}
+}

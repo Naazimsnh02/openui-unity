@@ -1,0 +1,3 @@
+root = Stack([a, TextContent("after cycle")])
+a = Card([b])
+b = Card([a])

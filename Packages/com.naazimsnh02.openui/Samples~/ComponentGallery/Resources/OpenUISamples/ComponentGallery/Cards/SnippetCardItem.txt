@@ -1,0 +1,11 @@
+// SnippetCardItem: with and without id, IconText or ImageText on the left, Text, BoldText or nothing on the right.
+root = Stack([header, flight, hotel])
+header = InlineHeader("Trip to Tokyo", "Fri 7 Mar – Sun 16 Mar 2025")
+flight = SnippetCardBlock([fl1, fl2, fl3, fl4])
+fl1 = SnippetCardItem("outbound", IconText(Icon("plane-takeoff", "travel"), "info", "m", "SFO → HND", "NH 7 · 11:05"), BoldText("text", "Seat 24A"))
+fl2 = SnippetCardItem("return", IconText(Icon("plane-landing", "travel"), "info", "m", "HND → SFO", "NH 8 · 17:20"), BoldText("text", "Seat 31K"))
+fl3 = SnippetCardItem("baggage", IconText(Icon("luggage", "travel"), "neutral", "m", "Baggage", "2 × 23 kg"), Text("text", "Included"))
+fl4 = SnippetCardItem(null, IconText(Icon("ticket", "travel"), "neutral", "m", "Booking ref", "ANA"))
+hotel = SnippetCardBlock([ho1, ho2])
+ho1 = SnippetCardItem("hotel", ImageText("https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=96", "Hotel lobby", "Park Hyatt Tokyo", "Shinjuku"), Text("number", "¥412,000", "9 nights", "number"))
+ho2 = SnippetCardItem("ryokan", ImageText("https://images.unsplash.com/photo-1545569341-9eb8b30979d9?w=96", "Ryokan garden", "Hoshinoya Kyoto", "Arashiyama"), Text("number", "¥158,000", "2 nights", "number"))

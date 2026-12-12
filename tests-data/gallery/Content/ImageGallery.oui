@@ -1,0 +1,8 @@
+// ImageGallery: images with src, alt and details, plus an image with src only.
+root = Stack([title, gallery])
+title = TextContent("Kyoto in autumn · photo set", "large-heavy")
+gallery = ImageGallery([img1, img2, img3, img4])
+img1 = {src: "https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?w=800", alt: "Kiyomizu-dera at dusk", details: "Kiyomizu-dera · 18 Nov 2024 · f/2.8, 1/60 s"}
+img2 = {src: "https://images.unsplash.com/photo-1478436127897-769e1b3f0f36?w=800", alt: "Fushimi Inari gates", details: "Fushimi Inari · 19 Nov 2024"}
+img3 = {src: "https://images.unsplash.com/photo-1545569341-9eb8b30979d9?w=800", alt: "Maple leaves at Eikando"}
+img4 = {src: "https://images.unsplash.com/photo-1528360983277-13d401cdc186?w=800"}

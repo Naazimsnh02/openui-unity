@@ -1,0 +1,96 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "TextContent",
+          "props": {
+            "text": "Set up your team in Linewise",
+            "size": "large-heavy"
+          }
+        },
+        {
+          "type": "Form",
+          "props": {
+            "name": "onboarding",
+            "buttons": {
+              "type": "Buttons",
+              "props": {
+                "buttons": [
+                  {
+                    "type": "Button",
+                    "props": {
+                      "label": "Continue",
+                      "action": {
+                        "actions": [
+                          {
+                            "action": "ToAssistant",
+                            "args": [
+                              "Continue onboarding"
+                            ]
+                          }
+                        ]
+                      },
+                      "variant": "primary"
+                    }
+                  }
+                ]
+              }
+            },
+            "fields": [
+              {
+                "type": "FormControl",
+                "props": {
+                  "label": "Modules",
+                  "input": {
+                    "type": "CheckBoxGroup",
+                    "props": {
+                      "name": "modules",
+                      "items": [
+                        {
+                          "type": "CheckBoxItem",
+                          "props": {
+                            "label": "Roadmaps",
+                            "description": "Plan quarters and track milestones",
+                            "name": "roadmaps",
+                            "defaultChecked": true
+                          }
+                        },
+                        {
+                          "type": "CheckBoxItem",
+                          "props": {
+                            "label": "Issue tracking",
+                            "description": "Sprints, triage and SLAs",
+                            "name": "issues",
+                            "defaultChecked": true
+                          }
+                        },
+                        {
+                          "type": "CheckBoxItem",
+                          "props": {
+                            "label": "Docs",
+                            "description": "Specs and meeting notes",
+                            "name": "docs",
+                            "defaultChecked": false
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  "hint": "You can enable more later"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "errors": [],
+  "errorObjects": [],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": false,
+  "state": {}
+}

@@ -1,0 +1,106 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "InlineHeader",
+          "props": {
+            "heading": "Quarterly insights",
+            "description": "Q4 2024 · prepared 13 Dec"
+          }
+        },
+        {
+          "type": "ContextCardBlock",
+          "props": {
+            "items": [
+              {
+                "type": "ContextCardItem",
+                "props": {
+                  "id": "churn",
+                  "title": "Churn is down",
+                  "body": "Monthly churn fell to **1.8%**, the lowest since launch, after the onboarding redesign.",
+                  "bgColor": "gray"
+                }
+              },
+              {
+                "type": "ContextCardItem",
+                "props": {
+                  "id": "risk",
+                  "title": {
+                    "type": "Tag",
+                    "props": {
+                      "text": "At risk",
+                      "icon": {
+                        "type": "Icon",
+                        "props": {
+                          "name": "triangle-alert",
+                          "category": "status"
+                        }
+                      },
+                      "size": "sm",
+                      "variant": "danger"
+                    }
+                  },
+                  "body": "3 enterprise accounts worth **$412K ARR** renew in January with low usage.",
+                  "bgColor": "gray"
+                }
+              },
+              {
+                "type": "ContextCardItem",
+                "props": {
+                  "title": {
+                    "type": "Tag",
+                    "props": {
+                      "text": "Opportunity",
+                      "size": "sm",
+                      "variant": "success"
+                    }
+                  },
+                  "body": "EMEA pipeline grew **38%** quarter over quarter."
+                }
+              }
+            ],
+            "layout": "grid",
+            "responsive": true
+          }
+        },
+        {
+          "type": "ContextCardBlock",
+          "props": {
+            "items": [
+              {
+                "type": "ContextCardItem",
+                "props": {
+                  "id": "offsite",
+                  "title": "Team offsite",
+                  "body": "Barcelona, 22–24 January",
+                  "bgImageSrc": "https://images.unsplash.com/photo-1583422409516-2895a77efded?w=800",
+                  "bgImageAlt": "Barcelona skyline at dusk"
+                }
+              },
+              {
+                "type": "ContextCardItem",
+                "props": {
+                  "id": "launch",
+                  "title": "Product launch",
+                  "body": "Analytics 3.0 ships 4 February",
+                  "bgImageSrc": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800",
+                  "bgImageAlt": "Analytics dashboard on a laptop"
+                }
+              }
+            ],
+            "layout": "grid",
+            "responsive": true
+          }
+        }
+      ]
+    }
+  },
+  "errors": [],
+  "errorObjects": [],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": false,
+  "state": {}
+}

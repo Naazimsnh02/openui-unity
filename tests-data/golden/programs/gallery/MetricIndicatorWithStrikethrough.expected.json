@@ -1,0 +1,200 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "InlineHeader",
+          "props": {
+            "heading": "Black Friday deals",
+            "description": "Ends Monday 2 Dec, 23:59"
+          }
+        },
+        {
+          "type": "CompositeCardBlock",
+          "props": {
+            "items": [
+              {
+                "type": "CompositeCardItem",
+                "props": {
+                  "id": "headphones",
+                  "header": {
+                    "type": "Text",
+                    "props": {
+                      "variant": "text",
+                      "value": "Sony WH-1000XM5",
+                      "subtext": "Noise-cancelling headphones",
+                      "subtextVariant": "text",
+                      "size": "sm"
+                    }
+                  },
+                  "body": [
+                    {
+                      "type": "Text",
+                      "props": {
+                        "variant": "text",
+                        "value": "30 h battery · multipoint",
+                        "subtextVariant": "text",
+                        "size": "sm"
+                      }
+                    }
+                  ],
+                  "footer": {
+                    "price": {
+                      "type": "MetricIndicatorWithStrikethrough",
+                      "props": {
+                        "value": "$298",
+                        "subtext": "Lowest price in 90 days",
+                        "previousValue": "$399",
+                        "trend": {
+                          "direction": "down",
+                          "value": 25
+                        }
+                      }
+                    },
+                    "button": {
+                      "type": "Button",
+                      "props": {
+                        "label": "Buy now",
+                        "action": {
+                          "actions": [
+                            {
+                              "action": "OpenUrl",
+                              "args": [
+                                "https://shop.example.com/sony-wh1000xm5"
+                              ]
+                            }
+                          ]
+                        },
+                        "variant": "primary"
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "type": "CompositeCardItem",
+                "props": {
+                  "id": "kindle",
+                  "header": {
+                    "type": "Text",
+                    "props": {
+                      "variant": "text",
+                      "value": "Kindle Paperwhite",
+                      "subtext": "16 GB · 7\" display",
+                      "subtextVariant": "text",
+                      "size": "sm"
+                    }
+                  },
+                  "body": [
+                    {
+                      "type": "Text",
+                      "props": {
+                        "variant": "text",
+                        "value": "Waterproof · 12 weeks battery",
+                        "subtextVariant": "text",
+                        "size": "sm"
+                      }
+                    }
+                  ],
+                  "footer": {
+                    "price": {
+                      "type": "MetricIndicatorWithStrikethrough",
+                      "props": {
+                        "value": "$124.99",
+                        "subtext": "Price went up after launch",
+                        "previousValue": "$109.99",
+                        "trend": {
+                          "direction": "up",
+                          "value": 13.6
+                        }
+                      }
+                    },
+                    "button": {
+                      "type": "Button",
+                      "props": {
+                        "label": "Buy now",
+                        "action": {
+                          "actions": [
+                            {
+                              "action": "OpenUrl",
+                              "args": [
+                                "https://shop.example.com/kindle-paperwhite"
+                              ]
+                            }
+                          ]
+                        },
+                        "variant": "primary"
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "type": "CompositeCardItem",
+                "props": {
+                  "id": "tile",
+                  "header": {
+                    "type": "Text",
+                    "props": {
+                      "variant": "text",
+                      "value": "Tile Mate 4-pack",
+                      "subtext": "Bluetooth trackers",
+                      "subtextVariant": "text",
+                      "size": "sm"
+                    }
+                  },
+                  "body": [
+                    {
+                      "type": "Text",
+                      "props": {
+                        "variant": "text",
+                        "value": "Works with iOS and Android",
+                        "subtextVariant": "text",
+                        "size": "sm"
+                      }
+                    }
+                  ],
+                  "footer": {
+                    "price": {
+                      "type": "MetricIndicatorWithStrikethrough",
+                      "props": {
+                        "value": "$59.99",
+                        "subtext": "Member price"
+                      }
+                    },
+                    "button": {
+                      "type": "Button",
+                      "props": {
+                        "label": "Buy now",
+                        "action": {
+                          "actions": [
+                            {
+                              "action": "OpenUrl",
+                              "args": [
+                                "https://shop.example.com/tile-mate"
+                              ]
+                            }
+                          ]
+                        },
+                        "variant": "primary"
+                      }
+                    }
+                  }
+                }
+              }
+            ],
+            "layout": "grid",
+            "responsive": true
+          }
+        }
+      ]
+    }
+  },
+  "errors": [],
+  "errorObjects": [],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": false,
+  "state": {}
+}

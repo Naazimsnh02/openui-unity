@@ -1,0 +1,8 @@
+// ScatterChart: several datasets, axis labels, and points with and without z.
+root = Stack([title, chart, plain])
+title = TextContent("Used cars · price vs mileage (Dec 2024 listings)", "large-heavy")
+chart = ScatterChart([golf, civic, model3], "Mileage (thousand km)", "Price (€k)")
+golf = ScatterSeries("VW Golf", [Point(12, 27.9), Point(45, 21.5), Point(88, 15.2), Point(130, 10.4)])
+civic = ScatterSeries("Honda Civic", [Point(20, 26.1), Point(60, 19.8), Point(110, 13.9)])
+model3 = ScatterSeries("Tesla Model 3", [Point(15, 38.5, 4), Point(52, 31.0, 7), Point(98, 24.2, 3)])
+plain = ScatterChart([ScatterSeries("All listings", [Point(5, 30), Point(70, 18)])])

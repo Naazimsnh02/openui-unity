@@ -1,0 +1,148 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "InlineHeader",
+          "props": {
+            "heading": "Neighbourhood guide",
+            "description": "Lisbon · picked for a 4-night stay"
+          }
+        },
+        {
+          "type": "ContextCardBlock",
+          "props": {
+            "items": [
+              {
+                "type": "ContextCardItem",
+                "props": {
+                  "id": "alfama",
+                  "title": "Alfama",
+                  "body": "Lisbon's oldest district: **fado bars**, tiled facades and steep lanes down to the river.",
+                  "bgColor": "gray"
+                }
+              },
+              {
+                "type": "ContextCardItem",
+                "props": {
+                  "id": "principe-real",
+                  "title": "Príncipe Real",
+                  "body": "Leafy squares, concept stores and the best **sunset viewpoint** in town.",
+                  "bgColor": "gray"
+                }
+              }
+            ],
+            "layout": "grid",
+            "responsive": true,
+            "action": {
+              "actions": [
+                {
+                  "action": "ToAssistant",
+                  "args": [
+                    "Compare these neighbourhoods for a family"
+                  ]
+                }
+              ]
+            },
+            "gap": "l"
+          }
+        },
+        {
+          "type": "InlineHeader",
+          "props": {
+            "heading": "Day trips"
+          }
+        },
+        {
+          "type": "ContextCardBlock",
+          "props": {
+            "items": [
+              {
+                "type": "ContextCardItem",
+                "props": {
+                  "id": "sintra",
+                  "title": {
+                    "type": "Tag",
+                    "props": {
+                      "text": "40 min by train",
+                      "icon": {
+                        "type": "Icon",
+                        "props": {
+                          "name": "train-front",
+                          "category": "travel"
+                        }
+                      },
+                      "size": "sm",
+                      "variant": "info"
+                    }
+                  },
+                  "body": "**Sintra** — Pena Palace and Quinta da Regaleira.",
+                  "bgImageSrc": "https://images.unsplash.com/photo-1585208798174-6cedd86e019a?w=800",
+                  "bgImageAlt": "Pena Palace on a hill"
+                }
+              },
+              {
+                "type": "ContextCardItem",
+                "props": {
+                  "id": "cascais",
+                  "title": {
+                    "type": "Tag",
+                    "props": {
+                      "text": "35 min by train",
+                      "icon": {
+                        "type": "Icon",
+                        "props": {
+                          "name": "train-front",
+                          "category": "travel"
+                        }
+                      },
+                      "size": "sm",
+                      "variant": "info"
+                    }
+                  },
+                  "body": "**Cascais** — beaches and a seaside promenade.",
+                  "bgImageSrc": "https://images.unsplash.com/photo-1555881400-74d7acaacd8b?w=800",
+                  "bgImageAlt": "Cascais harbour"
+                }
+              },
+              {
+                "type": "ContextCardItem",
+                "props": {
+                  "id": "evora",
+                  "title": {
+                    "type": "Tag",
+                    "props": {
+                      "text": "1 h 30 by bus",
+                      "icon": {
+                        "type": "Icon",
+                        "props": {
+                          "name": "bus",
+                          "category": "travel"
+                        }
+                      },
+                      "size": "sm",
+                      "variant": "warning"
+                    }
+                  },
+                  "body": "**Évora** — Roman temple and the Chapel of Bones.",
+                  "bgImageSrc": "https://images.unsplash.com/photo-1600256698484-7a0e2b5ba95d?w=800",
+                  "bgImageAlt": "Roman temple in Évora"
+                }
+              }
+            ],
+            "layout": "carousel",
+            "responsive": false,
+            "gap": 8
+          }
+        }
+      ]
+    }
+  },
+  "errors": [],
+  "errorObjects": [],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": false,
+  "state": {}
+}

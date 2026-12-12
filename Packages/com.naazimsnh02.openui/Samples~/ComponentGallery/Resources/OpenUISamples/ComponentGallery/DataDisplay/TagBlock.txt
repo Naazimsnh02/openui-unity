@@ -1,0 +1,7 @@
+// TagBlock: tag rows in all three sizes (sm, md, lg) for a travel listing.
+root = Stack([header, card])
+header = CardHeader("Villa Serena, Amalfi Coast", "4 bedrooms · sleeps 8 · from €640 / night")
+card = Card([InlineHeader("Amenities", "Everything included in the nightly rate"), amenities, InlineHeader("Nearby", "Within a 10 minute walk"), nearby, InlineHeader("Highlights"), highlights])
+amenities = TagBlock(["Infinity pool", "Sea view", "Air conditioning", "Wi-Fi 500 Mbps", "Private chef on request", "Free parking"], "sm")
+nearby = TagBlock(["Positano beach", "Ferry to Capri", "Da Vincenzo trattoria", "Pharmacy"], "md")
+highlights = TagBlock(["Superhost", "4.97 ★ (212 reviews)"], "lg")

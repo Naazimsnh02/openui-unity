@@ -1,0 +1,7 @@
+// LineChart: linear, natural and step variants with axis labels, height and a missing value.
+root = Stack([title, tabs])
+title = TextContent("Website traffic · 1–14 Dec 2024", "large-heavy")
+tabs = Tabs([TabItem("linear", "Linear", [LineChart(days, [visits, signups], "linear", "Day", "Sessions", 260)]), TabItem("natural", "Smooth", [LineChart(days, [visits, signups], "natural", "Day", "Sessions")]), TabItem("step", "Step", [LineChart(days, [visits], "step", "Day", "Sessions", 200)])])
+days = ["1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14"]
+visits = Series("Sessions", [8420, 9105, 8890, 9760, 10230, 7410, 6980, 9850, 10420, 11030, null, 11880, 8120, 7650])
+signups = Series("Sign-ups", [312, 340, 328, 365, 401, 255, 230, 372, 398, 427, null, 455, 290, 271])

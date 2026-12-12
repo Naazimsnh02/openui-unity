@@ -1,0 +1,7 @@
+{
+  "name": "OpenUI.Samples.ComponentGallery",
+  "rootNamespace": "OpenUI.Samples.ComponentGallery",
+  "references": ["OpenUI.Lang", "OpenUI.UIToolkit", "OpenUI.Components", "OpenUI.Net"],
+  "allowUnsafeCode": false,
+  "autoReferenced": true
+}

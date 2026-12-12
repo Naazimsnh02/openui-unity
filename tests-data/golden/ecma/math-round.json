@@ -1,0 +1,178 @@
+[
+  {
+    "input": 0.5,
+    "output": 1
+  },
+  {
+    "input": 1.5,
+    "output": 2
+  },
+  {
+    "input": 2.5,
+    "output": 3
+  },
+  {
+    "input": 3.5,
+    "output": 4
+  },
+  {
+    "input": -0.5,
+    "output": "-0"
+  },
+  {
+    "input": -1.5,
+    "output": -1
+  },
+  {
+    "input": -2.5,
+    "output": -2
+  },
+  {
+    "input": -3.5,
+    "output": -3
+  },
+  {
+    "input": 0.49999999999999994,
+    "output": 0
+  },
+  {
+    "input": -0.49999999999999994,
+    "output": "-0"
+  },
+  {
+    "input": 0.4,
+    "output": 0
+  },
+  {
+    "input": -0.4,
+    "output": "-0"
+  },
+  {
+    "input": 0.6,
+    "output": 1
+  },
+  {
+    "input": -0.6,
+    "output": -1
+  },
+  {
+    "input": 0,
+    "output": 0
+  },
+  {
+    "input": "-0",
+    "output": "-0"
+  },
+  {
+    "input": 1,
+    "output": 1
+  },
+  {
+    "input": -1,
+    "output": -1
+  },
+  {
+    "input": 4503599627370496,
+    "output": 4503599627370496
+  },
+  {
+    "input": 4503599627370495.5,
+    "output": 4503599627370496
+  },
+  {
+    "input": -4503599627370496,
+    "output": -4503599627370496
+  },
+  {
+    "input": 9007199254740992,
+    "output": 9007199254740992
+  },
+  {
+    "input": 4503599627370495.5,
+    "output": 4503599627370496
+  },
+  {
+    "input": -4503599627370495.5,
+    "output": -4503599627370495
+  },
+  {
+    "input": 1e+21,
+    "output": 1e+21
+  },
+  {
+    "input": -1e+21,
+    "output": -1e+21
+  },
+  {
+    "input": 5e-324,
+    "output": 0
+  },
+  {
+    "input": -5e-324,
+    "output": "-0"
+  },
+  {
+    "input": "NaN",
+    "output": "NaN"
+  },
+  {
+    "input": "Infinity",
+    "output": "Infinity"
+  },
+  {
+    "input": "-Infinity",
+    "output": "-Infinity"
+  },
+  {
+    "input": 1234.5,
+    "output": 1235
+  },
+  {
+    "input": -1234.5,
+    "output": -1234
+  },
+  {
+    "input": 100.49999999999999,
+    "output": 100
+  },
+  {
+    "input": 100.5,
+    "output": 101
+  },
+  {
+    "input": 100.49999999999999,
+    "output": 100
+  },
+  {
+    "input": 434.99999999999994,
+    "output": 435
+  },
+  {
+    "input": 267.5,
+    "output": 268
+  },
+  {
+    "input": 14.5,
+    "output": 15
+  },
+  {
+    "input": -14.5,
+    "output": -14
+  },
+  {
+    "input": 0.5000000000000001,
+    "output": 1
+  },
+  {
+    "input": 1000000000000000.5,
+    "output": 1000000000000001
+  },
+  {
+    "input": -1000000000000000.5,
+    "output": -1000000000000000
+  },
+  {
+    "input": 123456,
+    "output": 123456
+  }
+]

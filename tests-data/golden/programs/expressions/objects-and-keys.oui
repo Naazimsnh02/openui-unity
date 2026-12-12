@@ -1,0 +1,3 @@
+root = Stack([EntityList(rows, "default", {left: "Metric", right: "Value"}, {left: "Total", right: "" + total, rightVariant: "number"})])
+rows = [{left: "Visits", right: "12,480", rightVariant: "number"}, {"left": "Bounce rate", 'right': "41%"}, {left: Stack, right: "keys may be component names"}]
+total = 12480 + 41

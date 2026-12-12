@@ -1,0 +1,9 @@
+// RadioGroup: items, defaultValue, rules and a $binding.
+root = Stack([title, payForm, chosen])
+$payment = "card"
+title = TextContent("Checkout — 3 items, $184.97", "large-heavy")
+payForm = Form("payment", btns, [fMethod, fShip])
+fMethod = FormControl("Payment method", RadioGroup("method", [RadioItem("Credit card", "Visa, Mastercard, Amex", "card"), RadioItem("PayPal", "You'll be redirected", "paypal"), RadioItem("Bank transfer", "2–3 business days", "bank")], "card", {required: true}, $payment))
+fShip = FormControl("Shipping", RadioGroup("shipping", [RadioItem("Standard", "Free, 4–6 days", "standard"), RadioItem("Express", "$14.99, 1–2 days", "express")]))
+chosen = TextContent($payment == "bank" ? "We'll email IBAN details after you place the order." : "You'll pay securely at the next step.", "small")
+btns = Buttons([Button("Place order", @ToAssistant("Place order"), "primary")])

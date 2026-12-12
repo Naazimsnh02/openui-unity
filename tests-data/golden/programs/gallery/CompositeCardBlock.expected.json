@@ -1,0 +1,321 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "InlineHeader",
+          "props": {
+            "heading": "Recommended laptops",
+            "description": "Based on your budget of $1,500"
+          }
+        },
+        {
+          "type": "CompositeCardBlock",
+          "props": {
+            "items": [
+              {
+                "type": "CompositeCardItem",
+                "props": {
+                  "id": "mba-15",
+                  "header": {
+                    "type": "IconText",
+                    "props": {
+                      "icon": {
+                        "type": "Icon",
+                        "props": {
+                          "name": "laptop",
+                          "category": "devices"
+                        }
+                      },
+                      "iconVariant": "neutral",
+                      "iconSize": "m",
+                      "title": "MacBook Air 15\"",
+                      "subtitle": "M3 · 16 GB · 512 GB",
+                      "bold": true,
+                      "layout": "horizontal"
+                    }
+                  },
+                  "body": [
+                    {
+                      "type": "Text",
+                      "props": {
+                        "variant": "text",
+                        "value": "18-hour battery, fanless, 1.51 kg",
+                        "subtextVariant": "text",
+                        "size": "sm"
+                      }
+                    },
+                    {
+                      "type": "TagBlock",
+                      "props": {
+                        "tags": [
+                          "Best seller",
+                          "Free shipping"
+                        ],
+                        "size": "sm"
+                      }
+                    }
+                  ],
+                  "footer": {
+                    "price": {
+                      "type": "BoldText",
+                      "props": {
+                        "variant": "number",
+                        "value": "$1,499",
+                        "subtextVariant": "text",
+                        "size": "sm"
+                      }
+                    },
+                    "button": {
+                      "type": "Button",
+                      "props": {
+                        "label": "Add to cart",
+                        "action": {
+                          "actions": [
+                            {
+                              "action": "ToAssistant",
+                              "args": [
+                                "Add MacBook Air 15 to cart"
+                              ]
+                            }
+                          ]
+                        },
+                        "variant": "primary"
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "type": "CompositeCardItem",
+                "props": {
+                  "id": "xps-14",
+                  "header": {
+                    "type": "IconText",
+                    "props": {
+                      "icon": {
+                        "type": "Icon",
+                        "props": {
+                          "name": "laptop",
+                          "category": "devices"
+                        }
+                      },
+                      "iconVariant": "neutral",
+                      "iconSize": "m",
+                      "title": "Dell XPS 14",
+                      "subtitle": "Core Ultra 7 · 16 GB · 1 TB",
+                      "bold": true,
+                      "layout": "horizontal"
+                    }
+                  },
+                  "body": [
+                    {
+                      "type": "Text",
+                      "props": {
+                        "variant": "text",
+                        "value": "OLED 3.2K display, 1.68 kg",
+                        "subtextVariant": "text",
+                        "size": "sm"
+                      }
+                    },
+                    {
+                      "type": "TagBlock",
+                      "props": {
+                        "tags": [
+                          "New",
+                          "Ships in 2 days"
+                        ],
+                        "size": "sm"
+                      }
+                    }
+                  ],
+                  "footer": {
+                    "price": {
+                      "type": "BoldText",
+                      "props": {
+                        "variant": "number",
+                        "value": "$1,399",
+                        "subtextVariant": "text",
+                        "size": "sm"
+                      }
+                    },
+                    "button": {
+                      "type": "Button",
+                      "props": {
+                        "label": "Add to cart",
+                        "action": {
+                          "actions": [
+                            {
+                              "action": "ToAssistant",
+                              "args": [
+                                "Add Dell XPS 14 to cart"
+                              ]
+                            }
+                          ]
+                        },
+                        "variant": "primary"
+                      }
+                    }
+                  }
+                }
+              }
+            ],
+            "layout": "grid",
+            "responsive": true,
+            "action": {
+              "actions": [
+                {
+                  "action": "ToAssistant",
+                  "args": [
+                    "Compare these two laptops"
+                  ]
+                }
+              ]
+            },
+            "gap": "m"
+          }
+        },
+        {
+          "type": "InlineHeader",
+          "props": {
+            "heading": "Accessories"
+          }
+        },
+        {
+          "type": "CompositeCardBlock",
+          "props": {
+            "items": [
+              {
+                "type": "CompositeCardItem",
+                "props": {
+                  "id": "mouse",
+                  "header": {
+                    "type": "Text",
+                    "props": {
+                      "variant": "text",
+                      "value": "MX Master 3S",
+                      "subtext": "Logitech",
+                      "subtextVariant": "text",
+                      "size": "sm"
+                    }
+                  },
+                  "body": [
+                    {
+                      "type": "MetricIndicatorInline",
+                      "props": {
+                        "value": "4.8 ★",
+                        "subtext": "9,214 reviews"
+                      }
+                    }
+                  ],
+                  "footer": {
+                    "price": {
+                      "type": "MetricIndicatorWithStrikethrough",
+                      "props": {
+                        "value": "$79.99",
+                        "subtext": "Holiday deal",
+                        "previousValue": "$99.99",
+                        "trend": {
+                          "direction": "down",
+                          "value": 20
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "type": "CompositeCardItem",
+                "props": {
+                  "id": "hub",
+                  "header": {
+                    "type": "Text",
+                    "props": {
+                      "variant": "text",
+                      "value": "USB-C Hub 7-in-1",
+                      "subtext": "Anker",
+                      "subtextVariant": "text",
+                      "size": "sm"
+                    }
+                  },
+                  "body": [
+                    {
+                      "type": "MetricIndicatorInline",
+                      "props": {
+                        "value": "4.6 ★",
+                        "subtext": "21,880 reviews"
+                      }
+                    }
+                  ],
+                  "footer": {
+                    "price": {
+                      "type": "MetricIndicatorWithStrikethrough",
+                      "props": {
+                        "value": "$35.99",
+                        "subtext": "Holiday deal",
+                        "previousValue": "$49.99",
+                        "trend": {
+                          "direction": "down",
+                          "value": 28
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "type": "CompositeCardItem",
+                "props": {
+                  "id": "sleeve",
+                  "header": {
+                    "type": "Text",
+                    "props": {
+                      "variant": "text",
+                      "value": "Laptop Sleeve 15\"",
+                      "subtext": "Bellroy",
+                      "subtextVariant": "text",
+                      "size": "sm"
+                    }
+                  },
+                  "body": [
+                    {
+                      "type": "MetricIndicatorInline",
+                      "props": {
+                        "value": "4.7 ★",
+                        "subtext": "1,302 reviews"
+                      }
+                    }
+                  ],
+                  "footer": {
+                    "price": {
+                      "type": "MetricIndicatorWithStrikethrough",
+                      "props": {
+                        "value": "$69.00",
+                        "subtext": "Price drop",
+                        "previousValue": "$79.00",
+                        "trend": {
+                          "direction": "down",
+                          "value": 13
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            ],
+            "layout": "carousel",
+            "responsive": false,
+            "gap": 12
+          }
+        }
+      ]
+    }
+  },
+  "errors": [],
+  "errorObjects": [],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": false,
+  "state": {}
+}

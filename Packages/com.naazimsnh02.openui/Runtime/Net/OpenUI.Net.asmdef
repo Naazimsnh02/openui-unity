@@ -1,0 +1,8 @@
+{
+  "name": "OpenUI.Net",
+  "rootNamespace": "OpenUI.Net",
+  "references": ["OpenUI.Lang"],
+  
+  "allowUnsafeCode": false,
+  "autoReferenced": true
+}

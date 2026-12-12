@@ -1,0 +1,299 @@
+/*
+ * DataDisplay: Icon, Tag, TagBlock, ListBlock/ListItem, EntityList. Look follows react-ui.
+ * Uses the D3 tokens --oui-color-highlight (defined again here so this sheet works alone).
+ */
+.oui-theme-dark {
+    --oui-color-highlight: rgba(255, 255, 255, 0.06);
+}
+
+.oui-theme-light {
+    --oui-color-highlight: rgba(9, 9, 11, 0.05);
+}
+
+/* Icon */
+.oui-icon--standalone {
+    font-size: 16px;
+    color: var(--oui-color-foreground);
+    align-self: flex-start;
+}
+
+/* Tag */
+.oui-tag {
+    flex-direction: row;
+    align-items: center;
+    align-self: flex-start;
+    overflow: hidden;
+    max-width: 100%;
+    flex-shrink: 1;
+    height: 32px;
+    padding: 0 var(--oui-space-2);
+    border-radius: var(--oui-radius-md);
+    background-color: var(--oui-color-highlight);
+    color: var(--oui-color-foreground);
+    font-size: var(--oui-font-size-md);
+}
+
+.oui-tag__text {
+    margin: 0;
+    padding: 0;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    overflow: hidden;
+    flex-shrink: 1;
+}
+
+.oui-tag__icon {
+    font-size: 14px;
+    margin-right: var(--oui-space-1-5);
+}
+
+.oui-tag--sm {
+    height: 24px;
+    padding: 0 var(--oui-space-1-5);
+    font-size: var(--oui-font-size-sm);
+}
+
+.oui-tag--sm .oui-tag__icon {
+    font-size: 12px;
+    margin-right: var(--oui-space-1);
+}
+
+.oui-tag--lg {
+    height: 36px;
+    padding: 0 var(--oui-space-3);
+    border-radius: var(--oui-radius-lg);
+    font-size: var(--oui-font-size-lg);
+}
+
+.oui-tag--neutral { background-color: var(--oui-color-highlight); color: var(--oui-color-foreground); }
+.oui-tag--info { background-color: var(--oui-color-info-soft); color: var(--oui-color-info); }
+.oui-tag--success { background-color: var(--oui-color-success-soft); color: var(--oui-color-success); }
+.oui-tag--warning { background-color: var(--oui-color-warning-soft); color: var(--oui-color-warning); }
+.oui-tag--danger { background-color: var(--oui-color-danger-soft); color: var(--oui-color-danger); }
+
+/* TagBlock: wrapping row; tags carry right/bottom margins, the block pulls the last row's back. */
+.oui-tag-block {
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    width: 100%;
+}
+
+.oui-tag-block__tag {
+    margin: 0 var(--oui-space-2) var(--oui-space-2) 0;
+}
+
+.oui-tag-block {
+    margin-bottom: -8px;
+}
+
+/* ListBlock / ListItem */
+.oui-list-block {
+    flex-direction: column;
+    width: 100%;
+}
+
+.oui-list-item {
+    flex-direction: column;
+    width: 100%;
+}
+
+.oui-list-item--gap {
+    margin-top: 18px;
+}
+
+.oui-list-item--small.oui-list-item--gap {
+    margin-top: var(--oui-space-3);
+}
+
+.oui-list-item--clickable {
+    border-bottom-width: var(--oui-border-width);
+    border-color: var(--oui-color-border);
+    padding-bottom: var(--oui-space-3);
+}
+
+.oui-list-item--clickable.oui-list-item--last {
+    border-bottom-width: 0;
+    padding-bottom: 0;
+}
+
+.oui-list-item__row {
+    flex-direction: row;
+    align-items: flex-start;
+}
+
+.oui-list-item__row--center {
+    align-items: center;
+}
+
+.oui-list-item--clickable > .oui-list-item__row {
+    cursor: link;
+}
+
+.oui-list-item__indicator {
+    width: 40px;
+    height: 40px;
+    margin-top: var(--oui-space-1);
+    margin-right: var(--oui-space-3);
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    border-radius: var(--oui-radius-lg);
+    background-color: var(--oui-color-highlight);
+    transition-property: scale, background-color;
+    transition-duration: 160ms, 160ms;
+}
+
+.oui-list-item__indicator--compact {
+    width: 24px;
+    height: 24px;
+    margin-top: 0;
+    border-radius: var(--oui-radius-md);
+}
+
+.oui-list-item--small .oui-list-item__indicator {
+    width: 36px;
+    height: 36px;
+    margin-right: 10px;
+}
+
+.oui-list-item--small .oui-list-item__indicator--compact {
+    width: 20px;
+    height: 20px;
+}
+
+.oui-list-item--clickable:hover .oui-list-item__indicator {
+    scale: 1.08 1.08;
+    background-color: var(--oui-color-muted-strong);
+}
+
+.oui-list-item__number {
+    margin: 0;
+    padding: 0;
+    color: var(--oui-color-muted-foreground);
+    font-size: var(--oui-font-size-md);
+    -unity-text-align: middle-center;
+}
+
+.oui-list-item--small .oui-list-item__number {
+    font-size: var(--oui-font-size-sm);
+}
+
+.oui-list-item__image {
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+}
+
+.oui-list-item__content {
+    flex-grow: 1;
+    flex-shrink: 1;
+    min-width: 0;
+}
+
+.oui-list-item__title,
+.oui-list-item__subtitle,
+.oui-list-item__action-label {
+    margin: 0;
+    padding: 0;
+    white-space: normal;
+    font-size: var(--oui-font-size-lg);
+}
+
+.oui-list-item__title { color: var(--oui-color-foreground); }
+.oui-list-item__subtitle { color: var(--oui-color-muted-foreground); }
+
+.oui-list-item--small .oui-list-item__title,
+.oui-list-item--small .oui-list-item__subtitle,
+.oui-list-item--small .oui-list-item__action-label {
+    font-size: var(--oui-font-size-md);
+}
+
+.oui-list-item__action {
+    flex-direction: row;
+    align-items: center;
+    flex-shrink: 0;
+    margin-left: var(--oui-space-3);
+    color: var(--oui-color-muted-foreground);
+}
+
+.oui-list-item__action-label {
+    color: var(--oui-color-muted-foreground);
+    margin-right: var(--oui-space-1);
+}
+
+.oui-list-item__chevron {
+    font-size: 16px;
+    color: var(--oui-color-muted-foreground);
+}
+
+.oui-list-item--clickable:hover .oui-list-item__action-label,
+.oui-list-item--clickable:hover .oui-list-item__chevron {
+    color: var(--oui-color-foreground);
+}
+
+/* EntityList */
+.oui-entity-list {
+    flex-direction: column;
+    width: 100%;
+}
+
+.oui-entity-list__row {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: var(--oui-space-3) 0;
+    border-bottom-width: var(--oui-border-width);
+    border-color: var(--oui-color-border);
+}
+
+.oui-entity-list__row--last {
+    border-bottom-width: 0;
+}
+
+.oui-entity-list__left,
+.oui-entity-list__right {
+    flex-grow: 1;
+    flex-shrink: 1;
+    flex-basis: 0;
+    min-width: 0;
+    margin: 0;
+    padding: 0;
+    white-space: normal;
+    color: var(--oui-color-foreground);
+    font-size: var(--oui-font-size-lg);
+}
+
+.oui-entity-list__left {
+    margin-right: var(--oui-space-3);
+}
+
+/* The value sizes to its text and hugs the right edge; the label takes the rest and wraps. */
+.oui-entity-list__right {
+    flex-grow: 0;
+    flex-basis: auto;
+    -unity-text-align: upper-right;
+    -unity-font-style: bold;
+}
+
+.oui-entity-list__row--header .oui-entity-list__left,
+.oui-entity-list__row--header .oui-entity-list__right {
+    color: var(--oui-color-muted-foreground);
+    -unity-font-style: normal;
+}
+
+.oui-entity-list__row--footer .oui-entity-list__right {
+    font-size: var(--oui-font-size-xl);
+}
+
+.oui-entity-list--small .oui-entity-list__row {
+    padding: var(--oui-space-2) 0;
+}
+
+.oui-entity-list--small .oui-entity-list__left,
+.oui-entity-list--small .oui-entity-list__right {
+    font-size: var(--oui-font-size-md);
+}

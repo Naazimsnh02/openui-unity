@@ -1,0 +1,246 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "TextContent",
+          "props": {
+            "text": "Website traffic · 1–14 Dec 2024",
+            "size": "large-heavy"
+          }
+        },
+        {
+          "type": "Tabs",
+          "props": {
+            "items": [
+              {
+                "type": "TabItem",
+                "props": {
+                  "value": "linear",
+                  "trigger": "Linear",
+                  "content": [
+                    {
+                      "type": "LineChart",
+                      "props": {
+                        "labels": [
+                          "1",
+                          "2",
+                          "3",
+                          "4",
+                          "5",
+                          "6",
+                          "7",
+                          "8",
+                          "9",
+                          "10",
+                          "11",
+                          "12",
+                          "13",
+                          "14"
+                        ],
+                        "series": [
+                          {
+                            "type": "Series",
+                            "props": {
+                              "category": "Sessions",
+                              "values": [
+                                8420,
+                                9105,
+                                8890,
+                                9760,
+                                10230,
+                                7410,
+                                6980,
+                                9850,
+                                10420,
+                                11030,
+                                null,
+                                11880,
+                                8120,
+                                7650
+                              ]
+                            }
+                          },
+                          {
+                            "type": "Series",
+                            "props": {
+                              "category": "Sign-ups",
+                              "values": [
+                                312,
+                                340,
+                                328,
+                                365,
+                                401,
+                                255,
+                                230,
+                                372,
+                                398,
+                                427,
+                                null,
+                                455,
+                                290,
+                                271
+                              ]
+                            }
+                          }
+                        ],
+                        "variant": "linear",
+                        "xLabel": "Day",
+                        "yLabel": "Sessions",
+                        "height": 260
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "type": "TabItem",
+                "props": {
+                  "value": "natural",
+                  "trigger": "Smooth",
+                  "content": [
+                    {
+                      "type": "LineChart",
+                      "props": {
+                        "labels": [
+                          "1",
+                          "2",
+                          "3",
+                          "4",
+                          "5",
+                          "6",
+                          "7",
+                          "8",
+                          "9",
+                          "10",
+                          "11",
+                          "12",
+                          "13",
+                          "14"
+                        ],
+                        "series": [
+                          {
+                            "type": "Series",
+                            "props": {
+                              "category": "Sessions",
+                              "values": [
+                                8420,
+                                9105,
+                                8890,
+                                9760,
+                                10230,
+                                7410,
+                                6980,
+                                9850,
+                                10420,
+                                11030,
+                                null,
+                                11880,
+                                8120,
+                                7650
+                              ]
+                            }
+                          },
+                          {
+                            "type": "Series",
+                            "props": {
+                              "category": "Sign-ups",
+                              "values": [
+                                312,
+                                340,
+                                328,
+                                365,
+                                401,
+                                255,
+                                230,
+                                372,
+                                398,
+                                427,
+                                null,
+                                455,
+                                290,
+                                271
+                              ]
+                            }
+                          }
+                        ],
+                        "variant": "natural",
+                        "xLabel": "Day",
+                        "yLabel": "Sessions"
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "type": "TabItem",
+                "props": {
+                  "value": "step",
+                  "trigger": "Step",
+                  "content": [
+                    {
+                      "type": "LineChart",
+                      "props": {
+                        "labels": [
+                          "1",
+                          "2",
+                          "3",
+                          "4",
+                          "5",
+                          "6",
+                          "7",
+                          "8",
+                          "9",
+                          "10",
+                          "11",
+                          "12",
+                          "13",
+                          "14"
+                        ],
+                        "series": [
+                          {
+                            "type": "Series",
+                            "props": {
+                              "category": "Sessions",
+                              "values": [
+                                8420,
+                                9105,
+                                8890,
+                                9760,
+                                10230,
+                                7410,
+                                6980,
+                                9850,
+                                10420,
+                                11030,
+                                null,
+                                11880,
+                                8120,
+                                7650
+                              ]
+                            }
+                          }
+                        ],
+                        "variant": "step",
+                        "xLabel": "Day",
+                        "yLabel": "Sessions",
+                        "height": 200
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "errors": [],
+  "errorObjects": [],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": false,
+  "state": {}
+}

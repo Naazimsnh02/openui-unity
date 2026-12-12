@@ -1,0 +1,402 @@
+[
+  {
+    "input": "",
+    "output": 0
+  },
+  {
+    "input": " ",
+    "output": 0
+  },
+  {
+    "input": "\t\n ",
+    "output": 0
+  },
+  {
+    "input": "0",
+    "output": 0
+  },
+  {
+    "input": "-0",
+    "output": "-0"
+  },
+  {
+    "input": "+0",
+    "output": 0
+  },
+  {
+    "input": "1",
+    "output": 1
+  },
+  {
+    "input": "-1",
+    "output": -1
+  },
+  {
+    "input": "+1",
+    "output": 1
+  },
+  {
+    "input": "01",
+    "output": 1
+  },
+  {
+    "input": "007",
+    "output": 7
+  },
+  {
+    "input": "1.5",
+    "output": 1.5
+  },
+  {
+    "input": ".5",
+    "output": 0.5
+  },
+  {
+    "input": "5.",
+    "output": 5
+  },
+  {
+    "input": "-.5",
+    "output": -0.5
+  },
+  {
+    "input": "+.5",
+    "output": 0.5
+  },
+  {
+    "input": ".",
+    "output": "NaN"
+  },
+  {
+    "input": "-",
+    "output": "NaN"
+  },
+  {
+    "input": "+",
+    "output": "NaN"
+  },
+  {
+    "input": "1e3",
+    "output": 1000
+  },
+  {
+    "input": "1E3",
+    "output": 1000
+  },
+  {
+    "input": "1e+3",
+    "output": 1000
+  },
+  {
+    "input": "1e-3",
+    "output": 0.001
+  },
+  {
+    "input": "1e",
+    "output": "NaN"
+  },
+  {
+    "input": "1e+",
+    "output": "NaN"
+  },
+  {
+    "input": "e3",
+    "output": "NaN"
+  },
+  {
+    "input": "1.5e3",
+    "output": 1500
+  },
+  {
+    "input": ".5e1",
+    "output": 5
+  },
+  {
+    "input": "1e309",
+    "output": "Infinity"
+  },
+  {
+    "input": "-1e309",
+    "output": "-Infinity"
+  },
+  {
+    "input": "1e-400",
+    "output": 0
+  },
+  {
+    "input": "0x10",
+    "output": 16
+  },
+  {
+    "input": "0X1f",
+    "output": 31
+  },
+  {
+    "input": "0xg",
+    "output": "NaN"
+  },
+  {
+    "input": "-0x10",
+    "output": "NaN"
+  },
+  {
+    "input": "0b101",
+    "output": 5
+  },
+  {
+    "input": "0o17",
+    "output": 15
+  },
+  {
+    "input": "0b2",
+    "output": "NaN"
+  },
+  {
+    "input": "0x",
+    "output": "NaN"
+  },
+  {
+    "input": "Infinity",
+    "output": "Infinity"
+  },
+  {
+    "input": "-Infinity",
+    "output": "-Infinity"
+  },
+  {
+    "input": "+Infinity",
+    "output": "Infinity"
+  },
+  {
+    "input": "infinity",
+    "output": "NaN"
+  },
+  {
+    "input": "INFINITY",
+    "output": "NaN"
+  },
+  {
+    "input": "Inf",
+    "output": "NaN"
+  },
+  {
+    "input": "NaN",
+    "output": "NaN"
+  },
+  {
+    "input": "nan",
+    "output": "NaN"
+  },
+  {
+    "input": " 42 ",
+    "output": 42
+  },
+  {
+    "input": "\t42\n",
+    "output": 42
+  },
+  {
+    "input": " 42 ",
+    "output": 42
+  },
+  {
+    "input": "﻿42",
+    "output": 42
+  },
+  {
+    "input": "​42",
+    "output": "NaN"
+  },
+  {
+    "input": "4 2",
+    "output": "NaN"
+  },
+  {
+    "input": "42abc",
+    "output": "NaN"
+  },
+  {
+    "input": "abc42",
+    "output": "NaN"
+  },
+  {
+    "input": "12px",
+    "output": "NaN"
+  },
+  {
+    "input": "3.14abc",
+    "output": "NaN"
+  },
+  {
+    "input": "1,000",
+    "output": "NaN"
+  },
+  {
+    "input": "1_000",
+    "output": "NaN"
+  },
+  {
+    "input": "1 000",
+    "output": "NaN"
+  },
+  {
+    "input": "$5",
+    "output": "NaN"
+  },
+  {
+    "input": "5%",
+    "output": "NaN"
+  },
+  {
+    "input": "true",
+    "output": "NaN"
+  },
+  {
+    "input": "false",
+    "output": "NaN"
+  },
+  {
+    "input": "null",
+    "output": "NaN"
+  },
+  {
+    "input": "undefined",
+    "output": "NaN"
+  },
+  {
+    "input": "[]",
+    "output": "NaN"
+  },
+  {
+    "input": "{}",
+    "output": "NaN"
+  },
+  {
+    "input": "9007199254740993",
+    "output": 9007199254740992
+  },
+  {
+    "input": "123456789012345678901234567890",
+    "output": 1.2345678901234568e+29
+  },
+  {
+    "input": "0.1",
+    "output": 0.1
+  },
+  {
+    "input": "0.30000000000000004",
+    "output": 0.30000000000000004
+  },
+  {
+    "input": "1.7976931348623157e308",
+    "output": 1.7976931348623157e+308
+  },
+  {
+    "input": "1.7976931348623159e308",
+    "output": "Infinity"
+  },
+  {
+    "input": "5e-324",
+    "output": 5e-324
+  },
+  {
+    "input": "2e-324",
+    "output": 0
+  },
+  {
+    "input": "1.0000000000000001",
+    "output": 1
+  },
+  {
+    "input": "00.5",
+    "output": 0.5
+  },
+  {
+    "input": "0.0.1",
+    "output": "NaN"
+  },
+  {
+    "input": "1..2",
+    "output": "NaN"
+  },
+  {
+    "input": "--1",
+    "output": "NaN"
+  },
+  {
+    "input": "-+1",
+    "output": "NaN"
+  },
+  {
+    "input": "١٢",
+    "output": "NaN"
+  },
+  {
+    "input": "１２",
+    "output": "NaN"
+  },
+  {
+    "input": "1 ",
+    "output": 1
+  },
+  {
+    "input": "\r\n12\r\n",
+    "output": 12
+  },
+  {
+    "input": "\u000b12\f",
+    "output": 12
+  },
+  {
+    "input": "12e",
+    "output": "NaN"
+  },
+  {
+    "input": "12e-",
+    "output": "NaN"
+  },
+  {
+    "input": ".e1",
+    "output": "NaN"
+  },
+  {
+    "input": "0.",
+    "output": 0
+  },
+  {
+    "input": "-0.0",
+    "output": "-0"
+  },
+  {
+    "input": "+.e1",
+    "output": "NaN"
+  },
+  {
+    "input": "١",
+    "output": "NaN"
+  },
+  {
+    "input": "1.e5",
+    "output": 100000
+  },
+  {
+    "input": "1.5E-3",
+    "output": 0.0015
+  },
+  {
+    "input": "0e0",
+    "output": 0
+  },
+  {
+    "input": "000",
+    "output": 0
+  },
+  {
+    "input": "-000.000",
+    "output": "-0"
+  },
+  {
+    "input": "  -12.5e-1  ",
+    "output": -1.25
+  }
+]

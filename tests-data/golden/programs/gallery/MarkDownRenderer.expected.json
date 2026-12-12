@@ -1,0 +1,36 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "MarkDownRenderer",
+          "props": {
+            "textMarkdown": "## Release 2.8.0 — 12 Dec 2024\n\n### New\n- **Offline mode** for field technicians\n- Bulk export to CSV (up to 50,000 rows)\n\n### Fixed\n1. Timezone drift in recurring jobs\n2. `PATCH /v2/jobs` returning 500 on empty body\n\nSee the [changelog](https://docs.example.com/changelog).",
+            "variant": "card"
+          }
+        },
+        {
+          "type": "MarkDownRenderer",
+          "props": {
+            "textMarkdown": "> Maintenance window: **Sunday 15 Dec, 02:00–04:00 UTC**. Expect up to 10 minutes of API downtime.",
+            "variant": "sunk"
+          }
+        },
+        {
+          "type": "MarkDownRenderer",
+          "props": {
+            "textMarkdown": "Questions? Email *support@fieldops.example.com* or call +44 20 7946 0123.",
+            "variant": "clear"
+          }
+        }
+      ]
+    }
+  },
+  "errors": [],
+  "errorObjects": [],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": false,
+  "state": {}
+}

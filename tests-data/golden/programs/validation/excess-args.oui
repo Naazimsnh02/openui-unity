@@ -1,0 +1,1 @@
+root = Stack([TextContent("Hello", "large", "extra", 4), Separator("vertical", true, "x")], "column", "m", "start", "start", false, "too many")

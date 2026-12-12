@@ -1,0 +1,209 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "InlineHeader",
+          "props": {
+            "heading": "Weekend escapes",
+            "description": "From London · 2 nights for 2"
+          }
+        },
+        {
+          "type": "VisualCardBlock",
+          "props": {
+            "items": [
+              {
+                "type": "VisualCardItem",
+                "props": {
+                  "body": {
+                    "type": "BoldText",
+                    "props": {
+                      "variant": "text",
+                      "value": "Cotswolds cottage",
+                      "subtext": "from £420",
+                      "subtextVariant": "text",
+                      "size": "sm"
+                    }
+                  },
+                  "id": "cotswolds",
+                  "bgImageSrc": "https://images.unsplash.com/photo-1590579491624-f98f36d4c763?w=800",
+                  "tag": {
+                    "type": "Tag",
+                    "props": {
+                      "text": "Countryside",
+                      "size": "sm",
+                      "variant": "success"
+                    }
+                  },
+                  "bgImageAlt": "Stone cottage with a garden"
+                }
+              },
+              {
+                "type": "VisualCardItem",
+                "props": {
+                  "body": {
+                    "type": "BoldText",
+                    "props": {
+                      "variant": "text",
+                      "value": "Brighton seafront",
+                      "subtext": "from £310",
+                      "subtextVariant": "text",
+                      "size": "sm"
+                    }
+                  },
+                  "id": "brighton",
+                  "bgImageSrc": "https://images.unsplash.com/photo-1600783245777-080fd7ff9253?w=800",
+                  "tag": {
+                    "type": "Tag",
+                    "props": {
+                      "text": "Seaside",
+                      "size": "sm",
+                      "variant": "info"
+                    }
+                  },
+                  "bgImageAlt": "Brighton pier at sunset"
+                }
+              }
+            ],
+            "layout": "grid",
+            "responsive": true,
+            "action": {
+              "actions": [
+                {
+                  "action": "ToAssistant",
+                  "args": [
+                    "Show availability for these escapes"
+                  ]
+                }
+              ]
+            },
+            "gap": "s"
+          }
+        },
+        {
+          "type": "InlineHeader",
+          "props": {
+            "heading": "City breaks by train"
+          }
+        },
+        {
+          "type": "VisualCardBlock",
+          "props": {
+            "items": [
+              {
+                "type": "VisualCardItem",
+                "props": {
+                  "body": {
+                    "type": "BoldText",
+                    "props": {
+                      "variant": "text",
+                      "value": "Paris",
+                      "subtext": "2 h 16 m · from £186",
+                      "subtextVariant": "text",
+                      "size": "sm"
+                    }
+                  },
+                  "id": "paris",
+                  "bgImageSrc": "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=800",
+                  "tag": {
+                    "type": "Tag",
+                    "props": {
+                      "text": "Eurostar",
+                      "icon": {
+                        "type": "Icon",
+                        "props": {
+                          "name": "train-front",
+                          "category": "travel"
+                        }
+                      },
+                      "size": "sm",
+                      "variant": "neutral"
+                    }
+                  },
+                  "bgImageAlt": "Eiffel Tower at dusk"
+                }
+              },
+              {
+                "type": "VisualCardItem",
+                "props": {
+                  "body": {
+                    "type": "BoldText",
+                    "props": {
+                      "variant": "text",
+                      "value": "Amsterdam",
+                      "subtext": "3 h 52 m · from £214",
+                      "subtextVariant": "text",
+                      "size": "sm"
+                    }
+                  },
+                  "id": "amsterdam",
+                  "bgImageSrc": "https://images.unsplash.com/photo-1534351590666-13e3e96b5017?w=800",
+                  "tag": {
+                    "type": "Tag",
+                    "props": {
+                      "text": "Eurostar",
+                      "icon": {
+                        "type": "Icon",
+                        "props": {
+                          "name": "train-front",
+                          "category": "travel"
+                        }
+                      },
+                      "size": "sm",
+                      "variant": "neutral"
+                    }
+                  },
+                  "bgImageAlt": "Canal houses in Amsterdam"
+                }
+              },
+              {
+                "type": "VisualCardItem",
+                "props": {
+                  "body": {
+                    "type": "BoldText",
+                    "props": {
+                      "variant": "text",
+                      "value": "Edinburgh",
+                      "subtext": "4 h 20 m · from £98",
+                      "subtextVariant": "text",
+                      "size": "sm"
+                    }
+                  },
+                  "id": "edinburgh",
+                  "bgImageSrc": "https://images.unsplash.com/photo-1506377585622-bedcbb027afc?w=800",
+                  "tag": {
+                    "type": "Tag",
+                    "props": {
+                      "text": "LNER",
+                      "icon": {
+                        "type": "Icon",
+                        "props": {
+                          "name": "train-front",
+                          "category": "travel"
+                        }
+                      },
+                      "size": "sm",
+                      "variant": "neutral"
+                    }
+                  },
+                  "bgImageAlt": "Edinburgh castle on the hill"
+                }
+              }
+            ],
+            "layout": "carousel",
+            "responsive": false,
+            "gap": 14
+          }
+        }
+      ]
+    }
+  },
+  "errors": [],
+  "errorObjects": [],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": false,
+  "state": {}
+}

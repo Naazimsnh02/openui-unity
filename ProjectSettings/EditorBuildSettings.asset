@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/OpenUIDemo/ChatDemo.unity
+    guid: a25b6ba4bcbb64548a79b6e5a40919d7
+  - enabled: 1
+    path: Assets/OpenUIDemo/ComponentGallery.unity
+    guid: 23bb25b0845b5e64b95e79c69052227b
+  - enabled: 1
+    path: Assets/OpenUIDemo/CustomComponent.unity
+    guid: 9b37f09ea82105f4aa52b2361f9351f5
+  - enabled: 1
+    path: Assets/OpenUIDemo/WorldSpaceTerminal.unity
+    guid: 862364716290c7b47ad5330bc1e48cf7
+  m_configObjects: {}

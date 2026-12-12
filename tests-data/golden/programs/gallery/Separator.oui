@@ -1,0 +1,5 @@
+// Separator: horizontal and vertical orientations, decorative on and off.
+root = Stack([header, Separator("horizontal", false), statsRow, Separator(), footer])
+header = CardHeader("Quarterly earnings · Contoso Ltd (CTSO)", "Q3 FY2024, reported 24 Oct 2024")
+statsRow = Stack([TextContent("Revenue $65.6B"), Separator("vertical", true), TextContent("EPS $3.30"), Separator("vertical", false), TextContent("Op. margin 46.6%")], "row", "m", "center")
+footer = TextContent("Guidance raised for Q4: revenue $68.1B–$69.1B.", "small")

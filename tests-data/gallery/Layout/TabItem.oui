@@ -1,0 +1,7 @@
+// TabItem: value, trigger and mixed content arrays, one tab per sport league table.
+root = Stack([title, tabs])
+title = TextContent("2024/25 standings after matchday 16", "large-heavy")
+tabs = Tabs([epl, laliga, bundes])
+epl = TabItem("epl", "Premier League", [InlineHeader("Premier League", "Top 4"), Table([Col("Club", ["Liverpool", "Chelsea", "Arsenal", "Nottingham Forest"]), Col("Pts", [39, 35, 33, 31], "number"), Col("GD", [21, 18, 15, 4], "number")])])
+laliga = TabItem("laliga", "La Liga", [InlineHeader("La Liga", "Top 4"), Table([Col("Club", ["Atlético Madrid", "Barcelona", "Real Madrid", "Athletic Club"]), Col("Pts", [38, 38, 37, 32], "number"), Col("GD", [21, 29, 21, 12], "number")])])
+bundes = TabItem("bundesliga", "Bundesliga", [InlineHeader("Bundesliga", "Top 4"), BarChart(["Bayern", "Leverkusen", "Frankfurt", "Leipzig"], [Series("Points", [36, 32, 30, 27])]), TextCallout("info", "Winter break", "Bundesliga resumes 10 January 2025.")])

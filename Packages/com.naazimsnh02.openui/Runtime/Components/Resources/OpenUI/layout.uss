@@ -1,0 +1,501 @@
+/*
+ * Layout group: Stack, Tabs, Accordion, Steps, Carousel, Modal, Separator, plus the shared
+ * flex utilities (also used by Card, Buttons and slots).
+ *
+ * UI Toolkit has no `gap` and no :first-child, so a gapped flex container gives every child a
+ * leading margin and itself the negative of that margin. Negative margins cannot be expressed
+ * with var(), so the gap scale is written in px here; it mirrors --oui-space-1/2/3/4/6/8.
+ */
+
+.oui-flex {
+    flex-direction: column;
+    flex-shrink: 0;
+}
+
+.oui-flex--row {
+    flex-direction: row;
+}
+
+.oui-flex--wrap {
+    flex-wrap: wrap;
+}
+
+.oui-flex--align-start { align-items: flex-start; }
+.oui-flex--align-center { align-items: center; }
+.oui-flex--align-end { align-items: flex-end; }
+.oui-flex--align-stretch { align-items: stretch; }
+.oui-flex--align-baseline { align-items: flex-start; }
+
+.oui-flex--justify-start { justify-content: flex-start; }
+.oui-flex--justify-center { justify-content: center; }
+.oui-flex--justify-end { justify-content: flex-end; }
+.oui-flex--justify-between { justify-content: space-between; }
+.oui-flex--justify-around { justify-content: space-around; }
+.oui-flex--justify-evenly { justify-content: space-evenly; }
+
+/* gap xs = 4px */
+.oui-flex.oui-gap-xs.oui-flex--column { margin-top: -4px; }
+.oui-flex.oui-gap-xs.oui-flex--column > * { margin-top: 4px; }
+.oui-flex.oui-gap-xs.oui-flex--row { margin-left: -4px; }
+.oui-flex.oui-gap-xs.oui-flex--row > * { margin-left: 4px; }
+.oui-flex.oui-gap-xs.oui-flex--row.oui-flex--wrap { margin-top: -4px; }
+.oui-flex.oui-gap-xs.oui-flex--row.oui-flex--wrap > * { margin-top: 4px; }
+
+/* gap s = 8px */
+.oui-flex.oui-gap-s.oui-flex--column { margin-top: -8px; }
+.oui-flex.oui-gap-s.oui-flex--column > * { margin-top: 8px; }
+.oui-flex.oui-gap-s.oui-flex--row { margin-left: -8px; }
+.oui-flex.oui-gap-s.oui-flex--row > * { margin-left: 8px; }
+.oui-flex.oui-gap-s.oui-flex--row.oui-flex--wrap { margin-top: -8px; }
+.oui-flex.oui-gap-s.oui-flex--row.oui-flex--wrap > * { margin-top: 8px; }
+
+/* gap m = 12px */
+.oui-flex.oui-gap-m.oui-flex--column { margin-top: -12px; }
+.oui-flex.oui-gap-m.oui-flex--column > * { margin-top: 12px; }
+.oui-flex.oui-gap-m.oui-flex--row { margin-left: -12px; }
+.oui-flex.oui-gap-m.oui-flex--row > * { margin-left: 12px; }
+.oui-flex.oui-gap-m.oui-flex--row.oui-flex--wrap { margin-top: -12px; }
+.oui-flex.oui-gap-m.oui-flex--row.oui-flex--wrap > * { margin-top: 12px; }
+
+/* gap l = 16px */
+.oui-flex.oui-gap-l.oui-flex--column { margin-top: -16px; }
+.oui-flex.oui-gap-l.oui-flex--column > * { margin-top: 16px; }
+.oui-flex.oui-gap-l.oui-flex--row { margin-left: -16px; }
+.oui-flex.oui-gap-l.oui-flex--row > * { margin-left: 16px; }
+.oui-flex.oui-gap-l.oui-flex--row.oui-flex--wrap { margin-top: -16px; }
+.oui-flex.oui-gap-l.oui-flex--row.oui-flex--wrap > * { margin-top: 16px; }
+
+/* gap xl = 24px */
+.oui-flex.oui-gap-xl.oui-flex--column { margin-top: -24px; }
+.oui-flex.oui-gap-xl.oui-flex--column > * { margin-top: 24px; }
+.oui-flex.oui-gap-xl.oui-flex--row { margin-left: -24px; }
+.oui-flex.oui-gap-xl.oui-flex--row > * { margin-left: 24px; }
+.oui-flex.oui-gap-xl.oui-flex--row.oui-flex--wrap { margin-top: -24px; }
+.oui-flex.oui-gap-xl.oui-flex--row.oui-flex--wrap > * { margin-top: 24px; }
+
+/* gap 2xl = 32px */
+.oui-flex.oui-gap-2xl.oui-flex--column { margin-top: -32px; }
+.oui-flex.oui-gap-2xl.oui-flex--column > * { margin-top: 32px; }
+.oui-flex.oui-gap-2xl.oui-flex--row { margin-left: -32px; }
+.oui-flex.oui-gap-2xl.oui-flex--row > * { margin-left: 32px; }
+.oui-flex.oui-gap-2xl.oui-flex--row.oui-flex--wrap { margin-top: -32px; }
+.oui-flex.oui-gap-2xl.oui-flex--row.oui-flex--wrap > * { margin-top: 32px; }
+
+/* Cards and stacks share a row's width, as react-ui's flex: 1. */
+.oui-flex--row > .oui-card,
+.oui-flex--row > .oui-stack--grow {
+    flex-grow: 1;
+    flex-basis: 0;
+    min-width: 0;
+}
+
+/* Stack ------------------------------------------------------------------------------------- */
+.oui-stack {
+    flex-shrink: 0;
+}
+
+.oui-stack--row {
+    min-width: 0;
+}
+
+.oui-item-host {
+    flex-shrink: 0;
+}
+
+/* Separator --------------------------------------------------------------------------------- */
+.oui-layout-separator {
+    flex-shrink: 0;
+    background-color: var(--oui-color-border);
+}
+
+.oui-layout-separator--horizontal {
+    height: var(--oui-border-width);
+    width: auto;
+    align-self: stretch;
+}
+
+.oui-layout-separator--vertical {
+    width: var(--oui-border-width);
+    height: auto;
+    min-height: var(--oui-space-4);
+    align-self: stretch;
+}
+
+/* Tabs -------------------------------------------------------------------------------------- */
+.oui-tabs {
+    flex-shrink: 0;
+}
+
+.oui-tabs__list {
+    flex-shrink: 0;
+    border-bottom-width: var(--oui-border-width);
+    border-color: var(--oui-color-border);
+}
+
+.oui-tabs__list .unity-scroll-view__content-container {
+    flex-direction: row;
+}
+
+.oui-view .oui-tabs__trigger {
+    min-height: 0;
+    min-width: 96px;
+    max-width: 232px;
+    flex-shrink: 0;
+    margin: 0 var(--oui-space-4) 0 0;
+    padding: var(--oui-space-2) var(--oui-space-1) var(--oui-space-2) var(--oui-space-1);
+    border-width: 0 0 2px 0;
+    border-radius: 0;
+    border-color: rgba(0, 0, 0, 0);
+    background-color: rgba(0, 0, 0, 0);
+    color: var(--oui-color-muted-foreground);
+    font-size: var(--oui-font-size-md);
+    -unity-font-style: normal;
+    -unity-text-align: middle-center;
+    text-overflow: ellipsis;
+    overflow: hidden;
+    transition-property: color, border-color;
+    transition-duration: 150ms, 250ms;
+}
+
+.oui-view .oui-tabs__trigger:hover {
+    background-color: rgba(0, 0, 0, 0);
+    color: var(--oui-color-foreground);
+}
+
+.oui-view .oui-tabs__trigger:active {
+    scale: 1 1;
+    background-color: rgba(0, 0, 0, 0);
+}
+
+.oui-view .oui-tabs__trigger--active {
+    color: var(--oui-color-foreground);
+    border-color: var(--oui-color-accent);
+    -unity-font-style: bold;
+}
+
+.oui-tabs__content {
+    padding-top: var(--oui-space-4);
+}
+
+/* Accordion --------------------------------------------------------------------------------- */
+.oui-accordion {
+    flex-shrink: 0;
+}
+
+.oui-accordion__item {
+    flex-shrink: 0;
+    border-bottom-width: var(--oui-border-width);
+    border-color: var(--oui-color-border);
+}
+
+.oui-accordion__item--last {
+    border-bottom-width: 0;
+}
+
+.oui-view .oui-accordion__trigger {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    min-height: 0;
+    margin: 0;
+    padding: var(--oui-space-4) 0;
+    border-width: 0;
+    border-radius: 0;
+    background-color: rgba(0, 0, 0, 0);
+    -unity-font-style: normal;
+}
+
+.oui-view .oui-accordion__item--first .oui-accordion__trigger {
+    padding-top: var(--oui-space-1);
+}
+
+.oui-view .oui-accordion__trigger:hover {
+    background-color: rgba(0, 0, 0, 0);
+}
+
+.oui-view .oui-accordion__trigger:hover .oui-accordion__title {
+    color: var(--oui-color-accent);
+}
+
+.oui-view .oui-accordion__trigger:active {
+    scale: 1 1;
+    background-color: rgba(0, 0, 0, 0);
+}
+
+.oui-accordion__title {
+    flex-shrink: 1;
+    flex-grow: 1;
+    white-space: normal;
+    color: var(--oui-color-foreground);
+    font-size: var(--oui-font-size-lg);
+    -unity-font-style: normal;
+    transition-property: color;
+    transition-duration: 120ms;
+}
+
+.oui-accordion__item--open .oui-accordion__title {
+    -unity-font-style: bold;
+}
+
+.oui-accordion__chevron {
+    width: 20px;
+    height: 20px;
+    margin-left: var(--oui-space-3);
+    font-size: var(--oui-font-size-xl);
+    -unity-text-align: middle-center;
+    color: var(--oui-color-muted-foreground);
+    rotate: 90deg;
+    transition-property: rotate;
+    transition-duration: 300ms;
+    transition-timing-function: ease-in-out-cubic;
+}
+
+.oui-accordion__item--open .oui-accordion__chevron {
+    rotate: -90deg;
+}
+
+.oui-accordion__body {
+    padding-bottom: var(--oui-space-4);
+}
+
+/* Steps ------------------------------------------------------------------------------------- */
+.oui-steps {
+    flex-shrink: 0;
+    min-width: 240px;
+}
+
+.oui-steps__item {
+    flex-direction: row;
+    flex-shrink: 0;
+}
+
+.oui-steps__rail {
+    align-items: center;
+    width: 28px;
+    margin-right: var(--oui-space-3);
+}
+
+.oui-steps__badge {
+    width: 26px;
+    height: 26px;
+    margin: var(--oui-space-1) 0;
+    border-radius: var(--oui-radius-full);
+    border-width: var(--oui-border-width);
+    border-color: var(--oui-color-accent);
+    background-color: var(--oui-color-accent-soft);
+    color: var(--oui-color-accent);
+    font-size: var(--oui-font-size-sm);
+    -unity-font-style: bold;
+    -unity-text-align: middle-center;
+    padding: 0;
+}
+
+.oui-steps__line {
+    flex-grow: 1;
+    width: 2px;
+    min-height: var(--oui-space-2);
+    border-radius: var(--oui-radius-full);
+    background-color: var(--oui-color-border);
+}
+
+.oui-steps__item--last .oui-steps__line {
+    display: none;
+}
+
+.oui-steps__body {
+    flex-grow: 1;
+    flex-shrink: 1;
+    min-width: 0;
+    padding-top: var(--oui-space-1-5);
+    padding-bottom: var(--oui-space-5);
+}
+
+.oui-steps__item--last .oui-steps__body {
+    padding-bottom: 0;
+}
+
+.oui-steps__title {
+    white-space: normal;
+    color: var(--oui-color-foreground);
+    font-size: var(--oui-font-size-lg);
+    -unity-font-style: bold;
+    margin-bottom: var(--oui-space-1);
+}
+
+.oui-steps__details {
+    color: var(--oui-color-muted-foreground);
+}
+
+/* Carousel ---------------------------------------------------------------------------------- */
+/* Full width of the parent, never the slides' total width (the scroll view clips them). */
+.oui-carousel {
+    flex-shrink: 0;
+    width: 100%;
+    max-width: 100%;
+}
+
+.oui-carousel__scroll {
+    flex-shrink: 0;
+    width: 100%;
+}
+
+.oui-carousel__scroll .unity-scroll-view__content-container {
+    flex-direction: row;
+    align-items: stretch;
+}
+
+.oui-carousel__slide {
+    width: 280px;
+    flex-shrink: 0;
+    margin-right: var(--oui-space-3);
+    padding: var(--oui-space-3);
+    border-radius: var(--oui-radius-xl);
+    border-width: var(--oui-border-width);
+    border-color: var(--oui-color-border);
+    background-color: var(--oui-color-surface-raised);
+}
+
+.oui-carousel--sunk .oui-carousel__slide {
+    background-color: var(--oui-color-muted);
+}
+
+.oui-view .oui-carousel__nav {
+    position: absolute;
+    top: 50%;
+    width: 32px;
+    height: 32px;
+    min-height: 0;
+    margin-top: -16px;
+    padding: 0;
+    border-radius: var(--oui-radius-full);
+    border-width: var(--oui-border-width);
+    border-color: var(--oui-color-border-strong);
+    background-color: var(--oui-color-surface-raised);
+    color: var(--oui-color-foreground);
+    font-size: var(--oui-font-size-xl);
+    -unity-text-align: middle-center;
+    transition-property: opacity, background-color, scale;
+    transition-duration: 150ms, 120ms, 80ms;
+}
+
+.oui-view .oui-carousel__nav:hover {
+    background-color: var(--oui-color-muted);
+}
+
+.oui-carousel__nav--prev {
+    left: -12px;
+}
+
+.oui-carousel__nav--next {
+    right: -12px;
+}
+
+.oui-view .oui-carousel__nav--hidden {
+    opacity: 0;
+    display: none;
+}
+
+/* Overlay and Modal ------------------------------------------------------------------------- */
+.oui-overlay {
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    align-items: center;
+    justify-content: center;
+    padding: var(--oui-space-6);
+    background-color: var(--oui-color-overlay);
+    opacity: 0;
+    transition-property: opacity;
+    transition-duration: 150ms;
+}
+
+.oui-overlay--open {
+    opacity: 1;
+}
+
+.oui-overlay__panel {
+    max-width: 90%;
+    max-height: 85%;
+    background-color: var(--oui-color-surface-raised);
+    border-width: var(--oui-border-width);
+    border-color: var(--oui-color-border);
+    border-radius: var(--oui-radius-xl);
+    translate: 0 12px;
+    transition-property: translate;
+    transition-duration: 180ms;
+    transition-timing-function: ease-out-cubic;
+}
+
+.oui-overlay--open .oui-overlay__panel {
+    translate: 0 0;
+}
+
+.oui-modal {
+    width: 560px;
+}
+
+.oui-modal--sm {
+    width: 400px;
+}
+
+.oui-modal--md {
+    width: 560px;
+}
+
+.oui-modal--lg {
+    width: 720px;
+}
+
+.oui-modal-anchor {
+    position: absolute;
+    width: 0;
+    height: 0;
+}
+
+.oui-modal__header {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding: var(--oui-space-3) var(--oui-space-3) var(--oui-space-3) var(--oui-space-4);
+    border-bottom-width: var(--oui-border-width);
+    border-color: var(--oui-color-border);
+    flex-shrink: 0;
+}
+
+.oui-modal__title {
+    flex-shrink: 1;
+    white-space: normal;
+    color: var(--oui-color-foreground);
+    font-size: var(--oui-font-size-lg);
+    -unity-font-style: bold;
+}
+
+.oui-view .oui-modal__close {
+    width: 28px;
+    height: 28px;
+    min-height: 0;
+    padding: 0;
+    margin-left: var(--oui-space-2);
+    border-width: 0;
+    border-radius: var(--oui-radius-md);
+    background-color: rgba(0, 0, 0, 0);
+    color: var(--oui-color-muted-foreground);
+    font-size: var(--oui-font-size-xl);
+    -unity-font-style: normal;
+    -unity-text-align: middle-center;
+}
+
+.oui-view .oui-modal__close:hover {
+    background-color: var(--oui-color-muted);
+    color: var(--oui-color-foreground);
+}
+
+.oui-modal__body {
+    flex-shrink: 1;
+}
+
+.oui-modal__body > .unity-scroll-view__content-viewport > .unity-scroll-view__content-container {
+    padding: var(--oui-space-4);
+}

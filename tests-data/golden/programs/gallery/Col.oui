@@ -1,0 +1,11 @@
+// Col: label, data arrays of strings, numbers and components, each column type.
+root = Stack([title, tbl])
+title = TextContent("Marathon results · Berlin 2024 (men's elite)", "large-heavy")
+tbl = Table([cPlace, cName, cCountry, cTime, cPace, cBtn])
+cPlace = Col("Place", [1, 2, 3, 4, 5], "number")
+cName = Col("Runner", ["Milkesa Mengesha", "Cybrian Kotut", "Haymanot Alew", "Tadese Takele", "Gabriel Geay"], "string")
+cCountry = Col("Country", @Each(countries, "c", Tag(c, null, "sm", "neutral")))
+cTime = Col("Time", ["2:03:17", "2:03:22", "2:03:31", "2:03:39", "2:03:54"])
+cPace = Col("Pace (s/km)", [175.2, 175.3, 175.5, 175.7, 176.0], "number")
+cBtn = Col("Splits", [Button("View", @ToAssistant("Splits for Mengesha"), "tertiary"), Button("View", @ToAssistant("Splits for Kotut"), "tertiary")], "action")
+countries = ["ETH", "KEN", "ETH", "ETH", "TAN"]

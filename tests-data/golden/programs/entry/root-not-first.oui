@@ -1,0 +1,2 @@
+title = TextContent("Title first")
+root = Stack([title])

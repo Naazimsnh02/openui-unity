@@ -1,0 +1,14 @@
+// Input: every type (text, email, password, number, url), all rule keys, and a two-way $binding.
+root = Stack([title, signup, preview])
+$username = "alex.chen"
+$website = ""
+title = TextContent("Create your Brightdesk account", "large-heavy")
+signup = Form("signup", signupBtns, [fUser, fEmail, fPass, fSeats, fSite, fCode])
+fUser = FormControl("Username", Input("username", "e.g. alex.chen", "text", {required: true, minLength: 3, maxLength: 24, pattern: "^[a-z0-9._]+$"}, $username), "Lowercase letters, digits, dots and underscores")
+fEmail = FormControl("Work email", Input("email", "alex@company.com", "email", {required: true, email: true}))
+fPass = FormControl("Password", Input("password", "At least 12 characters", "password", {required: true, minLength: 12}))
+fSeats = FormControl("Seats", Input("seats", "5", "number", {numeric: true, min: 1, max: 500}), "Billed at $12 per seat per month")
+fSite = FormControl("Company website", Input("website", "https://", "url", {url: true}, $website))
+fCode = FormControl("Promo code", Input("promo"))
+signupBtns = Buttons([Button("Start 14-day trial", @ToAssistant("Start trial"), "primary")])
+preview = TextContent("Your profile URL: brightdesk.app/u/" + $username, "small")

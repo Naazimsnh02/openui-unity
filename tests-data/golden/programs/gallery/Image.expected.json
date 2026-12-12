@@ -1,0 +1,53 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "TextContent",
+          "props": {
+            "text": "Listing · 2-bed apartment, Lisbon (Príncipe Real)",
+            "size": "large-heavy"
+          }
+        },
+        {
+          "type": "Stack",
+          "props": {
+            "children": [
+              {
+                "type": "Image",
+                "props": {
+                  "alt": "Living room with tall windows",
+                  "src": "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=800"
+                }
+              },
+              {
+                "type": "Image",
+                "props": {
+                  "alt": "Floor plan not yet uploaded"
+                }
+              },
+              {
+                "type": "TextContent",
+                "props": {
+                  "text": "€2,150 / month · 84 m² · available 1 Feb 2025"
+                }
+              }
+            ],
+            "direction": "row",
+            "gap": "m",
+            "align": "start",
+            "justify": "start",
+            "wrap": true
+          }
+        }
+      ]
+    }
+  },
+  "errors": [],
+  "errorObjects": [],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": false,
+  "state": {}
+}

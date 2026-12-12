@@ -1,0 +1,12 @@
+// CompositeCardItem: every header kind (IconText, ImageText, ImageTextLarge, Text, Image), every body kind, footer price and button, with and without id.
+root = Stack([header, plans, listings, stats])
+header = InlineHeader("Choose a plan", "Billed annually · cancel anytime")
+plans = CompositeCardBlock([pro, team])
+pro = CompositeCardItem("pro", IconText(Icon("rocket", "business"), "filled", "l", "Pro", "For freelancers", true, "horizontal"), [BoldText("number", "$12 / month"), ListBlock([ListItem("Unlimited projects"), ListItem("10 GB storage")], "number", "small"), TagBlock(["Most popular"], "sm")], {price: BoldText("number", "$144 / year"), button: Button("Start free trial", @ToAssistant("Start Pro trial"), "primary")})
+team = CompositeCardItem("team", ImageText("https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=96", "Team at a table", "Team", "For growing teams", true), [BoldText("number", "$29 / seat / month"), IconText(Icon("users", "people"), "info", "s", "Up to 50 seats"), EntityList([{left: "Storage", right: "1 TB", rightVariant: "number"}, {left: "SSO", right: "Included"}], "small")], {price: MetricIndicatorWithStrikethrough("$348 / seat / year", "Save 20%", "$435")})
+listings = CompositeCardBlock([hero, img])
+hero = CompositeCardItem("cabin", ImageTextLarge("https://images.unsplash.com/photo-1449158743715-0a90ebb6d2d8?w=1200", "Log cabin by a lake", "Lakeside cabin, Lake Tahoe", "Sleeps 6 · hot tub", true), [Image("Cabin interior", "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=800"), MetricIndicatorInline("$389 / night", "4.92 ★ · 148 reviews")], {button: Button("Reserve", @OpenUrl("https://stays.example.com/tahoe-cabin"), "primary")})
+img = CompositeCardItem(null, Image("Glass treehouse in the forest", "https://images.unsplash.com/photo-1488462237308-ecaa28b729d7?w=800"), [Text("text", "Treehouse, Asheville"), MetricIndicatorInline("$245 / night", "4.88 ★ · 96 reviews")], {button: Button("Reserve", @OpenUrl("https://stays.example.com/asheville-treehouse"), "primary")})
+stats = CompositeCardBlock([s1, s2])
+s1 = CompositeCardItem("signups", Text("text", "Sign-ups", "Last 6 months"), [AreaChart(["Jul", "Aug", "Sep", "Oct", "Nov", "Dec"], [Series("Sign-ups", [820, 940, 1105, 1260, 1490, 1720])]), BarChart(["Free", "Pro", "Team"], [Series("Plans", [5120, 1840, 375])])])
+s2 = CompositeCardItem("revenue", Text("text", "MRR", "Last 6 months"), [LineChart(["Jul", "Aug", "Sep", "Oct", "Nov", "Dec"], [Series("MRR ($K)", [48.2, 51.9, 55.4, 60.1, 63.8, 69.5])])])

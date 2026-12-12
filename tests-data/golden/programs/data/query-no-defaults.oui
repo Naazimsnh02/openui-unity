@@ -1,0 +1,2 @@
+stats = Query("getStats", {range: "7d"})
+root = Stack([TextContent("Visits: " + stats.visits), TextContent("Raw: " + stats)])

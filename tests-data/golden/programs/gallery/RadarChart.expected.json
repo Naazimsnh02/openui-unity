@@ -1,0 +1,93 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "TextContent",
+          "props": {
+            "text": "Player comparison · 2024/25 season per 90",
+            "size": "large-heavy"
+          }
+        },
+        {
+          "type": "Card",
+          "props": {
+            "children": [
+              {
+                "type": "CardHeader",
+                "props": {
+                  "title": "Saka vs Salah vs Vinícius",
+                  "subtitle": "Percentile among Europe's top-5 league wingers"
+                }
+              },
+              {
+                "type": "RadarChart",
+                "props": {
+                  "labels": [
+                    "Goals",
+                    "Assists",
+                    "Dribbles",
+                    "Key passes",
+                    "Pressures",
+                    "Aerials"
+                  ],
+                  "series": [
+                    {
+                      "type": "Series",
+                      "props": {
+                        "category": "Bukayo Saka",
+                        "values": [
+                          78,
+                          95,
+                          82,
+                          97,
+                          74,
+                          40
+                        ]
+                      }
+                    },
+                    {
+                      "type": "Series",
+                      "props": {
+                        "category": "Mohamed Salah",
+                        "values": [
+                          99,
+                          93,
+                          70,
+                          88,
+                          51,
+                          35
+                        ]
+                      }
+                    },
+                    {
+                      "type": "Series",
+                      "props": {
+                        "category": "Vinícius Jr.",
+                        "values": [
+                          90,
+                          72,
+                          98,
+                          80,
+                          62,
+                          28
+                        ]
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "errors": [],
+  "errorObjects": [],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": false,
+  "state": {}
+}

@@ -1,0 +1,13 @@
+// EditableTable: name, every column type (text, number, date-single, select, url), widths, options and rows.
+root = Stack([header, roster, empty])
+header = InlineHeader("Clinical trial sites", "Edit enrollment targets inline, then Save Changes")
+roster = EditableTable("sites", [colSite, colCountry, colTarget, colStart, colUrl], [r1, r2, r3])
+colSite = {type: "text", key: "site", header: "Site", width: 220}
+colCountry = {type: "select", key: "country", header: "Country", width: 140, options: [{value: "de", label: "Germany"}, {value: "fr", label: "France"}, {value: "es", label: "Spain"}]}
+colTarget = {type: "number", key: "target", header: "Target enrollment", width: 120}
+colStart = {type: "date-single", key: "start", header: "First patient in"}
+colUrl = {type: "url", key: "portal", header: "Site portal"}
+r1 = {id: "s-101", values: ["Charité Berlin", "de", 48, "2025-02-03", "https://sites.example.org/charite"]}
+r2 = {id: "s-102", values: ["Hôpital Pitié-Salpêtrière", "fr", 36, "2025-02-17", "https://sites.example.org/pitie"]}
+r3 = {id: "s-103", values: ["Hospital Clínic Barcelona", "es", 30, "2025-03-10", "https://sites.example.org/clinic"]}
+empty = EditableTable()

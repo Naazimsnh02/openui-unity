@@ -1,0 +1,182 @@
+{"meta":{"slug":"telemetry","prompt":"RAVEN-1 is airborne. Show a live telemetry dashboard that refreshes every second: altitude and speed over time as charts, plus battery, hull, signal and thruster temperature.","model":"claude-opus-5-5","stop_reason":"end_turn","fallbacks":0,"history_turns":4,"input_tokens":2896,"output_tokens":1384,"recorded":"2026-12-12"}}
+{"t":651,"text":"root = Stack([header,"}
+{"t":867,"text":" statusTag, kpiBlock, chartCard, warnBlock, actions,"}
+{"t":902,"text":" recallNote])\ntele"}
+{"t":953,"text":" = Query(\"get_drone"}
+{"t":1003,"text":"_telemetry\", {}"}
+{"t":1054,"text":", {callsign: \"R"}
+{"t":1104,"text":"AVEN-1\", status"}
+{"t":1154,"text":": \"PATROL\", alt"}
+{"t":1204,"text":"itude_m: 0,"}
+{"t":1304,"text":" speed_ms: 0, battery_pct: "}
+{"t":1355,"text":"0, hull_pct:"}
+{"t":1405,"text":" 0, signal_pct"}
+{"t":1455,"text":": 0, thruster_"}
+{"t":1505,"text":"temp_c: 0,"}
+{"t":1555,"text":" history: []}, 1)"}
+{"t":1605,"text":"\nrecall = Mutation"}
+{"t":1655,"text":"(\"recall_drone\", {"}
+{"t":1705,"text":"})\nshield = Mut"}
+{"t":1755,"text":"ation(\"raise_shield\","}
+{"t":1805,"text":" {})\nheader = CardH"}
+{"t":1855,"text":"eader(tele.calls"}
+{"t":1905,"text":"ign + \" // LIVE"}
+{"t":1955,"text":" TELEMETRY\","}
+{"t":2005,"text":" \"Crater Vell,"}
+{"t":2055,"text":" Grid K-14 ·"}
+{"t":2105,"text":" "}
+{"t":2205,"text":"1 s refresh · Rhee on"}
+{"t":2255,"text":" Tower Relay\")"}
+{"t":2305,"text":"\nstatusTag = T"}
+{"t":2355,"text":"agBlock("}
+{"t":2405,"text":"[\"Status: \" + tele"}
+{"t":2455,"text":".status, \"Alt \""}
+{"t":2505,"text":" + tele.altitude_"}
+{"t":2555,"text":"m + \" m\", \"Spe"}
+{"t":2605,"text":"ed \" + tele.speed"}
+{"t":2655,"text":"_ms + \" m/s"}
+{"t":2755,"text":"\"], \"md\")\nkpiBlock = Snipp"}
+{"t":2805,"text":"etCardBlock([k"}
+{"t":2856,"text":"Battery, kHull,"}
+{"t":2906,"text":" kSignal, kT"}
+{"t":2956,"text":"emp])\nkBattery"}
+{"t":3006,"text":" = SnippetCardIt"}
+{"t":3056,"text":"em(\"battery\", IconText"}
+{"t":3106,"text":"(Icon(\"battery-"}
+{"t":3156,"text":"medium\", \"energy\"),"}
+{"t":3208,"text":" tele.battery_pct"}
+{"t":3258,"text":" < 25 ? \"dan"}
+{"t":3308,"text":"ger\" : t"}
+{"t":3358,"text":"ele.battery_pct <"}
+{"t":3408,"text":" 50 ? \"warning"}
+{"t":3458,"text":"\" : \"success\", \"m\","}
+{"t":3558,"text":" \"Battery\", \"Return at 25"}
+{"t":3658,"text":"%\"), BoldText(\"number\", tele.battery_"}
+{"t":3708,"text":"pct + \"%\"))"}
+{"t":3758,"text":"\nkHull = Snippet"}
+{"t":3808,"text":"CardItem(\"hull\","}
+{"t":3858,"text":" IconText(Icon(\""}
+{"t":3908,"text":"shield\", \"security\"), t"}
+{"t":3958,"text":"ele.hull_pct <"}
+{"t":4008,"text":" 40"}
+{"t":4058,"text":" ? \"danger\" :"}
+{"t":4108,"text":" tele.hull_pct"}
+{"t":4158,"text":" < 70 ? \"war"}
+{"t":4208,"text":"ning\" : \"success\", \"m"}
+{"t":4258,"text":"\", \"Hull\","}
+{"t":4308,"text":" \"Integrity\"), B"}
+{"t":4358,"text":"oldText(\"number\", tele"}
+{"t":4408,"text":".hull_pct + \""}
+{"t":4458,"text":"%\"))\nkSignal"}
+{"t":4508,"text":" = SnippetCardIt"}
+{"t":4559,"text":"em(\"signal\", IconText"}
+{"t":4609,"text":"(Icon(\"rad"}
+{"t":4659,"text":"io-tower\", \"communication"}
+{"t":4709,"text":"\"), tele.signal_"}
+{"t":4759,"text":"pct < 30 ?"}
+{"t":4809,"text":" \"danger\" : tele."}
+{"t":4859,"text":"signal_pct < 60"}
+{"t":4909,"text":" ? \"warning\" :"}
+{"t":4959,"text":" \"success\", \"m\", \""}
+{"t":5009,"text":"Signal\", \"Tower rel"}
+{"t":5059,"text":"ay link"}
+{"t":5109,"text":"\"), BoldText(\"number"}
+{"t":5159,"text":"\", tele.signal_p"}
+{"t":5209,"text":"ct + \"%\"))\nk"}
+{"t":5259,"text":"Temp = Snippet"}
+{"t":5309,"text":"CardItem(\"temp\","}
+{"t":5359,"text":" IconText(Icon(\""}
+{"t":5409,"text":"fl"}
+{"t":5509,"text":"ame\", \"energy\"), tele.thru"}
+{"t":5559,"text":"ster_temp_c > "}
+{"t":5609,"text":"900 ? \"danger\""}
+{"t":5659,"text":" : tele.thruster_"}
+{"t":5709,"text":"temp_c > 700 "}
+{"t":5759,"text":"? \"warning\" : \""}
+{"t":5809,"text":"info\", \"m\", \"Th"}
+{"t":5859,"text":"rusters\", \"Red"}
+{"t":5909,"text":"line 900 °C\"),"}
+{"t":5959,"text":" BoldText(\"number\", t"}
+{"t":6009,"text":"ele.thruster_temp"}
+{"t":6059,"text":"_c + \" °C\"))"}
+{"t":6109,"text":"\nchartCard = Card"}
+{"t":6159,"text":"([CardHeader(\""}
+{"t":6209,"text":"Flight Prof"}
+{"t":6259,"text":"ile\", \"Last 12 "}
+{"t":6309,"text":"se"}
+{"t":6359,"text":"conds\"), chartTab"}
+{"t":6409,"text":"s])\nchartTabs"}
+{"t":6459,"text":" = Tabs([T"}
+{"t":6509,"text":"abItem(\"alt\", \""}
+{"t":6559,"text":"Altitude\", [alt"}
+{"t":6609,"text":"Chart]), TabItem"}
+{"t":6659,"text":"(\"spd\", \"Speed"}
+{"t":6709,"text":"\", [sp"}
+{"t":6759,"text":"dChart])])\naltCh"}
+{"t":6809,"text":"art = AreaChart("}
+{"t":6859,"text":"tele.history.t, ["}
+{"t":6909,"text":"Series(\"Altitude ("}
+{"t":6959,"text":"m)\", tele.history."}
+{"t":7009,"text":"altitude_m)], \""}
+{"t":7109,"text":"natural\", \"Time\", \"m\","}
+{"t":7159,"text":" 180"}
+{"t":7209,"text":")\nspdChart = L"}
+{"t":7259,"text":"ineChart(tele.history"}
+{"t":7309,"text":".t, [Series(\""}
+{"t":7359,"text":"Speed (m/s)\","}
+{"t":7409,"text":" tele.history.speed_"}
+{"t":7459,"text":"ms)], \"natural\","}
+{"t":7509,"text":" \"Time\", \"m/s"}
+{"t":7559,"text":"\", 180)\nwarnB"}
+{"t":7610,"text":"lock = tele.battery"}
+{"t":7660,"text":"_pct < 25 "}
+{"t":7710,"text":"? Callout(\"error\", \""}
+{"t":7760,"text":"Battery Crit"}
+{"t":7810,"text":"ical\", \"Recall"}
+{"t":7860,"text":" RAVEN-1 "}
+{"t":7910,"text":"now. Head"}
+{"t":7960,"text":"wind"}
+{"t":8010,"text":" on return"}
+{"t":8060,"text":" leg."}
+{"t":8110,"text":"\") : tele.hull_"}
+{"t":8160,"text":"pct < 40 ?"}
+{"t":8210,"text":" Callout(\"warning\", \""}
+{"t":8260,"text":"Hull Damage\", \""}
+{"t":8310,"text":"Integ"}
+{"t":8360,"text":"rity low. Consider rec"}
+{"t":8410,"text":"all.\") : tele.sign"}
+{"t":8460,"text":"al_pct < 30 "}
+{"t":8510,"text":"? Callout(\"warning"}
+{"t":8560,"text":"\", \"Signal Weak"}
+{"t":8610,"text":"\", \"Ice haze deg"}
+{"t":8660,"text":"rading link. Exp"}
+{"t":8710,"text":"ect dropouts.\") :"}
+{"t":8760,"text":" null\nactions = Butt"}
+{"t":8810,"text":"ons([Button(\"Recall"}
+{"t":8860,"text":" RAVEN-1\","}
+{"t":8910,"text":" Action([@Run(rec"}
+{"t":8960,"text":"all), @Run(tele"}
+{"t":9010,"text":")]), \"prim"}
+{"t":9060,"text":"ary\", \"destructive\"),"}
+{"t":9110,"text":" Button(\"Raise Sh"}
+{"t":9160,"text":"ield"}
+{"t":9210,"text":" Dome\", @Run(sh"}
+{"t":9260,"text":"ield), \"secondary\")])"}
+{"t":9310,"text":"\nrecallNote = recall"}
+{"t":9360,"text":".status == \"success\" ?"}
+{"t":9410,"text":" Callout(\"info"}
+{"t":9460,"text":"\", \"Recall Ord"}
+{"t":9510,"text":"ered\", \"RAVEN"}
+{"t":9560,"text":"-1 returning to P"}
+{"t":9610,"text":"ad 1. ETA \""}
+{"t":9660,"text":" + recall.data.eta"}
+{"t":9710,"text":"_s + \" s.\") :"}
+{"t":9760,"text":" rec"}
+{"t":9810,"text":"all.status == \"error\" "}
+{"t":9860,"text":"? Callout(\"error\", \""}
+{"t":9910,"text":"Recall Failed\", rec"}
+{"t":9960,"text":"all.error) : shield."}
+{"t":10010,"text":"status == \"success\" ?"}
+{"t":10060,"text":" Callout(\"success\", \"Sh"}
+{"t":10110,"text":"ield Up\", shield.data"}
+{"t":10149,"text":".message) : null"}

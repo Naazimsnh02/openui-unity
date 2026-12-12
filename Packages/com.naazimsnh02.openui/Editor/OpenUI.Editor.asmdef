@@ -1,0 +1,8 @@
+{
+  "name": "OpenUI.Editor",
+  "rootNamespace": "OpenUI.Editor",
+  "references": ["OpenUI.Lang", "OpenUI.UIToolkit", "OpenUI.Components", "OpenUI.Net"],
+  "includePlatforms": ["Editor"],
+  "allowUnsafeCode": false,
+  "autoReferenced": true
+}

@@ -1,0 +1,4 @@
+// RadarChart: several series over the same axes.
+root = Stack([title, card])
+title = TextContent("Player comparison · 2024/25 season per 90", "large-heavy")
+card = Card([CardHeader("Saka vs Salah vs Vinícius", "Percentile among Europe's top-5 league wingers"), RadarChart(["Goals", "Assists", "Dribbles", "Key passes", "Pressures", "Aerials"], [Series("Bukayo Saka", [78, 95, 82, 97, 74, 40]), Series("Mohamed Salah", [99, 93, 70, 88, 51, 35]), Series("Vinícius Jr.", [90, 72, 98, 80, 62, 28])])])

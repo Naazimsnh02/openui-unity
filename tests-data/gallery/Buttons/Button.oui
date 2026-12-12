@@ -1,0 +1,9 @@
+// Button: every variant, type and size, with single and multi-step actions.
+root = Stack([header, primaryRow, sizeRow, dangerCard])
+header = CardHeader("Invoice INV-2024-0187", "Acme Logistics GmbH · due 15 Jan 2025 · €12,480.00")
+primaryRow = Buttons([payBtn, previewBtn, laterBtn])
+payBtn = Button("Pay €12,480.00", Action([@OpenUrl("https://billing.example.com/pay/INV-2024-0187"), @ToAssistant("I paid invoice INV-2024-0187", {invoice: "INV-2024-0187", amount: 12480})]), "primary", "normal", "large")
+previewBtn = Button("Preview PDF", @OpenUrl("https://billing.example.com/invoices/INV-2024-0187.pdf"), "secondary", "normal", "medium")
+laterBtn = Button("Remind me tomorrow", null, "tertiary", "normal", "small")
+sizeRow = Buttons([Button("XS", @ToAssistant("Extra small"), "secondary", "normal", "extra-small"), Button("Ask about late fees")], "row")
+dangerCard = Card([TextContent("Voiding an invoice cannot be undone.", "small"), Buttons([Button("Void invoice", @ToAssistant("Void invoice INV-2024-0187"), "primary", "destructive", "medium")], "column")], "sunk")

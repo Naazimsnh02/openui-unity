@@ -1,0 +1,34 @@
+// ALL: one showcase program, a SaaS operations dashboard using many components together.
+root = Stack([header, kpis, mainTabs, opsRow, details, settingsModal, footerBtns], "column", "l")
+header = Card([CardHeader("Northwind Cloud — Operations", "Week 49 · 2 Dec – 8 Dec 2024"), Stack([Tag("Live", Icon("radio", "status"), "sm", "success"), Tag("EU-West", null, "sm", "info"), Tag("3 incidents", Icon("triangle-alert", "status"), "sm", "warning")], "row", "s", "center", "start", true)], "card", "column", "s")
+$showSettings = false
+$region = "eu-west"
+$period = "7d"
+kpis = OverviewCardBlock([k1, k2, k3, k4], "grid", true, @ToAssistant("Explain this KPI"), "m")
+k1 = OverviewCardItem("mrr", IconText(Icon("circle-dollar-sign", "finance"), "success", "m", "MRR", "Monthly recurring"), MetricIndicatorInline("$482,910", "vs last week", {direction: "up", value: 4.2}))
+k2 = OverviewCardItem("users", IconText(Icon("users", "people"), "info", "m", "Active users", "7-day"), MetricIndicatorInline("18,204", "vs last week", {direction: "up", value: 2.9}))
+k3 = OverviewCardItem("churn", IconText(Icon("user-minus", "people"), "warning", "m", "Churn", "Logo churn"), MetricIndicatorInline("1.8%", "vs last week", {direction: "down", value: 0.3}))
+k4 = OverviewCardItem("latency", IconText(Icon("gauge", "tools"), "neutral", "m", "p95 latency", "API gateway"), MetricIndicatorInline("212 ms", "vs last week", {direction: "down", value: 7.5}))
+mainTabs = Tabs([tabRevenue, tabTraffic, tabMix])
+tabRevenue = TabItem("revenue", "Revenue", [InlineHeader("Revenue by plan", "Thousands of USD"), revenueChart, revenueTable])
+revenueChart = BarChart(weeks, [Series("Starter", [42, 45, 47, 51]), Series("Pro", [188, 196, 205, 214]), Series("Enterprise", [201, 207, 212, 218])], "stacked", "Week", "Revenue ($k)", 280)
+weeks = ["W46", "W47", "W48", "W49"]
+plans = [{plan: "Enterprise", seats: 4120, arr: 2616000}, {plan: "Pro", seats: 9870, arr: 2568000}, {plan: "Starter", seats: 4214, arr: 612000}]
+sortedPlans = @Sort(plans, "arr", "desc")
+revenueTable = Table([Col("Plan", sortedPlans.plan), Col("Seats", sortedPlans.seats, "number"), Col("ARR (USD)", sortedPlans.arr, "number"), Col("Share", @Each(sortedPlans, "p", "" + @Round(p.arr / @Sum(plans.arr) * 100, 1) + "%"))])
+tabTraffic = TabItem("traffic", "Traffic", [LineChart(days, [Series("Sessions", [12040, 13110, 12870, 14320, 15010, 9870, 9120]), Series("Signups", [310, 342, 330, 388, 402, 211, 198])], "natural", "Day", "Count"), AreaChart(days, [Series("API calls (M)", [41.2, 43.8, 42.1, 47.5, 49.9, 30.4, 28.7])], "step", "Day", "Millions", 200)])
+days = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"]
+tabMix = TabItem("mix", "Mix", [PieChart(["Card", "Invoice", "PayPal", "Wire"], [58, 27, 9, 6], "donut", "semiCircular"), RadarChart(["Speed", "Reliability", "Support", "Docs", "Price"], [Series("Northwind", [8, 9, 7, 8, 6]), Series("Competitor", [7, 7, 8, 6, 8])]), SingleStackedBarChart(["Compute", "Storage", "Network", "Support"], [412000, 188000, 96000, 54000])])
+opsRow = Stack([incidents, onCall], "row", "m", "stretch", "start", true)
+incidents = Card([InlineHeader("Incidents", "Last 7 days"), Accordion([inc1, inc2, inc3])], "card")
+inc1 = AccordionItem("inc-1042", "INC-1042 · Elevated 5xx on EU-West", [Callout("error", "Resolved after 38 min", "A bad config push on the edge tier returned 502s for 4.1% of requests."), Steps([StepsItem("Detected", "Synthetic checks paged on-call at 09:14 UTC"), StepsItem("Mitigated", "Config rolled back at 09:41 UTC"), StepsItem("Resolved", "Error rate back to baseline at 09:52 UTC")])])
+inc2 = AccordionItem("inc-1043", "INC-1043 · Slow dashboard queries", [TextCallout("warning", "Monitoring", "p95 for /reports rose to 1.9 s; index rebuild scheduled for Sunday 02:00 UTC.")])
+inc3 = AccordionItem("inc-1044", "INC-1044 · Webhook retries", [MarkDownRenderer("**Root cause:** a partner endpoint timed out.\n\n- 1,284 deliveries retried\n- 0 lost events", "sunk")])
+onCall = Card([InlineHeader("On call this week"), ListBlock([ListItem("Priya Raman", "Primary · SRE", {src: "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=128", alt: "Priya Raman"}, "Page", @ToAssistant("Page Priya Raman")), ListItem("Tomás Oliveira", "Secondary · Backend", {src: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=128", alt: "Tomás Oliveira"})], "image", "default"), EntityList([{left: "Open tickets", right: "" + @Count(@Filter(tickets, "status", "==", "open")), rightVariant: "number"}, {left: "Escalated", right: "" + @Count(@Filter(tickets, "priority", "==", "high")), rightVariant: "number"}], "default", {left: "Queue", right: "Count"}, {left: "Total", right: "" + @Count(tickets), rightVariant: "number"})], "sunk")
+tickets = [{id: "T-881", status: "open", priority: "high"}, {id: "T-882", status: "open", priority: "low"}, {id: "T-883", status: "closed", priority: "high"}, {id: "T-884", status: "open", priority: "medium"}]
+details = Card([InlineHeader("Region capacity", "Utilisation by availability zone"), HorizontalBarChart(["eu-west-1a", "eu-west-1b", "eu-west-1c"], [Series("CPU %", [71, 64, 83]), Series("Memory %", [58, 61, 77])], "grouped", "Utilisation (%)", "Zone"), ScatterChart([ScatterSeries("Customers", [Point(120, 4.1, 12), Point(340, 6.8, 30), Point(560, 9.2, 44), Point(880, 13.5, 61)])], "Seats", "Monthly spend ($k)"), RadialChart(["Uptime", "SLO budget left"], [99.97, 62]), CodeBlock("bash", "kubectl -n edge rollout undo deploy/gateway --to-revision=41"), Separator("horizontal", true), TagBlock(["kubernetes", "postgres", "redis", "cloudflare"], "sm")], "clear")
+settingsModal = Modal("Dashboard settings", $showSettings, [Form("settings", Buttons([Button("Save", Action([@Set($showSettings, false), @ToAssistant("Saved dashboard settings")]), "primary"), Button("Cancel", @Set($showSettings, false), "secondary")]), [regionField, periodField, alertsField])], "md")
+regionField = FormControl("Region", Select("region", [SelectItem("eu-west", "EU West"), SelectItem("us-east", "US East"), SelectItem("ap-south", "Asia Pacific")], "Choose a region", {required: true}, $region))
+periodField = FormControl("Period", RadioGroup("period", [RadioItem("7 days", "Rolling week", "7d"), RadioItem("30 days", "Rolling month", "30d")], "7d", {required: true}, $period))
+alertsField = FormControl("Alert email", Input("alertEmail", "ops@northwind.io", "email", {required: true, email: true}), "Incidents are sent here")
+footerBtns = Buttons([Button("Settings", @Set($showSettings, true), "secondary", "normal", "small"), Button("Export PDF", @OpenUrl("https://ops.northwind.io/reports/w49.pdf"), "tertiary", "normal", "small"), IconButton("Refresh", Icon("refresh-cw", "arrows"), @ToAssistant("Refresh the dashboard"), "secondary", "small", "circle")], "row")

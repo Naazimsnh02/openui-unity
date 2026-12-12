@@ -1,0 +1,11 @@
+// VisualCardBlock: grid and carousel layouts, responsive, shared action, numeric and string gap.
+root = Stack([header, grid, carouselHeader, carousel])
+header = InlineHeader("Weekend escapes", "From London · 2 nights for 2")
+grid = VisualCardBlock([v1, v2], "grid", true, @ToAssistant("Show availability for these escapes"), "s")
+v1 = VisualCardItem(BoldText("text", "Cotswolds cottage", "from £420"), "cotswolds", "https://images.unsplash.com/photo-1590579491624-f98f36d4c763?w=800", Tag("Countryside", null, "sm", "success"), "Stone cottage with a garden")
+v2 = VisualCardItem(BoldText("text", "Brighton seafront", "from £310"), "brighton", "https://images.unsplash.com/photo-1600783245777-080fd7ff9253?w=800", Tag("Seaside", null, "sm", "info"), "Brighton pier at sunset")
+carouselHeader = InlineHeader("City breaks by train")
+carousel = VisualCardBlock([c1, c2, c3], "carousel", false, null, 14)
+c1 = VisualCardItem(BoldText("text", "Paris", "2 h 16 m · from £186"), "paris", "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=800", Tag("Eurostar", Icon("train-front", "travel"), "sm", "neutral"), "Eiffel Tower at dusk")
+c2 = VisualCardItem(BoldText("text", "Amsterdam", "3 h 52 m · from £214"), "amsterdam", "https://images.unsplash.com/photo-1534351590666-13e3e96b5017?w=800", Tag("Eurostar", Icon("train-front", "travel"), "sm", "neutral"), "Canal houses in Amsterdam")
+c3 = VisualCardItem(BoldText("text", "Edinburgh", "4 h 20 m · from £98"), "edinburgh", "https://images.unsplash.com/photo-1506377585622-bedcbb027afc?w=800", Tag("LNER", Icon("train-front", "travel"), "sm", "neutral"), "Edinburgh castle on the hill")

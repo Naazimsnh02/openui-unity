@@ -1,0 +1,9 @@
+// CheckBoxItem: label, description, name and defaultChecked (true and false).
+root = Stack([title, onboarding])
+title = TextContent("Set up your team in Linewise", "large-heavy")
+onboarding = Form("onboarding", btns, [fModules])
+fModules = FormControl("Modules", CheckBoxGroup("modules", [cbRoadmap, cbIssues, cbDocs]), "You can enable more later")
+cbRoadmap = CheckBoxItem("Roadmaps", "Plan quarters and track milestones", "roadmaps", true)
+cbIssues = CheckBoxItem("Issue tracking", "Sprints, triage and SLAs", "issues", true)
+cbDocs = CheckBoxItem("Docs", "Specs and meeting notes", "docs", false)
+btns = Buttons([Button("Continue", @ToAssistant("Continue onboarding"), "primary")])

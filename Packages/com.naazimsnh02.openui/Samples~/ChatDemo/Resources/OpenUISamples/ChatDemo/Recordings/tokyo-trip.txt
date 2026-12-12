@@ -1,0 +1,378 @@
+{"t":1833,"text":"root = Stack([title"}
+{"t":2084,"text":", intro, overview, tabs, tipsHeader, tips, actions"}
+{"t":2134,"text":"])\ntitle = TextContent"}
+{"t":2184,"text":"(\"3-Day Tok"}
+{"t":2234,"text":"yo Itinerary\","}
+{"t":2284,"text":" \"large-heavy\")"}
+{"t":2334,"text":"\nintro = TextContent(\""}
+{"t":2384,"text":"A balanced first"}
+{"t":2434,"text":"-timer's"}
+{"t":2484,"text":" pl"}
+{"t":2534,"text":"an m"}
+{"t":2584,"text":"ixing traditional temples,"}
+{"t":2634,"text":" modern neighborhoods"}
+{"t":2684,"text":", food mark"}
+{"t":2734,"text":"ets and city"}
+{"t":2784,"text":" views. Each day cl"}
+{"t":2834,"text":"usters n"}
+{"t":2884,"text":"earby areas to minimize"}
+{"t":2934,"text":" train time.\")\noverview ="}
+{"t":2984,"text":" ContextCardBlock"}
+{"t":3034,"text":"(["}
+{"t":3084,"text":"ov1, ov2, "}
+{"t":3134,"text":"ov3])\nov1 "}
+{"t":3184,"text":"= ContextCardItem"}
+{"t":3234,"text":"(\"d"}
+{"t":3284,"text":"1\", d"}
+{"t":3334,"text":"ayTag1, \"As"}
+{"t":3384,"text":"akusa,"}
+{"t":3434,"text":" Ueno & Ak"}
+{"t":3484,"text":"ihabara:"}
+{"t":3534,"text":" old"}
+{"t":3584,"text":" Tokyo meets ot"}
+{"t":3634,"text":"aku culture\", \"gray"}
+{"t":3684,"text":"\")"}
+{"t":3734,"text":"\nov2 = ContextC"}
+{"t":3784,"text":"ardItem(\"d2\", d"}
+{"t":3834,"text":"ayTag2, \"T"}
+{"t":3884,"text":"sukiji, "}
+{"t":3934,"text":"Ginza, Sh"}
+{"t":3984,"text":"ibuya & Shinj"}
+{"t":4034,"text":"uku: food"}
+{"t":4084,"text":", shop"}
+{"t":4134,"text":"ping and"}
+{"t":4184,"text":" neon n"}
+{"t":4234,"text":"ights\", \"gray\")"}
+{"t":4284,"text":"\nov3 = ContextC"}
+{"t":4334,"text":"ardItem(\"d3\", d"}
+{"t":4384,"text":"ayTag3, \"Me"}
+{"t":4434,"text":"iji Shrine,"}
+{"t":4484,"text":" Harajuku, Ro"}
+{"t":4534,"text":"ppongi & Od"}
+{"t":4584,"text":"aiba: cul"}
+{"t":4634,"text":"ture, art"}
+{"t":4684,"text":" and views\", \"gray\")"}
+{"t":4734,"text":"\ndayTag1 ="}
+{"t":4784,"text":" Tag(\"Day 1\","}
+{"t":4884,"text":" Icon(\"land"}
+{"t":4934,"text":"mark\", \"travel\"),"}
+{"t":4984,"text":" \"sm\", \"info\")"}
+{"t":5034,"text":"\ndayTag2 ="}
+{"t":5084,"text":" Tag(\"Day 2\","}
+{"t":5134,"text":" Icon(\"ut"}
+{"t":5184,"text":"ensils\", \"food\"), \""}
+{"t":5234,"text":"sm\", \"war"}
+{"t":5284,"text":"ning\")\ndayTag3"}
+{"t":5334,"text":" = Tag(\"Day"}
+{"t":5384,"text":" 3\", Icon(\"t"}
+{"t":5434,"text":"ree-p"}
+{"t":5484,"text":"ine\", \"nature\"), \""}
+{"t":5534,"text":"sm\", \"success\")\nt"}
+{"t":5584,"text":"abs = Tabs(["}
+{"t":5634,"text":"tab1, tab2,"}
+{"t":5684,"text":" tab3,"}
+{"t":5734,"text":" tab"}
+{"t":5784,"text":"Budget])\ntab1"}
+{"t":5834,"text":" = TabItem(\"day"}
+{"t":5884,"text":"1\", \"Day 1\","}
+{"t":5934,"text":" [h"}
+{"t":5984,"text":"1, steps1])\nh"}
+{"t":6034,"text":"1 = InlineHe"}
+{"t":6084,"text":"ader(\"Traditional T"}
+{"t":6134,"text":"okyo\", \"As"}
+{"t":6184,"text":"akusa, Ueno"}
+{"t":6234,"text":" and Akihabara\")"}
+{"t":6284,"text":"\nsteps1 = Steps"}
+{"t":6335,"text":"([s11"}
+{"t":6385,"text":", s12, s13, s"}
+{"t":6435,"text":"14, s15])\ns11"}
+{"t":6485,"text":" = StepsItem(\""}
+{"t":6535,"text":"8:00 AM —"}
+{"t":6585,"text":" Senso-ji Temple"}
+{"t":6635,"text":"\", \"Visit Tok"}
+{"t":6685,"text":"yo's oldest temple"}
+{"t":6735,"text":" before cr"}
+{"t":6785,"text":"owds arrive. Wal"}
+{"t":6835,"text":"k through"}
+{"t":6885,"text":" Kaminarimon"}
+{"t":6935,"text":" Gate and brow"}
+{"t":6985,"text":"se Nakamise"}
+{"t":7085,"text":" Street for sn"}
+{"t":7135,"text":"acks like "}
+{"t":7185,"text":"ning"}
+{"t":7235,"text":"y"}
+{"t":7285,"text":"o-y"}
+{"t":7338,"text":"aki.\")\ns12 "}
+{"t":7385,"text":"= StepsItem(\"11"}
+{"t":7435,"text":":00 AM — S"}
+{"t":7485,"text":"umida River &"}
+{"t":7535,"text":" Tokyo Skyt"}
+{"t":7585,"text":"ree views"}
+{"t":7635,"text":"\", \"St"}
+{"t":7685,"text":"roll along"}
+{"t":7735,"text":" the river for photos of Sk"}
+{"t":7785,"text":"ytree."}
+{"t":7835,"text":" Optional"}
+{"t":7885,"text":": go up to the Temb"}
+{"t":7935,"text":"o Deck (~"}
+{"t":7985,"text":"¥2,100"}
+{"t":8035,"text":").\")\ns13 = St"}
+{"t":8085,"text":"epsItem(\"1:00"}
+{"t":8135,"text":" PM — Lunch"}
+{"t":8185,"text":" &"}
+{"t":8235,"text":" Ueno Park\", \""}
+{"t":8285,"text":"Grab t"}
+{"t":8335,"text":"emp"}
+{"t":8385,"text":"ura or so"}
+{"t":8435,"text":"ba in Asakusa,"}
+{"t":8485,"text":" then head"}
+{"t":8535,"text":" to Ueno Park."}
+{"t":8585,"text":" Visit the Toky"}
+{"t":8635,"text":"o National Museum or "}
+{"t":8685,"text":"Ameyoko market"}
+{"t":8735,"text":".\")\ns14 = St"}
+{"t":8785,"text":"epsItem(\"4:30"}
+{"t":8835,"text":" PM — Akihab"}
+{"t":8885,"text":"ara\", \"Explore electron"}
+{"t":8935,"text":"ics sh"}
+{"t":8985,"text":"ops, ret"}
+{"t":9035,"text":"ro game"}
+{"t":9085,"text":" stores and"}
+{"t":9135,"text":" anime cul"}
+{"t":9185,"text":"ture. Try a them"}
+{"t":9235,"text":"ed café.\")\ns15 "}
+{"t":9285,"text":"= StepsItem(\"7"}
+{"t":9335,"text":":30 PM — D"}
+{"t":9385,"text":"inner in "}
+{"t":9435,"text":"Ueno\","}
+{"t":9485,"text":" \"Yakit"}
+{"t":9535,"text":"ori under"}
+{"t":9585,"text":" the train"}
+{"t":9635,"text":" tracks at Amey"}
+{"t":9685,"text":"oko for a class"}
+{"t":9735,"text":"ic iz"}
+{"t":9785,"text":"akaya vibe.\")"}
+{"t":9835,"text":"\ntab2 = Tab"}
+{"t":9885,"text":"Item(\"day2\", \""}
+{"t":9935,"text":"Day 2\", [h2,"}
+{"t":9985,"text":" steps2])\nh2 "}
+{"t":10035,"text":"= InlineHeader(\""}
+{"t":10085,"text":"Food, Sh"}
+{"t":10135,"text":"opping & Neon\", \""}
+{"t":10186,"text":"Tsukiji,"}
+{"t":10236,"text":" Ginza, Shib"}
+{"t":10286,"text":"uya and Shinju"}
+{"t":10336,"text":"ku\")\nsteps2 ="}
+{"t":10386,"text":" Steps([s21, s"}
+{"t":10436,"text":"22, s23, s24,"}
+{"t":10486,"text":" s25])\ns21 ="}
+{"t":10536,"text":" StepsItem(\"8"}
+{"t":10586,"text":":00 AM — T"}
+{"t":10636,"text":"sukiji Outer"}
+{"t":10686,"text":" Market\", \"Breakfast"}
+{"t":10736,"text":" on"}
+{"t":10786,"text":" fresh sushi, t"}
+{"t":10836,"text":"amagoyaki and"}
+{"t":10886,"text":" grilled seafood sk"}
+{"t":10936,"text":"ewers.\")\ns22 "}
+{"t":10986,"text":"= StepsItem(\"10"}
+{"t":11036,"text":":30 AM — "}
+{"t":11086,"text":"Ginza\", \"Window-sh"}
+{"t":11136,"text":"op fl"}
+{"t":11186,"text":"agship stores, visit"}
+{"t":11236,"text":" It"}
+{"t":11286,"text":"oya st"}
+{"t":11336,"text":"ationery and a depach"}
+{"t":11386,"text":"ika"}
+{"t":11436,"text":" food hall.\")\ns23"}
+{"t":11486,"text":" = StepsItem(\""}
+{"t":11536,"text":"1"}
+{"t":11586,"text":":30 PM — Sh"}
+{"t":11636,"text":"ibuya\", \"C"}
+{"t":11686,"text":"ross the fam"}
+{"t":11738,"text":"ous Scramble"}
+{"t":11786,"text":" Crossing, see"}
+{"t":11836,"text":" Hachiko, and lun"}
+{"t":11886,"text":"ch at a"}
+{"t":11936,"text":" ramen sp"}
+{"t":11986,"text":"ot.\")\ns24 ="}
+{"t":12036,"text":" StepsItem(\"4"}
+{"t":12086,"text":":30"}
+{"t":12136,"text":" PM — Shibu"}
+{"t":12186,"text":"ya Sky\", \"Book"}
+{"t":12236,"text":" a"}
+{"t":12286,"text":" sunset slot at"}
+{"t":12336,"text":" the rooftop observation"}
+{"t":12386,"text":" deck for panoramic city"}
+{"t":12436,"text":" views.\")\ns25 ="}
+{"t":12486,"text":" StepsItem(\"7:"}
+{"t":12536,"text":"30 PM — Shin"}
+{"t":12586,"text":"juku n"}
+{"t":12636,"text":"ight"}
+{"t":12686,"text":"life\", \"Dine in"}
+{"t":12736,"text":" Omoide"}
+{"t":12786,"text":" Yokocho, then expl"}
+{"t":12836,"text":"ore"}
+{"t":12886,"text":" Golden Gai's"}
+{"t":12936,"text":" tiny bars and the"}
+{"t":12986,"text":" neon of Kabukic"}
+{"t":13036,"text":"ho.\")\ntab3 "}
+{"t":13086,"text":"= TabItem(\"day3"}
+{"t":13136,"text":"\", \"Day 3\", ["}
+{"t":13186,"text":"h3, steps3])"}
+{"t":13236,"text":"\nh3 = InlineH"}
+{"t":13286,"text":"eader(\"Culture,"}
+{"t":13336,"text":" Art & Wa"}
+{"t":13386,"text":"terfront\", \"Har"}
+{"t":13436,"text":"ajuku, Roppong"}
+{"t":13486,"text":"i and Odaiba\")"}
+{"t":13536,"text":"\nsteps3 = Ste"}
+{"t":13586,"text":"ps([s31, s32,"}
+{"t":13636,"text":" s33, s34, s35"}
+{"t":13686,"text":"])\ns31 = Step"}
+{"t":13736,"text":"sItem(\"8:30 "}
+{"t":13786,"text":"AM — Meiji"}
+{"t":13836,"text":" J"}
+{"t":13886,"text":"ingu"}
+{"t":13936,"text":" Shrine\", \"Pea"}
+{"t":13986,"text":"ceful for"}
+{"t":14036,"text":"ested"}
+{"t":14086,"text":" walk to Tokyo"}
+{"t":14136,"text":"'s most important"}
+{"t":14186,"text":" Shinto shrine."}
+{"t":14236,"text":"\")\ns32 = Step"}
+{"t":14286,"text":"sItem(\"10:30 "}
+{"t":14336,"text":"AM — Harajuku"}
+{"t":14386,"text":" & Omotesando\", \""}
+{"t":14436,"text":"Tak"}
+{"t":14486,"text":"eshita Street cr"}
+{"t":14536,"text":"epes and qu"}
+{"t":14586,"text":"irky fashion, then up"}
+{"t":14636,"text":"scale Omotesando archit"}
+{"t":14687,"text":"ecture.\")\ns33 "}
+{"t":14737,"text":"= StepsItem(\"1"}
+{"t":14787,"text":":30"}
+{"t":14837,"text":" PM — Roppong"}
+{"t":14887,"text":"i"}
+{"t":14937,"text":" Hills\", \"Lunch"}
+{"t":14987,"text":", then the Mori Art"}
+{"t":15037,"text":" Museum and Toky"}
+{"t":15087,"text":"o City View"}
+{"t":15137,"text":".\")\ns34 = St"}
+{"t":15187,"text":"epsItem(\"4:30"}
+{"t":15237,"text":" PM — teamLab"}
+{"t":15287,"text":" Plan"}
+{"t":15337,"text":"ets or"}
+{"t":15387,"text":" Odaiba\", \""}
+{"t":15437,"text":"Immersive digital art ("}
+{"t":15487,"text":"book "}
+{"t":15537,"text":"ahead), then walk the"}
+{"t":15587,"text":" Odaiba sea"}
+{"t":15637,"text":"side with Rainbow"}
+{"t":15687,"text":" Bridge views.\")\ns"}
+{"t":15737,"text":"35 = StepsItem"}
+{"t":15787,"text":"(\"7:30 PM —"}
+{"t":15837,"text":" Farewell dinner\","}
+{"t":15887,"text":" \"Spl"}
+{"t":15937,"text":"urge on w"}
+{"t":15987,"text":"agyu y"}
+{"t":16037,"text":"akiniku or an"}
+{"t":16087,"text":" omakase sushi coun"}
+{"t":16137,"text":"ter.\")\ntabBud"}
+{"t":16187,"text":"get = TabItem(\"bud"}
+{"t":16237,"text":"get\", \"Budget\", ["}
+{"t":16287,"text":"h"}
+{"t":16337,"text":"b"}
+{"t":16387,"text":", budgetTbl])"}
+{"t":16437,"text":"\nhb = InlineH"}
+{"t":16487,"text":"eader(\"Estimated"}
+{"t":16537,"text":" Daily Costs\","}
+{"t":16587,"text":" \"Per person, excluding"}
+{"t":16637,"text":" hotel ("}
+{"t":16687,"text":"J"}
+{"t":16737,"text":"PY)\")\nbudget"}
+{"t":16787,"text":"Tbl = Table(["}
+{"t":16837,"text":"Col(\"Category\", "}
+{"t":16887,"text":"[\"Food\", \"Trans"}
+{"t":16937,"text":"port\", \"Attractions\","}
+{"t":16987,"text":" \"Shopping/"}
+{"t":17037,"text":"Misc\"]), Col"}
+{"t":17087,"text":"(\"Day 1\", [5"}
+{"t":17137,"text":"000, 1000"}
+{"t":17187,"text":", 2100, 2"}
+{"t":17237,"text":"000], \"number\"), Col"}
+{"t":17287,"text":"(\"Day 2\", [7"}
+{"t":17337,"text":"000, 1"}
+{"t":17387,"text":"200, 2500"}
+{"t":17437,"text":", 4"}
+{"t":17487,"text":"000], \"number\"), Col"}
+{"t":17537,"text":"(\"Day 3\", [9"}
+{"t":17587,"text":"000, 1200"}
+{"t":17637,"text":", 5"}
+{"t":17687,"text":"600"}
+{"t":17737,"text":", 2000"}
+{"t":17787,"text":"], \"number\")])\ntip"}
+{"t":17837,"text":"sHeader = Inline"}
+{"t":17887,"text":"Header(\"Trav"}
+{"t":17937,"text":"el Tips\", \"Make"}
+{"t":17987,"text":" the"}
+{"t":18037,"text":" most of your trip\")\nt"}
+{"t":18087,"text":"ips = Accordion([a"}
+{"t":18137,"text":"1, a2, a3])"}
+{"t":18187,"text":"\na1 = Accord"}
+{"t":18237,"text":"ionItem(\"transit"}
+{"t":18287,"text":"\", \"Getting around\", ["}
+{"t":18337,"text":"TextContent(\"Get a"}
+{"t":18387,"text":" Suica or PASMO"}
+{"t":18437,"text":" I"}
+{"t":18487,"text":"C card (or add"}
+{"t":18537,"text":" one"}
+{"t":18587,"text":" to your phone)."}
+{"t":18637,"text":" Tr"}
+{"t":18687,"text":"ains run"}
+{"t":18737,"text":" "}
+{"t":18787,"text":"~5 "}
+{"t":18837,"text":"AM to"}
+{"t":18888,"text":" midnight; avoid r"}
+{"t":18938,"text":"ush hour"}
+{"t":18988,"text":" 8–9 AM."}
+{"t":19038,"text":"\")])\na2 = A"}
+{"t":19088,"text":"ccordionItem(\"book"}
+{"t":19138,"text":"\", \"Book ahead\","}
+{"t":19188,"text":" [Callout(\"warning\","}
+{"t":19238,"text":" \"Reserve early"}
+{"t":19288,"text":"\", \"Shibuya"}
+{"t":19338,"text":" Sky sunset slots"}
+{"t":19388,"text":" and teamLab Planets"}
+{"t":19438,"text":" often sell out days"}
+{"t":19488,"text":" in advance.\")])\na"}
+{"t":19538,"text":"3 = AccordionIt"}
+{"t":19588,"text":"em(\"etiquette\", \""}
+{"t":19638,"text":"Etiquette\", [T"}
+{"t":19688,"text":"extContent(\"Stay"}
+{"t":19738,"text":" quiet on tr"}
+{"t":19788,"text":"ains, don't t"}
+{"t":19838,"text":"ip, car"}
+{"t":19888,"text":"ry your"}
+{"t":19938,"text":" trash (few"}
+{"t":19988,"text":" public"}
+{"t":20038,"text":" bins), and ke"}
+{"t":20088,"text":"ep some cash for"}
+{"t":20138,"text":" small"}
+{"t":20188,"text":" shops.\")])\nactions"}
+{"t":20238,"text":" = Buttons([Button"}
+{"t":20288,"text":"(\"Add a day trip ("}
+{"t":20338,"text":"N"}
+{"t":20388,"text":"ikko/"}
+{"t":20438,"text":"Kamakura)\", @"}
+{"t":20488,"text":"ToAssistant(\""}
+{"t":20538,"text":"Add a day trip option"}
+{"t":20588,"text":" to"}
+{"t":20638,"text":" Nikko or Kamak"}
+{"t":20688,"text":"ura\"), \"primary\"),"}
+{"t":20738,"text":" Button(\"Suggest h"}
+{"t":20788,"text":"otels\", @ToAss"}
+{"t":20838,"text":"istant(\"Suggest h"}
+{"t":20888,"text":"otels in Tokyo"}
+{"t":20938,"text":" for this itinerary\"),"}
+{"t":20941,"text":" \"secondary\")])"}

@@ -1,0 +1,41 @@
+/* Light theme: white surfaces, zinc neutrals, indigo accent. Overrides tokens only. */
+.oui-theme-light {
+    --oui-color-background: #FFFFFF;
+    --oui-color-surface: #FFFFFF;
+    --oui-color-surface-raised: #FFFFFF;
+    --oui-color-muted: #F4F4F5;
+    --oui-color-muted-strong: #E4E4E7;
+    --oui-color-border: #E4E4E7;
+    --oui-color-border-strong: #D4D4D8;
+    --oui-color-input: #FFFFFF;
+    --oui-color-foreground: #09090B;
+    --oui-color-muted-foreground: #71717A;
+    --oui-color-subtle-foreground: #A1A1AA;
+    --oui-color-accent: #4F46E5;
+    --oui-color-accent-hover: #4338CA;
+    --oui-color-accent-active: #3730A3;
+    --oui-color-accent-foreground: #FFFFFF;
+    --oui-color-thumb: #FFFFFF;
+    --oui-color-accent-soft: rgba(79, 70, 229, 0.09);
+    --oui-color-ring: rgba(79, 70, 229, 0.45);
+    --oui-color-success: #16A34A;
+    --oui-color-success-soft: rgba(22, 163, 74, 0.10);
+    --oui-color-warning: #D97706;
+    --oui-color-warning-soft: rgba(217, 119, 6, 0.10);
+    --oui-color-danger: #DC2626;
+    --oui-color-danger-soft: rgba(220, 38, 38, 0.09);
+    --oui-color-info: #0284C7;
+    --oui-color-info-soft: rgba(2, 132, 199, 0.09);
+    --oui-color-overlay: rgba(9, 9, 11, 0.40);
+    --oui-color-shadow: rgba(9, 9, 11, 0.10);
+    --oui-color-selection: rgba(79, 70, 229, 0.22);
+
+    --oui-chart-1: #4F46E5;
+    --oui-chart-2: #059669;
+    --oui-chart-3: #D97706;
+    --oui-chart-4: #DB2777;
+    --oui-chart-5: #0284C7;
+    --oui-chart-6: #7C3AED;
+    --oui-chart-7: #EA580C;
+    --oui-chart-8: #64748B;
+}

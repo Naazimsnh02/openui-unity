@@ -1,0 +1,8 @@
+// SwitchItem: label, description, name and defaultChecked; also an item with only a name.
+root = Stack([title, Card([alerts], "card")])
+title = TextContent("Home security alerts", "large-heavy")
+alerts = SwitchGroup("alerts", [swDoor, swMotion, swBattery, swSilent])
+swDoor = SwitchItem("Front door opened", "Notify all household members", "door", true)
+swMotion = SwitchItem("Motion in garage", "Between 22:00 and 06:00", "motion", false)
+swBattery = SwitchItem("Low sensor battery", null, "battery", true)
+swSilent = SwitchItem(null, "Silence everything while I'm home", "silent")

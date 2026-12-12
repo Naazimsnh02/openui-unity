@@ -1,0 +1,379 @@
+/* Content group: Card, CardHeader, TextContent, MarkDownRenderer, Callout, TextCallout, Image,
+ * ImageBlock, ImageGallery, CodeBlock, InlineHeader. Tokens only. */
+
+/* Card -------------------------------------------------------------------------------------- */
+.oui-card {
+    flex-shrink: 0;
+    border-width: var(--oui-border-width);
+    border-color: rgba(0, 0, 0, 0);
+    border-radius: var(--oui-radius-2xl);
+}
+
+.oui-card--card {
+    padding: var(--oui-space-4) var(--oui-space-5);
+    background-color: var(--oui-color-surface-raised);
+    border-color: var(--oui-color-border);
+}
+
+.oui-card--sunk {
+    padding: var(--oui-space-4) var(--oui-space-5);
+    background-color: var(--oui-color-muted);
+    border-color: var(--oui-color-border);
+}
+
+.oui-card--clear {
+    padding: 0;
+    background-color: rgba(0, 0, 0, 0);
+}
+
+/* A card inside a card recesses instead of stacking surfaces. */
+.oui-card--card .oui-card--card {
+    background-color: var(--oui-color-surface);
+}
+
+/* CardHeader / InlineHeader ------------------------------------------------------------------ */
+.oui-card-header {
+    flex-shrink: 0;
+    margin-bottom: var(--oui-space-1);
+}
+
+.oui-card-header__title {
+    margin: 0;
+    padding: 0;
+    white-space: normal;
+    color: var(--oui-color-foreground);
+    font-size: var(--oui-font-size-xl);
+    -unity-font-style: bold;
+}
+
+.oui-card-header__subtitle {
+    margin: var(--oui-space-1) 0 0 0;
+    padding: 0;
+    white-space: normal;
+    color: var(--oui-color-muted-foreground);
+    font-size: var(--oui-font-size-md);
+}
+
+.oui-inline-header {
+    flex-shrink: 0;
+    --oui-md-link: var(--oui-color-accent);
+    --oui-md-code-text: var(--oui-color-foreground);
+    --oui-md-code-background: var(--oui-color-muted-strong);
+}
+
+.oui-inline-header__heading {
+    margin: 0;
+    padding: 0;
+    white-space: normal;
+    color: var(--oui-color-foreground);
+    font-size: var(--oui-font-size-lg);
+    -unity-font-style: bold;
+}
+
+.oui-inline-header__description {
+    margin: var(--oui-space-0-5) 0 0 0;
+    padding: 0;
+    white-space: normal;
+    color: var(--oui-color-muted-foreground);
+    font-size: var(--oui-font-size-md);
+}
+
+/* TextContent ------------------------------------------------------------------------------- */
+.oui-text-content--small { font-size: var(--oui-font-size-sm); }
+.oui-text-content--default { font-size: var(--oui-font-size-md); }
+.oui-text-content--large { font-size: var(--oui-font-size-lg); }
+.oui-text-content--small-heavy { font-size: var(--oui-font-size-sm); -unity-font-style: bold; }
+.oui-text-content--large-heavy { font-size: var(--oui-font-size-xl); -unity-font-style: bold; }
+
+/* MarkDownRenderer -------------------------------------------------------------------------- */
+.oui-markdown-renderer {
+    flex-shrink: 0;
+    border-radius: var(--oui-radius-lg);
+}
+
+.oui-markdown-renderer--card {
+    padding: var(--oui-space-4);
+    background-color: var(--oui-color-surface-raised);
+    border-width: var(--oui-border-width);
+    border-color: var(--oui-color-border);
+}
+
+.oui-markdown-renderer--sunk {
+    padding: var(--oui-space-4);
+    background-color: var(--oui-color-muted);
+}
+
+/* Callout / TextCallout ---------------------------------------------------------------------- */
+.oui-callout {
+    flex-direction: row;
+    flex-shrink: 0;
+    border-radius: var(--oui-radius-lg);
+    background-color: var(--oui-color-info-soft);
+    overflow: hidden;
+    opacity: 1;
+    transition-property: opacity;
+    transition-duration: 400ms;
+}
+
+.oui-callout__bar {
+    width: 3px;
+    flex-shrink: 0;
+    background-color: var(--oui-color-info);
+}
+
+.oui-callout__body {
+    flex-grow: 1;
+    flex-shrink: 1;
+    min-width: 0;
+    padding: var(--oui-space-3) var(--oui-space-4);
+}
+
+.oui-callout__title {
+    margin: 0 0 var(--oui-space-0-5) 0;
+    padding: 0;
+    white-space: normal;
+    font-size: var(--oui-font-size-md);
+    -unity-font-style: bold;
+    color: var(--oui-color-info);
+}
+
+.oui-callout__description,
+.oui-text-callout__description {
+    margin: 0;
+    padding: 0;
+    white-space: normal;
+    color: var(--oui-color-foreground);
+    font-size: var(--oui-font-size-md);
+}
+
+.oui-callout--info { background-color: var(--oui-color-info-soft); }
+.oui-callout--info .oui-callout__bar { background-color: var(--oui-color-info); }
+.oui-callout--info .oui-callout__title { color: var(--oui-color-info); }
+
+.oui-callout--success { background-color: var(--oui-color-success-soft); }
+.oui-callout--success .oui-callout__bar { background-color: var(--oui-color-success); }
+.oui-callout--success .oui-callout__title { color: var(--oui-color-success); }
+
+.oui-callout--warning { background-color: var(--oui-color-warning-soft); }
+.oui-callout--warning .oui-callout__bar { background-color: var(--oui-color-warning); }
+.oui-callout--warning .oui-callout__title { color: var(--oui-color-warning); }
+
+.oui-callout--error { background-color: var(--oui-color-danger-soft); }
+.oui-callout--error .oui-callout__bar { background-color: var(--oui-color-danger); }
+.oui-callout--error .oui-callout__title { color: var(--oui-color-danger); }
+
+.oui-callout--neutral { background-color: var(--oui-color-muted); }
+.oui-callout--neutral .oui-callout__bar { background-color: var(--oui-color-foreground); }
+.oui-callout--neutral .oui-callout__title { color: var(--oui-color-foreground); }
+
+/* TextCallout is quieter: no fill, only the bar. */
+.oui-text-callout.oui-callout {
+    background-color: rgba(0, 0, 0, 0);
+    border-radius: 0;
+}
+
+.oui-text-callout .oui-callout__body {
+    padding: var(--oui-space-0-5) var(--oui-space-4);
+}
+
+.oui-callout--leaving {
+    opacity: 0;
+}
+
+/* Images ------------------------------------------------------------------------------------ */
+.oui-image-tile {
+    flex-shrink: 0;
+    overflow: hidden;
+    border-radius: var(--oui-radius-lg);
+    background-color: var(--oui-color-muted);
+    justify-content: center;
+    align-items: center;
+}
+
+.oui-image-tile__image {
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    transition-property: opacity, scale;
+    transition-duration: 250ms, 300ms;
+}
+
+.oui-image-tile__image.oui-image--loading {
+    opacity: 0;
+}
+
+.oui-image-tile__image.oui-image--error {
+    opacity: 0;
+}
+
+.oui-image-tile__alt {
+    margin: 0;
+    padding: var(--oui-space-3);
+    white-space: normal;
+    -unity-text-align: middle-center;
+    color: var(--oui-color-subtle-foreground);
+    font-size: var(--oui-font-size-sm);
+}
+
+.oui-image {
+    flex-shrink: 1;
+    min-width: 0;
+    width: 100%;
+    min-height: 120px;
+    border-width: var(--oui-border-width);
+    border-color: var(--oui-color-border);
+}
+
+.oui-image-block {
+    flex-shrink: 0;
+    flex-grow: 1;
+    height: 240px;
+    padding: var(--oui-space-4) var(--oui-space-5);
+    border-radius: var(--oui-radius-2xl);
+    background-color: var(--oui-color-muted);
+    overflow: hidden;
+}
+
+.oui-image-block .oui-image-tile {
+    flex-grow: 1;
+    background-color: rgba(0, 0, 0, 0);
+    border-radius: var(--oui-radius-lg);
+}
+
+/* Gallery ----------------------------------------------------------------------------------- */
+.oui-gallery {
+    flex-shrink: 0;
+    height: 320px;
+    border-radius: var(--oui-radius-lg);
+    overflow: hidden;
+}
+
+.oui-gallery--single {
+    height: 280px;
+}
+
+.oui-gallery__grid {
+    flex-grow: 1;
+    align-items: stretch;
+}
+
+.oui-gallery__column {
+    flex-grow: 1;
+    flex-basis: 0;
+    min-width: 0;
+}
+
+.oui-gallery__column--wide {
+    flex-grow: 2;
+}
+
+.oui-gallery__tile {
+    flex-grow: 1;
+    flex-basis: 0;
+    min-height: 0;
+    border-radius: var(--oui-radius-md);
+    cursor: link;
+}
+
+.oui-gallery__tile:hover .oui-image-tile__image {
+    scale: 1.05 1.05;
+}
+
+.oui-gallery__more {
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    margin: 0;
+    background-color: var(--oui-color-overlay);
+    color: #FFFFFF;
+    font-size: var(--oui-font-size-2xl);
+    -unity-font-style: bold;
+    -unity-text-align: middle-center;
+}
+
+.oui-gallery__lightbox {
+    width: 720px;
+    height: 640px;
+    padding: var(--oui-space-4) 0;
+}
+
+.oui-gallery__lightbox-header {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 var(--oui-space-3) var(--oui-space-3) var(--oui-space-5);
+}
+
+.oui-gallery__lightbox-title {
+    color: var(--oui-color-muted-foreground);
+    font-size: var(--oui-font-size-sm);
+    margin: 0;
+}
+
+.oui-gallery__lightbox-stage {
+    flex-grow: 1;
+    margin: 0 var(--oui-space-5);
+}
+
+.oui-gallery__lightbox-image {
+    flex-grow: 1;
+    background-color: rgba(0, 0, 0, 0);
+}
+
+.oui-view .oui-gallery__lightbox-nav.oui-carousel__nav--prev {
+    left: var(--oui-space-2);
+}
+
+.oui-view .oui-gallery__lightbox-nav.oui-carousel__nav--next {
+    right: var(--oui-space-2);
+}
+
+.oui-gallery__caption {
+    margin: var(--oui-space-3) var(--oui-space-5) 0 var(--oui-space-5);
+    white-space: normal;
+    color: var(--oui-color-foreground);
+    -unity-font-style: bold;
+}
+
+.oui-gallery__details {
+    margin: var(--oui-space-0-5) var(--oui-space-5) 0 var(--oui-space-5);
+    white-space: normal;
+    color: var(--oui-color-muted-foreground);
+    font-size: var(--oui-font-size-sm);
+}
+
+.oui-gallery__strip {
+    flex-shrink: 0;
+    margin-top: var(--oui-space-3);
+}
+
+.oui-gallery__strip .unity-scroll-view__content-container {
+    flex-direction: row;
+    padding: 0 var(--oui-space-5);
+}
+
+.oui-gallery__thumb {
+    width: 96px;
+    height: 64px;
+    margin-right: var(--oui-space-2);
+    border-radius: var(--oui-radius-md);
+    border-width: 2px;
+    border-color: rgba(0, 0, 0, 0);
+    opacity: 0.6;
+    cursor: link;
+    transition-property: opacity, border-color;
+    transition-duration: 150ms, 150ms;
+}
+
+.oui-gallery__thumb:hover {
+    opacity: 0.85;
+}
+
+.oui-gallery__thumb--active {
+    opacity: 1;
+    border-color: var(--oui-color-accent);
+}

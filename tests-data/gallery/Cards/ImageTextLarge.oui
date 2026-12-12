@@ -1,0 +1,6 @@
+// ImageTextLarge: full-width banner header in a CompositeCardItem, with alt, subtitle and bold on and off.
+root = Stack([header, recipes])
+header = InlineHeader("Dinner ideas", "Ready in 30 minutes")
+recipes = CompositeCardBlock([r1, r2])
+r1 = CompositeCardItem("ramen", ImageTextLarge("https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=1200", "Bowl of miso ramen", "Miso ramen with soft egg", "25 min · 640 kcal", true), [TagBlock(["Japanese", "Comfort"], "sm")], {button: Button("Get recipe", @ToAssistant("Give me the miso ramen recipe"), "secondary")})
+r2 = CompositeCardItem("salad", ImageTextLarge("https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=1200", "Grain bowl with vegetables", "Roasted veg grain bowl", "20 min · 520 kcal", false), [TagBlock(["Vegan", "High protein"], "sm")], {button: Button("Get recipe", @ToAssistant("Give me the grain bowl recipe"), "secondary")})

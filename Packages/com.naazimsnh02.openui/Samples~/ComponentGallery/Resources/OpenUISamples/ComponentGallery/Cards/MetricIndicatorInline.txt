@@ -1,0 +1,10 @@
+// MetricIndicatorInline: value, subtext, up and down trends, and value only, in overview and composite cards.
+root = Stack([header, block, composite])
+header = InlineHeader("SaaS metrics", "November 2024")
+block = OverviewCardBlock([m1, m2, m3])
+m1 = OverviewCardItem("mrr", IconText(Icon("trending-up", "finance"), "success", "s", "MRR"), MetricIndicatorInline("$482K", "vs. October", {direction: "up", value: 7.4}))
+m2 = OverviewCardItem("churn", IconText(Icon("user-minus", "people"), "danger", "s", "Logo churn"), MetricIndicatorInline("2.1%", "vs. October", {direction: "down", value: 0.6}))
+m3 = OverviewCardItem("nps", IconText(Icon("smile", "people"), "info", "s", "NPS"), MetricIndicatorInline("54"))
+composite = CompositeCardBlock([c1, c2])
+c1 = CompositeCardItem("cac", Text("text", "CAC payback"), [MetricIndicatorInline("11.2 months", "target 12", {direction: "down", value: 9})])
+c2 = CompositeCardItem("ltv", Text("text", "LTV : CAC"), [MetricIndicatorInline("4.3x", "target 3x", {direction: "up", value: 12})])

@@ -1,0 +1,9 @@
+// BarChart: grouped and stacked variants, axis labels and height.
+root = Stack([title, grouped, stacked])
+title = TextContent("Acme SaaS · revenue by plan, 2024", "large-heavy")
+grouped = Card([CardHeader("Quarterly revenue ($k)", "Grouped by plan"), BarChart(quarters, [starter, pro, enterprise], "grouped", "Quarter", "Revenue ($k)", 280)])
+stacked = Card([CardHeader("Same data, stacked"), BarChart(quarters, [starter, pro, enterprise], "stacked", "Quarter", "Revenue ($k)", 240)])
+quarters = ["Q1", "Q2", "Q3", "Q4"]
+starter = Series("Starter", [182, 196, 214, 231])
+pro = Series("Pro", [540, 588, 642, 705])
+enterprise = Series("Enterprise", [1210, 1325, 1388, 1542])

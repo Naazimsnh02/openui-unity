@@ -1,0 +1,39 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "TextContent",
+          "props": {
+            "text": "Total: 1234.5 USD"
+          }
+        },
+        {
+          "type": "TextContent",
+          "props": {
+            "text": "0.10.2 vs 0.30000000000000004"
+          }
+        },
+        {
+          "type": "TextContent",
+          "props": {
+            "text": "Ratio 0.6666666666666666, div0 0, mod0 0"
+          }
+        },
+        {
+          "type": "TextContent",
+          "props": {
+            "text": "Big 1e+21 small 1e-7 neg 0 1.23e-18"
+          }
+        }
+      ]
+    }
+  },
+  "errors": [],
+  "errorObjects": [],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": false,
+  "state": {}
+}

@@ -1,0 +1,10 @@
+// ContextCardItem: string or Tag title, markdown body, gray tint, background image with alt, with and without id.
+root = Stack([header, insights, photos])
+header = InlineHeader("Quarterly insights", "Q4 2024 · prepared 13 Dec")
+insights = ContextCardBlock([i1, i2, i3])
+i1 = ContextCardItem("churn", "Churn is down", "Monthly churn fell to **1.8%**, the lowest since launch, after the onboarding redesign.", "gray")
+i2 = ContextCardItem("risk", Tag("At risk", Icon("triangle-alert", "status"), "sm", "danger"), "3 enterprise accounts worth **$412K ARR** renew in January with low usage.", "gray")
+i3 = ContextCardItem(null, Tag("Opportunity", null, "sm", "success"), "EMEA pipeline grew **38%** quarter over quarter.")
+photos = ContextCardBlock([p1, p2])
+p1 = ContextCardItem("offsite", "Team offsite", "Barcelona, 22–24 January", null, "https://images.unsplash.com/photo-1583422409516-2895a77efded?w=800", "Barcelona skyline at dusk")
+p2 = ContextCardItem("launch", "Product launch", "Analytics 3.0 ships 4 February", null, "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800", "Analytics dashboard on a laptop")

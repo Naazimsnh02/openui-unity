@@ -1,0 +1,11 @@
+// Select: items, placeholder, rules, $binding and every size.
+root = Stack([title, shipForm, note])
+$country = "de"
+title = TextContent("Shipping options", "large-heavy")
+shipForm = Form("shipping", btns, [fCountry, fCarrier, fSpeed])
+fCountry = FormControl("Country", Select("country", countries, "Select a country", {required: true}, $country, "large"))
+countries = [SelectItem("de", "Germany"), SelectItem("fr", "France"), SelectItem("nl", "Netherlands"), SelectItem("us", "United States")]
+fCarrier = FormControl("Carrier", Select("carrier", [SelectItem("dhl", "DHL Express — €14.90"), SelectItem("ups", "UPS Standard — €9.50")], "Choose carrier", null, null, "medium"))
+fSpeed = FormControl("Delivery speed", Select("speed", [SelectItem("std", "Standard (3–5 days)"), SelectItem("next", "Next day")], null, null, null, "small"))
+note = TextContent($country == "us" ? "Import duties may apply." : "Free returns within the EU.", "small")
+btns = Buttons([Button("Continue to payment", @ToAssistant("Continue to payment"), "primary")])

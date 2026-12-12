@@ -1,0 +1,66 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "TextContent",
+          "props": {
+            "text": "Hello",
+            "size": "large"
+          }
+        },
+        {
+          "type": "Separator",
+          "props": {
+            "orientation": "vertical",
+            "decorative": true
+          }
+        }
+      ],
+      "direction": "column",
+      "gap": "m",
+      "align": "start",
+      "justify": "start",
+      "wrap": false
+    }
+  },
+  "errors": [
+    {
+      "code": "excess-args",
+      "statementId": "root"
+    },
+    {
+      "code": "excess-args",
+      "statementId": "root"
+    },
+    {
+      "code": "excess-args",
+      "statementId": "root"
+    }
+  ],
+  "errorObjects": [
+    {
+      "source": "parser",
+      "code": "excess-args",
+      "statementId": "root",
+      "component": "TextContent"
+    },
+    {
+      "source": "parser",
+      "code": "excess-args",
+      "statementId": "root",
+      "component": "Separator"
+    },
+    {
+      "source": "parser",
+      "code": "excess-args",
+      "statementId": "root",
+      "component": "Stack"
+    }
+  ],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": false,
+  "state": {}
+}

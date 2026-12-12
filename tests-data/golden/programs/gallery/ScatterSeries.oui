@@ -1,0 +1,7 @@
+// ScatterSeries: named datasets of points, one per cluster.
+root = Stack([title, chart])
+title = TextContent("Customer segments · annual spend vs visits", "large-heavy")
+chart = ScatterChart([loyal, occasional, new], "Visits per year", "Spend ($)")
+loyal = ScatterSeries("Loyal", [Point(48, 2140), Point(52, 2380), Point(61, 2910), Point(44, 1980)])
+occasional = ScatterSeries("Occasional", [Point(12, 410), Point(9, 360), Point(15, 520)])
+new = ScatterSeries("New (< 90 days)", [Point(3, 85), Point(5, 140)])

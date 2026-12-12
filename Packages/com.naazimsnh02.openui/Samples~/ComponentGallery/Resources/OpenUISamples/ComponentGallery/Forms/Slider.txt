@@ -1,0 +1,10 @@
+// Slider: continuous and discrete variants, step, defaultValue, label, rules and a $binding.
+root = Stack([title, filters, summary])
+$price = [250, 900]
+title = TextContent("Filter laptops", "large-heavy")
+filters = Form("laptopFilters", btns, [fPrice, fRam, fRating])
+fPrice = FormControl("Price range (USD)", Slider("price", "continuous", 0, 3000, 50, [250, 900], "Price", {required: true}, $price))
+fRam = FormControl("Memory (GB)", Slider("ram", "discrete", 8, 64, 8, [16], "RAM"))
+fRating = FormControl("Minimum rating", Slider("rating", "discrete", 1, 5))
+summary = TextContent("Showing laptops from $" + $price[0] + " to $" + $price[1], "small")
+btns = Buttons([Button("Apply filters", @ToAssistant("Apply laptop filters"), "primary")])

@@ -1,0 +1,8 @@
+$price = 100
+$tax = $price * 0.18
+$early = $late + 1
+$late = 5
+$sum = @Sum([1, 2, 3])
+$ref = base * 2
+base = 21
+root = Stack([TextContent("tax " + $tax + ", early " + $early + ", sum " + $sum + ", ref " + $ref)])

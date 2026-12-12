@@ -1,0 +1,12 @@
+// OverviewCardBlock: grid and carousel layouts, responsive, shared action, numeric and string gap.
+root = Stack([header, grid, carouselHeader, carousel])
+header = InlineHeader("Streaming overview", "Artist dashboard · last 28 days")
+grid = OverviewCardBlock([g1, g2, g3], "grid", true, @ToAssistant("Explain my audience growth"), "m")
+g1 = OverviewCardItem("listeners", IconText(Icon("headphones", "music"), "info", "s", "Monthly listeners"), MetricIndicatorInline("1.24M", "vs. prior 28 days", {direction: "up", value: 18.3}))
+g2 = OverviewCardItem("streams", IconText(Icon("play", "media"), "success", "s", "Streams"), MetricIndicatorInline("6.81M", "vs. prior 28 days", {direction: "up", value: 9.7}))
+g3 = OverviewCardItem("saves", IconText(Icon("heart", "social"), "danger", "s", "Saves"), MetricIndicatorInline("212K", "vs. prior 28 days", {direction: "down", value: 2.1}))
+carouselHeader = InlineHeader("Top cities", "By listeners")
+carousel = OverviewCardBlock([c1, c2, c3], "carousel", false, null, 16)
+c1 = OverviewCardItem("mexico-city", Text("text", "Mexico City", "MX"), MetricIndicatorInline("96.4K", "listeners"))
+c2 = OverviewCardItem("sao-paulo", Text("text", "São Paulo", "BR"), MetricIndicatorInline("81.2K", "listeners"))
+c3 = OverviewCardItem("london", Text("text", "London", "UK"), MetricIndicatorInline("64.9K", "listeners"))

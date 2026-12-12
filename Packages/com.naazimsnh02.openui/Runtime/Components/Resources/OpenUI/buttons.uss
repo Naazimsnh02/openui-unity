@@ -1,0 +1,143 @@
+/* Buttons group: Button, Buttons, IconButton. Tokens only. */
+
+.oui-view .oui-btn {
+    flex-direction: row;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    align-self: flex-start;
+    margin: 0;
+    min-height: 0;
+    height: 36px;
+    padding: 0 var(--oui-space-3);
+    border-width: var(--oui-border-width);
+    border-radius: var(--oui-radius-lg);
+    font-size: var(--oui-font-size-md);
+    -unity-font-style: normal;
+    -unity-text-align: middle-center;
+    white-space: nowrap;
+    transition-property: background-color, border-color, color, scale, opacity;
+    transition-duration: 120ms, 120ms, 120ms, 80ms, 120ms;
+}
+
+/* Sizes */
+.oui-view .oui-btn--size-extra-small { height: 28px; padding: 0 var(--oui-space-2); border-radius: var(--oui-radius-md); font-size: var(--oui-font-size-sm); }
+.oui-view .oui-btn--size-small { height: 32px; padding: 0 var(--oui-space-2); border-radius: var(--oui-radius-md); font-size: var(--oui-font-size-sm); }
+.oui-view .oui-btn--size-medium { height: 36px; padding: 0 var(--oui-space-3); border-radius: var(--oui-radius-lg); font-size: var(--oui-font-size-md); }
+.oui-view .oui-btn--size-large { height: 40px; padding: 0 var(--oui-space-4); border-radius: var(--oui-radius-lg); font-size: var(--oui-font-size-md); }
+
+/* Primary */
+.oui-view .oui-btn--primary {
+    background-color: var(--oui-color-accent);
+    border-color: var(--oui-color-accent);
+    color: var(--oui-color-accent-foreground);
+    -unity-font-style: bold;
+}
+
+.oui-view .oui-btn--primary:hover {
+    background-color: var(--oui-color-accent-hover);
+    border-color: var(--oui-color-accent-hover);
+}
+
+.oui-view .oui-btn--primary:active {
+    background-color: var(--oui-color-accent-active);
+    border-color: var(--oui-color-accent-active);
+    scale: 0.98 0.98;
+}
+
+/* Secondary */
+.oui-view .oui-btn--secondary {
+    background-color: var(--oui-color-surface-raised);
+    border-color: var(--oui-color-border-strong);
+    color: var(--oui-color-foreground);
+}
+
+.oui-view .oui-btn--secondary:hover {
+    background-color: var(--oui-color-muted);
+}
+
+.oui-view .oui-btn--secondary:active {
+    background-color: var(--oui-color-muted-strong);
+    scale: 0.98 0.98;
+}
+
+/* Tertiary */
+.oui-view .oui-btn--tertiary {
+    background-color: rgba(0, 0, 0, 0);
+    border-color: rgba(0, 0, 0, 0);
+    color: var(--oui-color-foreground);
+}
+
+.oui-view .oui-btn--tertiary:hover {
+    background-color: var(--oui-color-muted);
+}
+
+.oui-view .oui-btn--tertiary:active {
+    background-color: var(--oui-color-muted-strong);
+    border-color: var(--oui-color-border-strong);
+    scale: 0.98 0.98;
+}
+
+/* Destructive */
+.oui-view .oui-btn--destructive.oui-btn--primary {
+    background-color: var(--oui-color-danger);
+    border-color: var(--oui-color-danger);
+    color: var(--oui-color-background);
+}
+
+.oui-view .oui-btn--destructive.oui-btn--primary:hover {
+    opacity: 0.88;
+}
+
+.oui-view .oui-btn--destructive.oui-btn--secondary {
+    background-color: var(--oui-color-danger-soft);
+    border-color: var(--oui-color-danger-soft);
+    color: var(--oui-color-danger);
+}
+
+.oui-view .oui-btn--destructive.oui-btn--tertiary {
+    color: var(--oui-color-danger);
+}
+
+.oui-view .oui-btn--destructive.oui-btn--secondary:hover,
+.oui-view .oui-btn--destructive.oui-btn--tertiary:hover {
+    background-color: var(--oui-color-danger-soft);
+    border-color: var(--oui-color-danger);
+}
+
+.oui-view .oui-btn:disabled {
+    opacity: 0.45;
+}
+
+.oui-view .oui-btn:focus {
+    border-color: var(--oui-color-ring);
+}
+
+/* Buttons group */
+.oui-buttons {
+    flex-shrink: 0;
+}
+
+.oui-buttons--column .oui-btn {
+    align-self: stretch;
+}
+
+/* IconButton */
+.oui-view .oui-icon-btn {
+    padding: 0;
+    width: 36px;
+}
+
+.oui-view .oui-icon-btn.oui-btn--size-extra-small { width: 28px; padding: 0; }
+.oui-view .oui-icon-btn.oui-btn--size-small { width: 32px; padding: 0; }
+.oui-view .oui-icon-btn.oui-btn--size-medium { width: 36px; padding: 0; }
+.oui-view .oui-icon-btn.oui-btn--size-large { width: 40px; padding: 0; }
+
+.oui-view .oui-icon-btn--circle {
+    border-radius: var(--oui-radius-full);
+}
+
+.oui-icon-btn__icon {
+    align-items: center;
+    justify-content: center;
+}

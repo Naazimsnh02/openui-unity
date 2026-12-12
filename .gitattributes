@@ -1,0 +1,12 @@
+# LF everywhere: generated prompts must be byte-identical to the reference,
+# and the conformance fixtures must be read exactly as upstream wrote them.
+* text=auto eol=lf
+*.ps1 text eol=crlf
+
+*.png binary
+*.jpg binary
+*.ttf binary
+*.otf binary
+*.asset -text merge=unityyamlmerge diff
+*.unity -text merge=unityyamlmerge diff
+*.prefab -text merge=unityyamlmerge diff

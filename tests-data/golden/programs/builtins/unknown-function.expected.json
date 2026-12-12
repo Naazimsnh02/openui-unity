@@ -1,0 +1,54 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "TextContent",
+          "props": {
+            "text": "Value: "
+          }
+        }
+      ]
+    }
+  },
+  "errors": [
+    {
+      "code": "unknown-function",
+      "statementId": "root"
+    },
+    {
+      "code": "unknown-function",
+      "statementId": "root"
+    },
+    {
+      "code": "null-required",
+      "statementId": "root"
+    }
+  ],
+  "errorObjects": [
+    {
+      "source": "parser",
+      "code": "unknown-function",
+      "statementId": "root",
+      "component": "Percent"
+    },
+    {
+      "source": "parser",
+      "code": "unknown-function",
+      "statementId": "root",
+      "component": "upper"
+    },
+    {
+      "source": "parser",
+      "code": "null-required",
+      "statementId": "root",
+      "component": "TextContent",
+      "path": "/text"
+    }
+  ],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": false,
+  "state": {}
+}

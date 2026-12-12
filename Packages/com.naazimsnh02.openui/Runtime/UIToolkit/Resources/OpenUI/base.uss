@@ -1,0 +1,261 @@
+/*
+ * Base styles: the view surface, entry animation, diagnostics, and theming for the built-in
+ * UI Toolkit controls (text fields, buttons, toggles, sliders, scrollers) inside an OpenUI view.
+ */
+
+.oui-view {
+    /* Inter (bundled, OFL) so editor and player builds look the same; bold maps to Inter SemiBold. */
+    -unity-font-definition: resource("OpenUI/fonts/Inter SDF");
+    flex-grow: 1;
+    background-color: var(--oui-color-background);
+    color: var(--oui-color-foreground);
+    font-size: var(--oui-font-size-md);
+    padding: var(--oui-space-4);
+}
+
+.oui-view__content {
+    flex-shrink: 0;
+}
+
+/* Text */
+.oui-text {
+    color: var(--oui-color-foreground);
+    font-size: var(--oui-font-size-md);
+    white-space: normal;
+    padding: 0;
+    margin: 0;
+}
+
+.oui-muted {
+    color: var(--oui-color-muted-foreground);
+}
+
+.oui-subtle {
+    color: var(--oui-color-subtle-foreground);
+}
+
+/* Entry animation: new elements fade and rise into place. */
+.oui-reveal {
+    transition-property: opacity, translate;
+    transition-duration: 220ms, 260ms;
+    transition-timing-function: ease-out-cubic, ease-out-cubic;
+}
+
+.oui-enter {
+    opacity: 0;
+    translate: 0 6px;
+}
+
+/* Diagnostics (development builds) */
+.oui-diagnostic-chip {
+    align-self: flex-start;
+    margin: var(--oui-space-0-5) 0;
+    padding: var(--oui-space-0-5) var(--oui-space-2);
+    border-radius: var(--oui-radius-full);
+    border-width: var(--oui-border-width);
+    border-color: var(--oui-color-danger);
+    background-color: var(--oui-color-danger-soft);
+    color: var(--oui-color-danger);
+    font-size: var(--oui-font-size-xs);
+}
+
+/* Images */
+.oui-image--loading {
+    background-color: var(--oui-color-muted);
+    border-radius: var(--oui-radius-lg);
+}
+
+.oui-image--error {
+    background-color: var(--oui-color-danger-soft);
+    border-radius: var(--oui-radius-lg);
+}
+
+/* Surfaces (shared by cards, popovers, tables) */
+.oui-surface {
+    background-color: var(--oui-color-surface);
+    border-width: var(--oui-border-width);
+    border-color: var(--oui-color-border);
+    border-radius: var(--oui-radius-xl);
+}
+
+.oui-surface--raised {
+    background-color: var(--oui-color-surface-raised);
+}
+
+.oui-separator {
+    height: var(--oui-border-width);
+    background-color: var(--oui-color-border);
+    flex-shrink: 0;
+}
+
+/* Built-in controls ------------------------------------------------------------------------- */
+
+.oui-view .unity-label {
+    color: var(--oui-color-foreground);
+}
+
+.oui-view .unity-base-field {
+    margin: 0;
+}
+
+.oui-view .unity-base-field__label {
+    color: var(--oui-color-muted-foreground);
+    font-size: var(--oui-font-size-sm);
+    min-width: 0;
+}
+
+.oui-view .unity-base-text-field__input {
+    min-height: var(--oui-control-height-md);
+    padding: var(--oui-space-1-5) var(--oui-space-3);
+    background-color: var(--oui-color-input);
+    border-width: var(--oui-border-width);
+    border-color: var(--oui-color-border-strong);
+    border-radius: var(--oui-radius-md);
+    color: var(--oui-color-foreground);
+    font-size: var(--oui-font-size-md);
+    --unity-cursor-color: var(--oui-color-foreground);
+    --unity-selection-color: var(--oui-color-selection);
+    transition-property: border-color, background-color;
+    transition-duration: 120ms, 120ms;
+}
+
+/* Single-line text sits on the field's vertical center (UI Toolkit draws it at the top). */
+.oui-view .unity-base-text-field__input,
+.oui-view .unity-base-text-field__input > .unity-text-element {
+    -unity-text-align: middle-left;
+    justify-content: center;
+}
+
+.oui-view .unity-base-text-field__input--multiline,
+.oui-view .unity-base-text-field__input--multiline .unity-text-element,
+.oui-view .oui-textarea .unity-base-text-field__input,
+.oui-view .oui-textarea .unity-text-element {
+    -unity-text-align: upper-left;
+    justify-content: flex-start;
+}
+
+.oui-view .unity-base-text-field__input:hover {
+    border-color: var(--oui-color-muted-foreground);
+}
+
+.oui-view .unity-base-field:focus .unity-base-text-field__input {
+    border-color: var(--oui-color-accent);
+}
+
+.oui-view .unity-base-field:disabled {
+    opacity: 0.5;
+}
+
+.oui-view .unity-button {
+    min-height: var(--oui-control-height-md);
+    margin: 0;
+    padding: var(--oui-space-1-5) var(--oui-space-4);
+    border-width: var(--oui-border-width);
+    border-color: var(--oui-color-border-strong);
+    border-radius: var(--oui-radius-md);
+    background-color: var(--oui-color-surface-raised);
+    color: var(--oui-color-foreground);
+    font-size: var(--oui-font-size-md);
+    -unity-font-style: bold;
+    transition-property: background-color, border-color, scale;
+    transition-duration: 120ms, 120ms, 80ms;
+}
+
+.oui-view .unity-button:hover {
+    background-color: var(--oui-color-muted);
+}
+
+.oui-view .unity-button:active {
+    background-color: var(--oui-color-muted-strong);
+    scale: 0.98 0.98;
+}
+
+.oui-view .unity-button:focus {
+    border-color: var(--oui-color-accent);
+}
+
+.oui-view .unity-button:disabled {
+    opacity: 0.5;
+}
+
+.oui-view .unity-toggle__checkmark {
+    width: 16px;
+    height: 16px;
+    border-width: var(--oui-border-width);
+    border-color: var(--oui-color-border-strong);
+    border-radius: var(--oui-radius-sm);
+    background-color: var(--oui-color-input);
+}
+
+.oui-view .unity-toggle:checked .unity-toggle__checkmark {
+    background-color: var(--oui-color-accent);
+    border-color: var(--oui-color-accent);
+    -unity-background-image-tint-color: var(--oui-color-accent-foreground);
+}
+
+.oui-view .unity-toggle__text {
+    color: var(--oui-color-foreground);
+    margin-left: var(--oui-space-2);
+}
+
+.oui-view .unity-base-slider__tracker {
+    background-color: var(--oui-color-muted-strong);
+    border-width: 0;
+    border-radius: var(--oui-radius-full);
+    height: 4px;
+    margin-top: -2px;
+}
+
+.oui-view .unity-base-slider__dragger {
+    width: 14px;
+    height: 14px;
+    margin-top: -7px;
+    border-width: 2px;
+    border-color: var(--oui-color-accent);
+    border-radius: var(--oui-radius-full);
+    background-color: var(--oui-color-background);
+}
+
+.oui-view .unity-scroller {
+    background-color: rgba(0, 0, 0, 0);
+    border-width: 0;
+}
+
+.oui-view .unity-scroller--vertical {
+    width: 8px;
+}
+
+.oui-view .unity-scroller--horizontal {
+    height: 8px;
+}
+
+.oui-view .unity-scroller__low-button,
+.oui-view .unity-scroller__high-button {
+    display: none;
+}
+
+.oui-view .unity-base-slider--vertical .unity-base-slider__tracker,
+.oui-view .unity-scroller .unity-base-slider__tracker {
+    width: auto;
+    height: auto;
+    margin: 0;
+    background-color: rgba(0, 0, 0, 0);
+}
+
+.oui-view .unity-scroller .unity-base-slider__dragger {
+    width: auto;
+    height: auto;
+    margin: 0;
+    border-width: 0;
+    border-radius: var(--oui-radius-full);
+    background-color: var(--oui-color-border-strong);
+}
+
+.oui-view .unity-scroller .unity-base-slider__dragger:hover {
+    background-color: var(--oui-color-muted-foreground);
+}
+
+/* Scroll views clip their content even without Unity's default theme (custom ThemeStyleSheets). */
+.oui-view .unity-scroll-view__content-viewport {
+    overflow: hidden;
+}

@@ -1,0 +1,39 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": []
+    }
+  },
+  "errors": [
+    {
+      "code": "excess-args",
+      "statementId": "root"
+    },
+    {
+      "code": "null-required",
+      "statementId": "root"
+    }
+  ],
+  "errorObjects": [
+    {
+      "source": "parser",
+      "code": "excess-args",
+      "statementId": "root",
+      "component": "TextContent"
+    },
+    {
+      "source": "parser",
+      "code": "null-required",
+      "statementId": "root",
+      "component": "TextContent",
+      "path": "/text"
+    }
+  ],
+  "unresolved": [
+    "text"
+  ],
+  "orphans": [],
+  "incomplete": false,
+  "state": {}
+}

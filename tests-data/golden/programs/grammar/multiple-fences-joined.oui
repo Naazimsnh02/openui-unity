@@ -1,0 +1,8 @@
+```openui
+root = Stack([a, b])
+```
+Some prose between blocks.
+```
+a = TextContent("Block two")
+b = TextContent("Block two, line two")
+```

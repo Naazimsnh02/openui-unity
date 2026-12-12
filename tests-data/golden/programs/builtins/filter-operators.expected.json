@@ -1,0 +1,79 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "Table",
+          "props": {
+            "columns": [
+              {
+                "type": "Col",
+                "props": {
+                  "label": "==",
+                  "data": [
+                    "beta"
+                  ]
+                }
+              },
+              {
+                "type": "Col",
+                "props": {
+                  "label": "!=",
+                  "data": [
+                    "beta",
+                    "alphabet",
+                    null
+                  ]
+                }
+              },
+              {
+                "type": "Col",
+                "props": {
+                  "label": ">",
+                  "data": [
+                    "beta",
+                    "alphabet"
+                  ]
+                }
+              },
+              {
+                "type": "Col",
+                "props": {
+                  "label": "<=",
+                  "data": [
+                    "alpha",
+                    null
+                  ]
+                }
+              },
+              {
+                "type": "Col",
+                "props": {
+                  "label": "contains",
+                  "data": [
+                    "alpha",
+                    "alphabet"
+                  ]
+                }
+              },
+              {
+                "type": "Col",
+                "props": {
+                  "label": "unknown op",
+                  "data": []
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "errors": [],
+  "errorObjects": [],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": false,
+  "state": {}
+}

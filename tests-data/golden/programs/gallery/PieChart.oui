@@ -1,0 +1,7 @@
+// PieChart: pie and donut variants, circular and semiCircular appearances.
+root = Stack([title, row, gauges])
+title = TextContent("Cloud spend · November 2024 ($48,310)", "large-heavy")
+row = Stack([Card([CardHeader("By service"), PieChart(services, spend, "pie", "circular")]), Card([CardHeader("By team"), PieChart(["Platform", "Data", "Growth", "Mobile"], [19870, 15240, 8150, 5050], "donut")])], "row", "m", "start", "start", true)
+gauges = Card([CardHeader("Budget used"), PieChart(["Spent", "Remaining"], [48310, 11690], "donut", "semiCircular")])
+services = ["Compute", "Storage", "Database", "Networking", "Other"]
+spend = [21480, 9320, 11050, 4120, 2340]

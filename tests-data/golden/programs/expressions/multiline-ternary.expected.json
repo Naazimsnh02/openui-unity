@@ -1,0 +1,29 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "TextContent",
+          "props": {
+            "text": "Empty cart"
+          }
+        },
+        {
+          "type": "Button",
+          "props": {
+            "label": "Browse products"
+          }
+        }
+      ]
+    }
+  },
+  "errors": [],
+  "errorObjects": [],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": false,
+  "state": {
+    "$count": 0
+  }
+}

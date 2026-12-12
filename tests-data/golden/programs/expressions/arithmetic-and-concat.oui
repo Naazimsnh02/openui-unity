@@ -1,0 +1,5 @@
+root = Stack([a, b, c, d])
+a = TextContent("Total: " + (1200 + 34.5) + " USD")
+b = TextContent("" + 0.1 + 0.2 + " vs " + (0.1 + 0.2))
+c = TextContent("Ratio " + 2 / 3 + ", div0 " + 5 / 0 + ", mod0 " + 5 % 0)
+d = TextContent("Big " + 1e21 + " small " + 1e-7 + " neg " + -0 + " " + 123e-20)

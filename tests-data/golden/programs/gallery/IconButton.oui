@@ -1,0 +1,10 @@
+// IconButton: icon, action, every variant, size and shape.
+root = Stack([title, playerCard, toolbar])
+title = TextContent("Now playing: Midnight City — M83", "large-heavy")
+playerCard = Card([TextContent("Hurry Up, We're Dreaming · 4:03", "small"), controls], "card", "column")
+controls = Stack([prevBtn, playBtn, nextBtn, likeBtn], "row", "s", "center")
+prevBtn = IconButton("Previous track", Icon("skip-back", "media"), @ToAssistant("Previous track"), "tertiary", "small", "circle")
+playBtn = IconButton("Pause", Icon("pause", "media"), @ToAssistant("Pause playback"), "primary", "large", "circle")
+nextBtn = IconButton("Next track", Icon("skip-forward", "media"), @ToAssistant("Next track"), "tertiary", "medium", "circle")
+likeBtn = IconButton("Add to liked songs", Icon("heart", "social"))
+toolbar = Stack([IconButton("Share", Icon("share-2", "social"), @OpenUrl("https://open.example.com/track/midnight-city"), "secondary", "extra-small", "square"), IconButton("Queue", Icon("list-music", "media"), Action([@ToAssistant("Show queue")]), "secondary", "small", "square")], "row", "xs")

@@ -1,0 +1,4 @@
+// Image: alt text with a URL, and alt only (no src).
+root = Stack([title, row])
+title = TextContent("Listing · 2-bed apartment, Lisbon (Príncipe Real)", "large-heavy")
+row = Stack([Image("Living room with tall windows", "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=800"), Image("Floor plan not yet uploaded"), TextContent("€2,150 / month · 84 m² · available 1 Feb 2025")], "row", "m", "start", "start", true)

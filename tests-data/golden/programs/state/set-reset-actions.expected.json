@@ -1,0 +1,87 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "Buttons",
+          "props": {
+            "buttons": [
+              {
+                "type": "Button",
+                "props": {
+                  "label": "Add one",
+                  "action": {
+                    "actions": [
+                      {
+                        "action": "Set",
+                        "args": [
+                          "$count",
+                          1
+                        ]
+                      }
+                    ]
+                  }
+                }
+              },
+              {
+                "type": "Button",
+                "props": {
+                  "label": "Reset",
+                  "action": {
+                    "actions": [
+                      {
+                        "action": "Reset",
+                        "args": [
+                          "$count",
+                          "$title"
+                        ]
+                      }
+                    ]
+                  },
+                  "variant": "secondary"
+                }
+              },
+              {
+                "type": "Button",
+                "props": {
+                  "label": "Rename and notify",
+                  "action": {
+                    "actions": [
+                      {
+                        "action": "Set",
+                        "args": [
+                          "$title",
+                          "Q4 report 0"
+                        ]
+                      },
+                      {
+                        "action": "ToAssistant",
+                        "args": [
+                          "Renamed",
+                          {
+                            "count": 0
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  "variant": "tertiary"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "errors": [],
+  "errorObjects": [],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": false,
+  "state": {
+    "$count": 0,
+    "$title": "Untitled"
+  }
+}

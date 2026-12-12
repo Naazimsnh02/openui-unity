@@ -1,0 +1,12 @@
+// Tag: every variant (neutral, info, success, warning, danger) and size (sm, md, lg), with and without an Icon.
+root = Stack([header, statusRow, sizeRow, mapped])
+header = CardHeader("Order #A-30419", "Placed 12 Dec 2024 · 3 items · $284.97")
+statusRow = Stack([paid, shipped, review, backorder, giftWrap], "row", "s", "center", "start", true)
+paid = Tag("Paid", Icon("circle-check", "status"), "md", "success")
+shipped = Tag("Shipped via UPS", Icon("truck", "shipping"), "md", "info")
+review = Tag("Fraud review", Icon("shield-alert", "security"), "md", "warning")
+backorder = Tag("1 item backordered", null, "md", "danger")
+giftWrap = Tag("Gift wrap", Icon("gift", "shopping"), "md", "neutral")
+sizeRow = Stack([Tag("Small", null, "sm", "neutral"), Tag("Medium", null, "md", "info"), Tag("Large VIP", Icon("crown", "rewards"), "lg", "success")], "row", "s", "center")
+$priority = "high"
+mapped = Tag("Priority: " + $priority, Icon("flag", "status"), "sm", $priority == "high" ? "danger" : $priority == "medium" ? "warning" : "neutral")

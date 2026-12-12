@@ -1,0 +1,54 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "Table",
+          "props": {
+            "columns": [
+              {
+                "type": "Col",
+                "props": {
+                  "label": "expr",
+                  "data": [
+                    "5 == \"5\"",
+                    "0 == \"\"",
+                    "null == 0",
+                    "\"1\" == true",
+                    "true + 1",
+                    "\"5\" - 2",
+                    "\"abc\" * 2",
+                    "null >= 0"
+                  ]
+                }
+              },
+              {
+                "type": "Col",
+                "props": {
+                  "label": "value",
+                  "data": [
+                    true,
+                    true,
+                    false,
+                    true,
+                    2,
+                    3,
+                    0,
+                    true
+                  ]
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "errors": [],
+  "errorObjects": [],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": false,
+  "state": {}
+}

@@ -1,0 +1,14 @@
+root = Stack([title, intro, tbl, rec, cards, actions])
+title = TextContent("Laptops for Game Development", "large-heavy")
+intro = TextContent("Comparing three high-performance laptops on the specs that matter most for building games: GPU, CPU, RAM, display, and portability.")
+tbl = Table([Col("Spec", specs), Col("Razer Blade 16", razer), Col("ASUS ROG Zephyrus G16", asus), Col("MacBook Pro 16 (M3 Max)", mac)])
+specs = ["CPU", "GPU", "RAM", "Storage", "Display", "Weight", "Battery (dev work)", "OS / Engine support", "Price (approx.)"]
+razer = ["Intel Core i9-14900HX", "RTX 4090 (16GB)", "32GB DDR5", "2TB SSD", "16\" Mini-LED 240Hz", "2.45 kg", "~4 hrs", "Windows; full Unreal/Unity/DirectX", "$3,999"]
+asus = ["Intel Core Ultra 9 185H", "RTX 4080 (12GB)", "32GB LPDDR5X", "2TB SSD", "16\" OLED 240Hz", "1.85 kg", "~6 hrs", "Windows; full Unreal/Unity/DirectX", "$2,699"]
+mac = ["Apple M3 Max (16-core)", "40-core integrated GPU", "48GB unified", "1TB SSD", "16.2\" XDR 120Hz", "2.14 kg", "~14 hrs", "macOS; Metal only, no DirectX", "$3,999"]
+rec = Callout("success", "Recommendation: ASUS ROG Zephyrus G16", "Best balance for most game developers: strong RTX 4080 for Unreal/Unity testing, Windows for DirectX and platform SDKs, light enough to carry, and about $1,300 less than the alternatives. Choose the Razer if you need max GPU power for heavy UE5 lighting builds; choose the MacBook only if you target Apple platforms.")
+cards = ContextCardBlock([c1, c2, c3])
+c1 = ContextCardItem("razer", Tag("Max Power", null, "sm", "info"), "Razer Blade 16 — top GPU for ray tracing and large builds, but heavy and pricey.")
+c2 = ContextCardItem("asus", Tag("Best Value", null, "sm", "success"), "Zephyrus G16 — great performance-to-portability ratio with a gorgeous OLED.")
+c3 = ContextCardItem("mac", Tag("Apple Dev", null, "sm", "warning"), "MacBook Pro M3 Max — superb battery and RAM, but limited for Windows/console pipelines.")
+actions = Buttons([Button("Compare for Unreal Engine 5", @ToAssistant("Which of these laptops is best for Unreal Engine 5 development?"), "primary"), Button("Show budget options", @ToAssistant("Show cheaper laptops for game development under $1,500"), "secondary")])

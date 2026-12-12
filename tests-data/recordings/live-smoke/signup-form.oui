@@ -1,0 +1,7 @@
+root = Stack([title, form])
+title = TextContent("Sign Up", "large-heavy")
+form = Form("signup", btns, [nameField, emailField])
+nameField = FormControl("Name", Input("name", "Your full name", "text", { required: true, minLength: 2 }))
+emailField = FormControl("Email", Input("email", "you@example.com", "email", { required: true, email: true }))
+btns = Buttons([submitBtn])
+submitBtn = Button("Submit", @ToAssistant("Submit signup"), "primary")

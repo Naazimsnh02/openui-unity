@@ -1,0 +1,102 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "TextContent",
+          "props": {
+            "text": "Riverside Family Clinic — book an appointment",
+            "size": "large-heavy"
+          }
+        },
+        {
+          "type": "Form",
+          "props": {
+            "name": "appointment",
+            "buttons": {
+              "type": "Buttons",
+              "props": {
+                "buttons": [
+                  {
+                    "type": "Button",
+                    "props": {
+                      "label": "Request appointment",
+                      "action": {
+                        "actions": [
+                          {
+                            "action": "ToAssistant",
+                            "args": [
+                              "Request appointment"
+                            ]
+                          }
+                        ]
+                      },
+                      "variant": "primary"
+                    }
+                  }
+                ]
+              }
+            },
+            "fields": [
+              {
+                "type": "FormControl",
+                "props": {
+                  "label": "Date of birth",
+                  "input": {
+                    "type": "DatePicker",
+                    "props": {
+                      "name": "dob",
+                      "mode": "single",
+                      "rules": {
+                        "required": true
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "type": "FormControl",
+                "props": {
+                  "label": "Preferred day",
+                  "input": {
+                    "type": "DatePicker",
+                    "props": {
+                      "name": "visitDate",
+                      "mode": "single",
+                      "value": {
+                        "$binding": "$appointment"
+                      }
+                    }
+                  },
+                  "hint": "Mon–Fri, 08:00–18:00"
+                }
+              },
+              {
+                "type": "FormControl",
+                "props": {
+                  "label": "Unavailable between",
+                  "input": {
+                    "type": "DatePicker",
+                    "props": {
+                      "name": "unavailable",
+                      "mode": "range"
+                    }
+                  }
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "errors": [],
+  "errorObjects": [],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": false,
+  "state": {
+    "$appointment": "2025-02-11"
+  }
+}

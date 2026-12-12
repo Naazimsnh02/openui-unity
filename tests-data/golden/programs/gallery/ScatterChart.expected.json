@@ -1,0 +1,157 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "TextContent",
+          "props": {
+            "text": "Used cars · price vs mileage (Dec 2024 listings)",
+            "size": "large-heavy"
+          }
+        },
+        {
+          "type": "ScatterChart",
+          "props": {
+            "datasets": [
+              {
+                "type": "ScatterSeries",
+                "props": {
+                  "name": "VW Golf",
+                  "points": [
+                    {
+                      "type": "Point",
+                      "props": {
+                        "x": 12,
+                        "y": 27.9
+                      }
+                    },
+                    {
+                      "type": "Point",
+                      "props": {
+                        "x": 45,
+                        "y": 21.5
+                      }
+                    },
+                    {
+                      "type": "Point",
+                      "props": {
+                        "x": 88,
+                        "y": 15.2
+                      }
+                    },
+                    {
+                      "type": "Point",
+                      "props": {
+                        "x": 130,
+                        "y": 10.4
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "type": "ScatterSeries",
+                "props": {
+                  "name": "Honda Civic",
+                  "points": [
+                    {
+                      "type": "Point",
+                      "props": {
+                        "x": 20,
+                        "y": 26.1
+                      }
+                    },
+                    {
+                      "type": "Point",
+                      "props": {
+                        "x": 60,
+                        "y": 19.8
+                      }
+                    },
+                    {
+                      "type": "Point",
+                      "props": {
+                        "x": 110,
+                        "y": 13.9
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "type": "ScatterSeries",
+                "props": {
+                  "name": "Tesla Model 3",
+                  "points": [
+                    {
+                      "type": "Point",
+                      "props": {
+                        "x": 15,
+                        "y": 38.5,
+                        "z": 4
+                      }
+                    },
+                    {
+                      "type": "Point",
+                      "props": {
+                        "x": 52,
+                        "y": 31,
+                        "z": 7
+                      }
+                    },
+                    {
+                      "type": "Point",
+                      "props": {
+                        "x": 98,
+                        "y": 24.2,
+                        "z": 3
+                      }
+                    }
+                  ]
+                }
+              }
+            ],
+            "xLabel": "Mileage (thousand km)",
+            "yLabel": "Price (€k)"
+          }
+        },
+        {
+          "type": "ScatterChart",
+          "props": {
+            "datasets": [
+              {
+                "type": "ScatterSeries",
+                "props": {
+                  "name": "All listings",
+                  "points": [
+                    {
+                      "type": "Point",
+                      "props": {
+                        "x": 5,
+                        "y": 30
+                      }
+                    },
+                    {
+                      "type": "Point",
+                      "props": {
+                        "x": 70,
+                        "y": 18
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "errors": [],
+  "errorObjects": [],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": false,
+  "state": {}
+}

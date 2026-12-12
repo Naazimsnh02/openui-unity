@@ -1,0 +1,53 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "Card",
+          "props": {
+            "children": [
+              {
+                "type": "TextContent",
+                "props": {
+                  "text": "Kept"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "Tabs",
+          "props": {
+            "items": [
+              {
+                "type": "TabItem",
+                "props": {
+                  "value": "one",
+                  "trigger": "One",
+                  "content": [
+                    {
+                      "type": "TextContent",
+                      "props": {
+                        "text": "Tab one"
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "errors": [],
+  "errorObjects": [],
+  "unresolved": [
+    "ghost",
+    "tab2"
+  ],
+  "orphans": [],
+  "incomplete": false,
+  "state": {}
+}

@@ -1,0 +1,56 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "TextContent",
+          "props": {
+            "text": "still renders"
+          }
+        }
+      ]
+    }
+  },
+  "errors": [
+    {
+      "code": "missing-required",
+      "statementId": "root"
+    },
+    {
+      "code": "missing-required",
+      "statementId": "root"
+    },
+    {
+      "code": "missing-required",
+      "statementId": "root"
+    }
+  ],
+  "errorObjects": [
+    {
+      "source": "parser",
+      "code": "missing-required",
+      "statementId": "root",
+      "component": "Callout",
+      "path": "/description"
+    },
+    {
+      "source": "parser",
+      "code": "missing-required",
+      "statementId": "root",
+      "component": "Image",
+      "path": "/alt"
+    },
+    {
+      "source": "parser",
+      "code": "missing-required",
+      "statementId": "root",
+      "component": "BarChart",
+      "path": "/series"
+    }
+  ],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": false,
+  "state": {}
+}

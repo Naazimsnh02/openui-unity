@@ -1,0 +1,9 @@
+// TextArea: multiline inputs with rows, rules and a two-way $binding.
+root = Stack([title, feedback])
+$summary = "Checkout fails on Safari 17 when Apple Pay is selected."
+title = TextContent("Report a bug — Orbit Checkout SDK v4.2.1", "large-heavy")
+feedback = Form("bugReport", btns, [fSummary, fSteps, fNotes])
+fSummary = FormControl("Summary", TextArea("summary", "One sentence describing the problem", 2, {required: true, maxLength: 140}, $summary))
+fSteps = FormControl("Steps to reproduce", TextArea("steps", "1. Open the cart\n2. Choose Apple Pay\n3. ...", 6, {required: true, minLength: 20}), "Include browser and OS versions")
+fNotes = FormControl("Anything else?", TextArea("notes"))
+btns = Buttons([Button("File bug", @ToAssistant("File bug report"), "primary", "destructive"), Button("Cancel", @ToAssistant("Cancel"), "tertiary")])

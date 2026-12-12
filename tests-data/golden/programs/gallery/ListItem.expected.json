@@ -1,0 +1,124 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "CardHeader",
+          "props": {
+            "title": "Saved homes",
+            "subtitle": "Austin, TX · 3 listings"
+          }
+        },
+        {
+          "type": "ListBlock",
+          "props": {
+            "items": [
+              {
+                "type": "ListItem",
+                "props": {
+                  "title": "2104 Travis Heights Blvd",
+                  "subtitle": "$865,000 · 3 bd · 2 ba · 1,940 sqft",
+                  "image": {
+                    "src": "https://images.unsplash.com/photo-1568605114967-8130f3a36994?w=300",
+                    "alt": "Craftsman house with a porch"
+                  },
+                  "actionLabel": "Book tour",
+                  "action": {
+                    "actions": [
+                      {
+                        "action": "ToAssistant",
+                        "args": [
+                          "Book a tour of 2104 Travis Heights Blvd",
+                          {
+                            "listingId": "ATX-55102"
+                          }
+                        ]
+                      },
+                      {
+                        "action": "OpenUrl",
+                        "args": [
+                          "https://homes.example.com/listing/ATX-55102"
+                        ]
+                      }
+                    ]
+                  }
+                }
+              },
+              {
+                "type": "ListItem",
+                "props": {
+                  "title": "88 Rainey St #1704",
+                  "subtitle": "$549,900 · 2 bd · 2 ba · condo",
+                  "image": {
+                    "src": "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=300",
+                    "alt": "Downtown condo tower"
+                  },
+                  "actionLabel": "Details",
+                  "action": {
+                    "actions": [
+                      {
+                        "action": "OpenUrl",
+                        "args": [
+                          "https://homes.example.com/listing/ATX-60418"
+                        ]
+                      }
+                    ]
+                  }
+                }
+              },
+              {
+                "type": "ListItem",
+                "props": {
+                  "title": "5507 Shoal Creek Blvd",
+                  "subtitle": "$1,295,000 · 4 bd · 3 ba",
+                  "image": {
+                    "src": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=300",
+                    "alt": "Modern home with large windows"
+                  }
+                }
+              }
+            ],
+            "variant": "image"
+          }
+        },
+        {
+          "type": "ListBlock",
+          "props": {
+            "items": [
+              {
+                "type": "ListItem",
+                "props": {
+                  "title": "Get mortgage pre-approval"
+                }
+              },
+              {
+                "type": "ListItem",
+                "props": {
+                  "title": "Schedule inspection",
+                  "subtitle": "Before 20 Dec"
+                }
+              },
+              {
+                "type": "ListItem",
+                "props": {
+                  "title": "Compare HOA fees",
+                  "subtitle": "Rainey St vs. Shoal Creek",
+                  "actionLabel": "Ask"
+                }
+              }
+            ],
+            "variant": "number",
+            "size": "small"
+          }
+        }
+      ]
+    }
+  },
+  "errors": [],
+  "errorObjects": [],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": false,
+  "state": {}
+}

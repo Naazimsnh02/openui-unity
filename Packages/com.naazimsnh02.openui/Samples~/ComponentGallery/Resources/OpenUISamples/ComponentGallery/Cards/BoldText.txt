@@ -1,0 +1,12 @@
+// BoldText: text and number variants, subtext in text, number and metric variants, sizes xs, sm, md, lg, inside card items.
+root = Stack([header, snippets, composite, visual])
+header = InlineHeader("Running log", "Strava · week 50")
+snippets = SnippetCardBlock([s1, s2])
+s1 = SnippetCardItem("distance", IconText(Icon("footprints", "sports"), "success", "m", "Distance"), BoldText("number", "42.6 km", "+8.4 km", "metric", "lg"))
+s2 = SnippetCardItem("pace", IconText(Icon("timer", "time"), "info", "m", "Avg. pace"), BoldText("number", "5:12 /km", "-0:09", "metric", "md"))
+composite = CompositeCardBlock([c1, c2])
+c1 = CompositeCardItem("long-run", Text("text", "Long run · Sunday"), [BoldText("text", "Richmond Park loop", "21.1 km", "number", "sm")], {price: BoldText("number", "1:49:32", "moving time", "text", "xs")})
+c2 = CompositeCardItem("intervals", Text("text", "Intervals · Wednesday"), [BoldText("text", "8 × 400 m", "Track session", "text", "sm")], {price: BoldText("number", "0:46:10", "moving time", "text", "xs")})
+visual = VisualCardBlock([v1, v2])
+v1 = VisualCardItem(BoldText("text", "Berlin Marathon 2025", "Registered · 21 Sep"), "berlin", "https://images.unsplash.com/photo-1452626038306-9aae5e071dd3?w=800", null, "Runners on a city street")
+v2 = VisualCardItem(BoldText("text", "Hackney Half 2025", "Waitlist · 18 May"), "hackney", "https://images.unsplash.com/photo-1513593771513-7b58b6c4af38?w=800", null, "Runners in a park")

@@ -1,0 +1,12 @@
+// Text: text and number variants, subtext in text, number and metric variants, sizes xs, sm, md, lg, inside card items.
+root = Stack([header, snippets, overview, composite])
+header = InlineHeader("Energy usage", "Home · December 2024")
+snippets = SnippetCardBlock([s1, s2])
+s1 = SnippetCardItem("kwh", IconText(Icon("zap", "energy"), "warning", "m", "Electricity"), Text("number", "412 kWh", "-6.2%", "metric", "lg"))
+s2 = SnippetCardItem("gas", IconText(Icon("flame", "energy"), "danger", "m", "Gas"), Text("number", "38 therms", "+3.1%", "metric", "md"))
+overview = OverviewCardBlock([o1, o2])
+o1 = OverviewCardItem("solar", Text("text", "Solar generated", "Rooftop 6.4 kW", "text", "sm"), MetricIndicatorInline("188 kWh", "this month"))
+o2 = OverviewCardItem("bill", Text("text", "Estimated bill", "Due 5 Jan 2025", "text", "xs"), MetricIndicatorInline("$142.60", "this month"))
+composite = CompositeCardBlock([c1, c2])
+c1 = CompositeCardItem("peak", Text("text", "Peak hours"), [Text("number", "5–9 pm", "31% of usage", "number")])
+c2 = CompositeCardItem("off-peak", Text("text", "Off-peak"), [Text("text", "Overnight", "Cheapest rate", "text")])

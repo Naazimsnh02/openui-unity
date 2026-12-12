@@ -1,0 +1,237 @@
+[
+  {
+    "input": null,
+    "output": "null"
+  },
+  {
+    "input": true,
+    "output": "true"
+  },
+  {
+    "input": false,
+    "output": "false"
+  },
+  {
+    "input": 0,
+    "output": "0"
+  },
+  {
+    "input": {
+      "$number": "-0"
+    },
+    "output": "0"
+  },
+  {
+    "input": 1,
+    "output": "1"
+  },
+  {
+    "input": -1,
+    "output": "-1"
+  },
+  {
+    "input": 2,
+    "output": "2"
+  },
+  {
+    "input": 0.5,
+    "output": "0.5"
+  },
+  {
+    "input": {
+      "$number": "NaN"
+    },
+    "output": "NaN"
+  },
+  {
+    "input": {
+      "$number": "Infinity"
+    },
+    "output": "Infinity"
+  },
+  {
+    "input": {
+      "$number": "-Infinity"
+    },
+    "output": "-Infinity"
+  },
+  {
+    "input": 1000,
+    "output": "1000"
+  },
+  {
+    "input": 16,
+    "output": "16"
+  },
+  {
+    "input": "",
+    "output": ""
+  },
+  {
+    "input": " ",
+    "output": " "
+  },
+  {
+    "input": "0",
+    "output": "0"
+  },
+  {
+    "input": "1",
+    "output": "1"
+  },
+  {
+    "input": "-1",
+    "output": "-1"
+  },
+  {
+    "input": " 1 ",
+    "output": " 1 "
+  },
+  {
+    "input": "1.0",
+    "output": "1.0"
+  },
+  {
+    "input": "01",
+    "output": "01"
+  },
+  {
+    "input": "0x10",
+    "output": "0x10"
+  },
+  {
+    "input": "1e3",
+    "output": "1e3"
+  },
+  {
+    "input": "true",
+    "output": "true"
+  },
+  {
+    "input": "false",
+    "output": "false"
+  },
+  {
+    "input": "null",
+    "output": "null"
+  },
+  {
+    "input": "NaN",
+    "output": "NaN"
+  },
+  {
+    "input": "Infinity",
+    "output": "Infinity"
+  },
+  {
+    "input": "abc",
+    "output": "abc"
+  },
+  {
+    "input": "a",
+    "output": "a"
+  },
+  {
+    "input": [],
+    "output": ""
+  },
+  {
+    "input": [
+      0
+    ],
+    "output": "0"
+  },
+  {
+    "input": [
+      1
+    ],
+    "output": "1"
+  },
+  {
+    "input": [
+      "1"
+    ],
+    "output": "1"
+  },
+  {
+    "input": [
+      1,
+      2
+    ],
+    "output": "1,2"
+  },
+  {
+    "input": [
+      null
+    ],
+    "output": ""
+  },
+  {
+    "input": [
+      []
+    ],
+    "output": ""
+  },
+  {
+    "input": [
+      "a"
+    ],
+    "output": "a"
+  },
+  {
+    "input": {},
+    "output": "[object Object]"
+  },
+  {
+    "input": {
+      "a": 1
+    },
+    "output": "[object Object]"
+  },
+  {
+    "input": [
+      1,
+      [
+        2,
+        [
+          3,
+          null
+        ]
+      ]
+    ],
+    "output": "1,2,3,"
+  },
+  {
+    "input": [
+      null,
+      null
+    ],
+    "output": ","
+  },
+  {
+    "input": [
+      true,
+      "x",
+      1.5
+    ],
+    "output": "true,x,1.5"
+  },
+  {
+    "input": [
+      {
+        "a": 1
+      }
+    ],
+    "output": "[object Object]"
+  },
+  {
+    "input": [
+      0.30000000000000004,
+      1e+21,
+      {
+        "$number": "-0"
+      }
+    ],
+    "output": "0.30000000000000004,1e+21,0"
+  }
+]

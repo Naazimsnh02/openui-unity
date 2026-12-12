@@ -1,0 +1,5 @@
+// MarkDownRenderer: headings, lists, emphasis, links and code, in all variants (clear, card, sunk).
+root = Stack([release, notes, defaults])
+release = MarkDownRenderer("## Release 2.8.0 — 12 Dec 2024\n\n### New\n- **Offline mode** for field technicians\n- Bulk export to CSV (up to 50,000 rows)\n\n### Fixed\n1. Timezone drift in recurring jobs\n2. `PATCH /v2/jobs` returning 500 on empty body\n\nSee the [changelog](https://docs.example.com/changelog).", "card")
+notes = MarkDownRenderer("> Maintenance window: **Sunday 15 Dec, 02:00–04:00 UTC**. Expect up to 10 minutes of API downtime.", "sunk")
+defaults = MarkDownRenderer("Questions? Email *support@fieldops.example.com* or call +44 20 7946 0123.", "clear")

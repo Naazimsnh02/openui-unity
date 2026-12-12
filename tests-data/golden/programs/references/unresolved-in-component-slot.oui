@@ -1,0 +1,2 @@
+root = Stack([Card([ghost, TextContent("Kept")]), Tabs([tab1, tab2])])
+tab1 = TabItem("one", "One", [TextContent("Tab one")])

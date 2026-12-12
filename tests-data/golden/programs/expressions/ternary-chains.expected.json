@@ -1,0 +1,31 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "Tag",
+          "props": {
+            "text": "Gold member",
+            "size": "md",
+            "variant": "warning"
+          }
+        },
+        {
+          "type": "TextContent",
+          "props": {
+            "text": "Many items"
+          }
+        }
+      ]
+    }
+  },
+  "errors": [],
+  "errorObjects": [],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": false,
+  "state": {
+    "$tier": "gold"
+  }
+}

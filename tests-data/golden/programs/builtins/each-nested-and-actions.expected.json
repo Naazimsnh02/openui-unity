@@ -1,0 +1,109 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "Table",
+          "props": {
+            "columns": [
+              {
+                "type": "Col",
+                "props": {
+                  "label": "Ticket",
+                  "data": [
+                    "Login fails",
+                    "Slow dashboard"
+                  ]
+                }
+              },
+              {
+                "type": "Col",
+                "props": {
+                  "label": "Actions",
+                  "data": [
+                    {
+                      "type": "Button",
+                      "props": {
+                        "label": "Select T-1",
+                        "action": {
+                          "actions": [
+                            {
+                              "action": "Set",
+                              "args": [
+                                "$selected",
+                                "T-1"
+                              ]
+                            },
+                            {
+                              "action": "ToAssistant",
+                              "args": [
+                                "Selected T-1"
+                              ]
+                            }
+                          ]
+                        },
+                        "variant": "secondary",
+                        "type": "normal",
+                        "size": "small"
+                      }
+                    },
+                    {
+                      "type": "Button",
+                      "props": {
+                        "label": "Select T-2",
+                        "action": {
+                          "actions": [
+                            {
+                              "action": "Set",
+                              "args": [
+                                "$selected",
+                                "T-2"
+                              ]
+                            },
+                            {
+                              "action": "ToAssistant",
+                              "args": [
+                                "Selected T-2"
+                              ]
+                            }
+                          ]
+                        },
+                        "variant": "secondary",
+                        "type": "normal",
+                        "size": "small"
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "TagBlock",
+          "props": {
+            "tags": [
+              [
+                "a1",
+                "b1"
+              ],
+              [
+                "a2",
+                "b2"
+              ]
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "errors": [],
+  "errorObjects": [],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": false,
+  "state": {
+    "$selected": ""
+  }
+}

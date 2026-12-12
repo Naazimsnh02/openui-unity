@@ -1,0 +1,230 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "InlineHeader",
+          "props": {
+            "heading": "Streaming overview",
+            "description": "Artist dashboard · last 28 days"
+          }
+        },
+        {
+          "type": "OverviewCardBlock",
+          "props": {
+            "items": [
+              {
+                "type": "OverviewCardItem",
+                "props": {
+                  "id": "listeners",
+                  "top": {
+                    "type": "IconText",
+                    "props": {
+                      "icon": {
+                        "type": "Icon",
+                        "props": {
+                          "name": "headphones",
+                          "category": "music"
+                        }
+                      },
+                      "iconVariant": "info",
+                      "iconSize": "s",
+                      "title": "Monthly listeners",
+                      "bold": false,
+                      "layout": "horizontal"
+                    }
+                  },
+                  "bottom": {
+                    "type": "MetricIndicatorInline",
+                    "props": {
+                      "value": "1.24M",
+                      "subtext": "vs. prior 28 days",
+                      "trend": {
+                        "direction": "up",
+                        "value": 18.3
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "type": "OverviewCardItem",
+                "props": {
+                  "id": "streams",
+                  "top": {
+                    "type": "IconText",
+                    "props": {
+                      "icon": {
+                        "type": "Icon",
+                        "props": {
+                          "name": "play",
+                          "category": "media"
+                        }
+                      },
+                      "iconVariant": "success",
+                      "iconSize": "s",
+                      "title": "Streams",
+                      "bold": false,
+                      "layout": "horizontal"
+                    }
+                  },
+                  "bottom": {
+                    "type": "MetricIndicatorInline",
+                    "props": {
+                      "value": "6.81M",
+                      "subtext": "vs. prior 28 days",
+                      "trend": {
+                        "direction": "up",
+                        "value": 9.7
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "type": "OverviewCardItem",
+                "props": {
+                  "id": "saves",
+                  "top": {
+                    "type": "IconText",
+                    "props": {
+                      "icon": {
+                        "type": "Icon",
+                        "props": {
+                          "name": "heart",
+                          "category": "social"
+                        }
+                      },
+                      "iconVariant": "danger",
+                      "iconSize": "s",
+                      "title": "Saves",
+                      "bold": false,
+                      "layout": "horizontal"
+                    }
+                  },
+                  "bottom": {
+                    "type": "MetricIndicatorInline",
+                    "props": {
+                      "value": "212K",
+                      "subtext": "vs. prior 28 days",
+                      "trend": {
+                        "direction": "down",
+                        "value": 2.1
+                      }
+                    }
+                  }
+                }
+              }
+            ],
+            "layout": "grid",
+            "responsive": true,
+            "action": {
+              "actions": [
+                {
+                  "action": "ToAssistant",
+                  "args": [
+                    "Explain my audience growth"
+                  ]
+                }
+              ]
+            },
+            "gap": "m"
+          }
+        },
+        {
+          "type": "InlineHeader",
+          "props": {
+            "heading": "Top cities",
+            "description": "By listeners"
+          }
+        },
+        {
+          "type": "OverviewCardBlock",
+          "props": {
+            "items": [
+              {
+                "type": "OverviewCardItem",
+                "props": {
+                  "id": "mexico-city",
+                  "top": {
+                    "type": "Text",
+                    "props": {
+                      "variant": "text",
+                      "value": "Mexico City",
+                      "subtext": "MX",
+                      "subtextVariant": "text",
+                      "size": "sm"
+                    }
+                  },
+                  "bottom": {
+                    "type": "MetricIndicatorInline",
+                    "props": {
+                      "value": "96.4K",
+                      "subtext": "listeners"
+                    }
+                  }
+                }
+              },
+              {
+                "type": "OverviewCardItem",
+                "props": {
+                  "id": "sao-paulo",
+                  "top": {
+                    "type": "Text",
+                    "props": {
+                      "variant": "text",
+                      "value": "São Paulo",
+                      "subtext": "BR",
+                      "subtextVariant": "text",
+                      "size": "sm"
+                    }
+                  },
+                  "bottom": {
+                    "type": "MetricIndicatorInline",
+                    "props": {
+                      "value": "81.2K",
+                      "subtext": "listeners"
+                    }
+                  }
+                }
+              },
+              {
+                "type": "OverviewCardItem",
+                "props": {
+                  "id": "london",
+                  "top": {
+                    "type": "Text",
+                    "props": {
+                      "variant": "text",
+                      "value": "London",
+                      "subtext": "UK",
+                      "subtextVariant": "text",
+                      "size": "sm"
+                    }
+                  },
+                  "bottom": {
+                    "type": "MetricIndicatorInline",
+                    "props": {
+                      "value": "64.9K",
+                      "subtext": "listeners"
+                    }
+                  }
+                }
+              }
+            ],
+            "layout": "carousel",
+            "responsive": false,
+            "gap": 16
+          }
+        }
+      ]
+    }
+  },
+  "errors": [],
+  "errorObjects": [],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": false,
+  "state": {}
+}

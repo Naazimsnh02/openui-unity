@@ -1,0 +1,127 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "TextContent",
+          "props": {
+            "text": "Incident INC-4471 postmortem",
+            "size": "large-heavy"
+          }
+        },
+        {
+          "type": "Accordion",
+          "props": {
+            "items": [
+              {
+                "type": "AccordionItem",
+                "props": {
+                  "value": "summary",
+                  "trigger": "Summary",
+                  "content": [
+                    {
+                      "type": "TextContent",
+                      "props": {
+                        "text": "Checkout API latency rose to p99 4.2 s for 37 minutes on 3 Dec 2024 after a connection pool misconfiguration."
+                      }
+                    },
+                    {
+                      "type": "TagBlock",
+                      "props": {
+                        "tags": [
+                          "sev-2",
+                          "payments",
+                          "resolved"
+                        ],
+                        "size": "sm"
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "type": "AccordionItem",
+                "props": {
+                  "value": "timeline",
+                  "trigger": "Latency timeline",
+                  "content": [
+                    {
+                      "type": "AreaChart",
+                      "props": {
+                        "labels": [
+                          "14:00",
+                          "14:10",
+                          "14:20",
+                          "14:30",
+                          "14:40",
+                          "14:50"
+                        ],
+                        "series": [
+                          {
+                            "type": "Series",
+                            "props": {
+                              "category": "p99 ms",
+                              "values": [
+                                310,
+                                2900,
+                                4200,
+                                3850,
+                                640,
+                                305
+                              ]
+                            }
+                          }
+                        ],
+                        "variant": "step",
+                        "xLabel": "UTC",
+                        "yLabel": "ms",
+                        "height": 220
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "type": "AccordionItem",
+                "props": {
+                  "value": "fix",
+                  "trigger": "Fix",
+                  "content": [
+                    {
+                      "type": "CodeBlock",
+                      "props": {
+                        "language": "yaml",
+                        "codeString": "database:\n  pool:\n    max_connections: 80   # was 8\n    idle_timeout: 30s"
+                      }
+                    },
+                    {
+                      "type": "Separator",
+                      "props": {
+                        "orientation": "horizontal",
+                        "decorative": true
+                      }
+                    },
+                    {
+                      "type": "TextContent",
+                      "props": {
+                        "text": "Rolled out via deploy #9182 at 14:37 UTC.",
+                        "size": "small"
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "errors": [],
+  "errorObjects": [],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": false,
+  "state": {}
+}

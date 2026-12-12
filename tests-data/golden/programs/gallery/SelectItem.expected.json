@@ -1,0 +1,132 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "TextContent",
+          "props": {
+            "text": "Workspace settings — Acme Analytics",
+            "size": "large-heavy"
+          }
+        },
+        {
+          "type": "Form",
+          "props": {
+            "name": "workspace",
+            "buttons": {
+              "type": "Buttons",
+              "props": {
+                "buttons": [
+                  {
+                    "type": "Button",
+                    "props": {
+                      "label": "Save settings",
+                      "action": {
+                        "actions": [
+                          {
+                            "action": "ToAssistant",
+                            "args": [
+                              "Save workspace settings"
+                            ]
+                          }
+                        ]
+                      },
+                      "variant": "primary"
+                    }
+                  }
+                ]
+              }
+            },
+            "fields": [
+              {
+                "type": "FormControl",
+                "props": {
+                  "label": "Timezone",
+                  "input": {
+                    "type": "Select",
+                    "props": {
+                      "name": "timezone",
+                      "items": [
+                        {
+                          "type": "SelectItem",
+                          "props": {
+                            "value": "Europe/Berlin",
+                            "label": "(UTC+01:00) Berlin"
+                          }
+                        },
+                        {
+                          "type": "SelectItem",
+                          "props": {
+                            "value": "America/New_York",
+                            "label": "(UTC−05:00) New York"
+                          }
+                        },
+                        {
+                          "type": "SelectItem",
+                          "props": {
+                            "value": "Asia/Tokyo",
+                            "label": "(UTC+09:00) Tokyo"
+                          }
+                        },
+                        {
+                          "type": "SelectItem",
+                          "props": {
+                            "value": "Australia/Sydney",
+                            "label": "(UTC+11:00) Sydney"
+                          }
+                        }
+                      ],
+                      "placeholder": "Select timezone"
+                    }
+                  }
+                }
+              },
+              {
+                "type": "FormControl",
+                "props": {
+                  "label": "Plan",
+                  "input": {
+                    "type": "Select",
+                    "props": {
+                      "name": "plan",
+                      "items": [
+                        {
+                          "type": "SelectItem",
+                          "props": {
+                            "value": "starter",
+                            "label": "Starter — $29/mo"
+                          }
+                        },
+                        {
+                          "type": "SelectItem",
+                          "props": {
+                            "value": "growth",
+                            "label": "Growth — $99/mo"
+                          }
+                        },
+                        {
+                          "type": "SelectItem",
+                          "props": {
+                            "value": "scale",
+                            "label": "Scale — $299/mo"
+                          }
+                        }
+                      ]
+                    }
+                  }
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "errors": [],
+  "errorObjects": [],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": false,
+  "state": {}
+}

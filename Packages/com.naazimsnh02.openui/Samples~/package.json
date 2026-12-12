@@ -1,0 +1,8 @@
+{
+  "name": "com.naazimsnh02.openui.samples",
+  "version": "0.1.0",
+  "displayName": "OpenUI for Unity: samples (repo dev mount)",
+  "description": "Development-only mount of Samples~ so the openui-unity repository compiles, tests and opens the samples in place. Not published: in your own project, import the samples from the Package Manager (OpenUI for Unity > Samples).",
+  "unity": "6000.0",
+  "hideInEditor": false
+}

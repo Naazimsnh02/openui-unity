@@ -1,0 +1,30 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "Button",
+          "props": {
+            "label": "Dynamic label"
+          }
+        },
+        {
+          "type": "TextContent",
+          "props": {
+            "text": "Dynamic label",
+            "size": "large"
+          }
+        }
+      ]
+    }
+  },
+  "errors": [],
+  "errorObjects": [],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": false,
+  "state": {
+    "$label": "Dynamic label"
+  }
+}

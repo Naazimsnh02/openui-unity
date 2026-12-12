@@ -1,0 +1,9 @@
+// DatePicker: single and range modes, rules and a $binding.
+root = Stack([title, clinicForm])
+$appointment = "2025-02-11"
+title = TextContent("Riverside Family Clinic — book an appointment", "large-heavy")
+clinicForm = Form("appointment", btns, [fDob, fDate, fLeave])
+fDob = FormControl("Date of birth", DatePicker("dob", "single", {required: true}))
+fDate = FormControl("Preferred day", DatePicker("visitDate", "single", null, $appointment), "Mon–Fri, 08:00–18:00")
+fLeave = FormControl("Unavailable between", DatePicker("unavailable", "range"))
+btns = Buttons([Button("Request appointment", @ToAssistant("Request appointment"), "primary")])

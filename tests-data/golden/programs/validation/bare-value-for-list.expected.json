@@ -1,0 +1,49 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": []
+    }
+  },
+  "errors": [
+    {
+      "code": "type-mismatch",
+      "statementId": "root"
+    },
+    {
+      "code": "type-mismatch",
+      "statementId": "root"
+    },
+    {
+      "code": "type-mismatch",
+      "statementId": "root"
+    }
+  ],
+  "errorObjects": [
+    {
+      "source": "parser",
+      "code": "type-mismatch",
+      "statementId": "root",
+      "component": "TagBlock",
+      "path": "/tags"
+    },
+    {
+      "source": "parser",
+      "code": "type-mismatch",
+      "statementId": "root",
+      "component": "Table",
+      "path": "/columns"
+    },
+    {
+      "source": "parser",
+      "code": "type-mismatch",
+      "statementId": "root",
+      "component": "BarChart",
+      "path": "/labels"
+    }
+  ],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": false,
+  "state": {}
+}

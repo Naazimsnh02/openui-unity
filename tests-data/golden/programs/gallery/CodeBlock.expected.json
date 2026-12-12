@@ -1,0 +1,43 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "TextContent",
+          "props": {
+            "text": "Calling the Payments API",
+            "size": "large-heavy"
+          }
+        },
+        {
+          "type": "CodeBlock",
+          "props": {
+            "language": "python",
+            "codeString": "import requests\n\nresp = requests.post(\n    \"https://api.example.com/v1/charges\",\n    json={\"amount\": 4999, \"currency\": \"eur\"},\n    headers={\"Authorization\": f\"Bearer {API_KEY}\"},\n)\nprint(resp.json()[\"id\"])"
+          }
+        },
+        {
+          "type": "CodeBlock",
+          "props": {
+            "language": "typescript",
+            "codeString": "const charge = await client.charges.create({\n  amount: 4999,\n  currency: \"eur\",\n});\nconsole.log(charge.id); // ch_3QF2..."
+          }
+        },
+        {
+          "type": "CodeBlock",
+          "props": {
+            "language": "sql",
+            "codeString": "SELECT date_trunc('day', created_at) AS day, sum(amount) / 100.0 AS eur\nFROM charges\nWHERE status = 'succeeded'\nGROUP BY 1 ORDER BY 1 DESC LIMIT 7;"
+          }
+        }
+      ]
+    }
+  },
+  "errors": [],
+  "errorObjects": [],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": false,
+  "state": {}
+}

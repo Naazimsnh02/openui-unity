@@ -1,0 +1,6 @@
+root = Stack([header, chart])
+chart = BarChart(months, [s1, s2], "grouped", "Month", "Revenue ($k)")
+header = CardHeader("Revenue", "FY2024")
+s1 = Series("North America", [120, 135, 150])
+s2 = Series("EMEA", [80, 95, 110])
+months = ["Jan", "Feb", "Mar"]

@@ -1,0 +1,61 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "Table",
+          "props": {
+            "columns": [
+              {
+                "type": "Col",
+                "props": {
+                  "label": "Name",
+                  "data": [
+                    "Ada",
+                    "Grace",
+                    "Linus"
+                  ]
+                }
+              },
+              {
+                "type": "Col",
+                "props": {
+                  "label": "City",
+                  "data": [
+                    "London",
+                    "Arlington",
+                    null
+                  ]
+                }
+              },
+              {
+                "type": "Col",
+                "props": {
+                  "label": "First tag",
+                  "data": [
+                    "math",
+                    "navy",
+                    null
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "TextContent",
+          "props": {
+            "text": "Grace / 3 / 3"
+          }
+        }
+      ]
+    }
+  },
+  "errors": [],
+  "errorObjects": [],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": false,
+  "state": {}
+}

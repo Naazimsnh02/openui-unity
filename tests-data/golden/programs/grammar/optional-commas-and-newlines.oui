@@ -1,0 +1,5 @@
+root = Stack([
+  TextContent("one")
+  TextContent("two"),
+  Tag("three" null "sm" "info"),
+], "column",)

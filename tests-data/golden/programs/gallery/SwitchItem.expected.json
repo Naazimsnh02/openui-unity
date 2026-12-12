@@ -1,0 +1,71 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "TextContent",
+          "props": {
+            "text": "Home security alerts",
+            "size": "large-heavy"
+          }
+        },
+        {
+          "type": "Card",
+          "props": {
+            "children": [
+              {
+                "type": "SwitchGroup",
+                "props": {
+                  "name": "alerts",
+                  "items": [
+                    {
+                      "type": "SwitchItem",
+                      "props": {
+                        "label": "Front door opened",
+                        "description": "Notify all household members",
+                        "name": "door",
+                        "defaultChecked": true
+                      }
+                    },
+                    {
+                      "type": "SwitchItem",
+                      "props": {
+                        "label": "Motion in garage",
+                        "description": "Between 22:00 and 06:00",
+                        "name": "motion",
+                        "defaultChecked": false
+                      }
+                    },
+                    {
+                      "type": "SwitchItem",
+                      "props": {
+                        "label": "Low sensor battery",
+                        "name": "battery",
+                        "defaultChecked": true
+                      }
+                    },
+                    {
+                      "type": "SwitchItem",
+                      "props": {
+                        "description": "Silence everything while I'm home",
+                        "name": "silent"
+                      }
+                    }
+                  ]
+                }
+              }
+            ],
+            "variant": "card"
+          }
+        }
+      ]
+    }
+  },
+  "errors": [],
+  "errorObjects": [],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": false,
+  "state": {}
+}

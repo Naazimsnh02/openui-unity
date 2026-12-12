@@ -1,0 +1,8 @@
+$email = "ada@example.com"
+$plan = "pro"
+$open = false
+$agree = {terms: true}
+root = Stack([form, Modal("Confirm", $open, [TextContent("Plan: " + $plan)], "sm")])
+form = Form("signup", Buttons([Button("Continue", @Set($open, true), "primary")]), [emailField, planField])
+emailField = FormControl("Email", Input("email", "you@example.com", "email", {required: true, email: true}, $email))
+planField = FormControl("Plan", Select("plan", [SelectItem("free", "Free"), SelectItem("pro", "Pro")], "Choose", null, $plan))

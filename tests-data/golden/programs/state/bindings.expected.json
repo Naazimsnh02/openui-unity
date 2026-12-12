@@ -1,0 +1,126 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "Form",
+          "props": {
+            "name": "signup",
+            "buttons": {
+              "type": "Buttons",
+              "props": {
+                "buttons": [
+                  {
+                    "type": "Button",
+                    "props": {
+                      "label": "Continue",
+                      "action": {
+                        "actions": [
+                          {
+                            "action": "Set",
+                            "args": [
+                              "$open",
+                              true
+                            ]
+                          }
+                        ]
+                      },
+                      "variant": "primary"
+                    }
+                  }
+                ]
+              }
+            },
+            "fields": [
+              {
+                "type": "FormControl",
+                "props": {
+                  "label": "Email",
+                  "input": {
+                    "type": "Input",
+                    "props": {
+                      "name": "email",
+                      "placeholder": "you@example.com",
+                      "type": "email",
+                      "rules": {
+                        "required": true,
+                        "email": true
+                      },
+                      "value": {
+                        "$binding": "$email"
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "type": "FormControl",
+                "props": {
+                  "label": "Plan",
+                  "input": {
+                    "type": "Select",
+                    "props": {
+                      "name": "plan",
+                      "items": [
+                        {
+                          "type": "SelectItem",
+                          "props": {
+                            "value": "free",
+                            "label": "Free"
+                          }
+                        },
+                        {
+                          "type": "SelectItem",
+                          "props": {
+                            "value": "pro",
+                            "label": "Pro"
+                          }
+                        }
+                      ],
+                      "placeholder": "Choose",
+                      "value": {
+                        "$binding": "$plan"
+                      }
+                    }
+                  }
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "Modal",
+          "props": {
+            "title": "Confirm",
+            "open": {
+              "$binding": "$open"
+            },
+            "children": [
+              {
+                "type": "TextContent",
+                "props": {
+                  "text": "Plan: pro"
+                }
+              }
+            ],
+            "size": "sm"
+          }
+        }
+      ]
+    }
+  },
+  "errors": [],
+  "errorObjects": [],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": false,
+  "state": {
+    "$email": "ada@example.com",
+    "$plan": "pro",
+    "$open": false,
+    "$agree": {
+      "terms": true
+    }
+  }
+}

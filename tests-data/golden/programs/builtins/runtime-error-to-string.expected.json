@@ -1,0 +1,56 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "TextContent",
+          "props": {
+            "text": {
+              "k": "BinOp",
+              "op": "+",
+              "left": {
+                "k": "Str",
+                "v": "x"
+              },
+              "right": {
+                "k": "Obj",
+                "entries": [
+                  [
+                    "toString",
+                    {
+                      "k": "Num",
+                      "v": 1
+                    }
+                  ]
+                ]
+              }
+            }
+          }
+        },
+        {
+          "type": "TextContent",
+          "props": {
+            "text": "still renders"
+          }
+        }
+      ]
+    }
+  },
+  "errors": [
+    {
+      "code": "runtime-error"
+    }
+  ],
+  "errorObjects": [
+    {
+      "source": "runtime",
+      "code": "runtime-error",
+      "component": "TextContent"
+    }
+  ],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": false,
+  "state": {}
+}

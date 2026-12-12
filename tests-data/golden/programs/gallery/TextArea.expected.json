@@ -1,0 +1,126 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "TextContent",
+          "props": {
+            "text": "Report a bug — Orbit Checkout SDK v4.2.1",
+            "size": "large-heavy"
+          }
+        },
+        {
+          "type": "Form",
+          "props": {
+            "name": "bugReport",
+            "buttons": {
+              "type": "Buttons",
+              "props": {
+                "buttons": [
+                  {
+                    "type": "Button",
+                    "props": {
+                      "label": "File bug",
+                      "action": {
+                        "actions": [
+                          {
+                            "action": "ToAssistant",
+                            "args": [
+                              "File bug report"
+                            ]
+                          }
+                        ]
+                      },
+                      "variant": "primary",
+                      "type": "destructive"
+                    }
+                  },
+                  {
+                    "type": "Button",
+                    "props": {
+                      "label": "Cancel",
+                      "action": {
+                        "actions": [
+                          {
+                            "action": "ToAssistant",
+                            "args": [
+                              "Cancel"
+                            ]
+                          }
+                        ]
+                      },
+                      "variant": "tertiary"
+                    }
+                  }
+                ]
+              }
+            },
+            "fields": [
+              {
+                "type": "FormControl",
+                "props": {
+                  "label": "Summary",
+                  "input": {
+                    "type": "TextArea",
+                    "props": {
+                      "name": "summary",
+                      "placeholder": "One sentence describing the problem",
+                      "rows": 2,
+                      "rules": {
+                        "required": true,
+                        "maxLength": 140
+                      },
+                      "value": {
+                        "$binding": "$summary"
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "type": "FormControl",
+                "props": {
+                  "label": "Steps to reproduce",
+                  "input": {
+                    "type": "TextArea",
+                    "props": {
+                      "name": "steps",
+                      "placeholder": "1. Open the cart\n2. Choose Apple Pay\n3. ...",
+                      "rows": 6,
+                      "rules": {
+                        "required": true,
+                        "minLength": 20
+                      }
+                    }
+                  },
+                  "hint": "Include browser and OS versions"
+                }
+              },
+              {
+                "type": "FormControl",
+                "props": {
+                  "label": "Anything else?",
+                  "input": {
+                    "type": "TextArea",
+                    "props": {
+                      "name": "notes"
+                    }
+                  }
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "errors": [],
+  "errorObjects": [],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": false,
+  "state": {
+    "$summary": "Checkout fails on Safari 17 when Apple Pay is selected."
+  }
+}

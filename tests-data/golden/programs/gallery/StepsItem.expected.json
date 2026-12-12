@@ -1,0 +1,100 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "Card",
+          "props": {
+            "children": [
+              {
+                "type": "CardHeader",
+                "props": {
+                  "title": "Sourdough loaf",
+                  "subtitle": "Makes 1 × 900 g loaf"
+                }
+              },
+              {
+                "type": "Steps",
+                "props": {
+                  "items": [
+                    {
+                      "type": "StepsItem",
+                      "props": {
+                        "title": "Autolyse",
+                        "details": "Mix 500 g bread flour with 350 g water; rest 45 min."
+                      }
+                    },
+                    {
+                      "type": "StepsItem",
+                      "props": {
+                        "title": "Add levain and salt",
+                        "details": "100 g active levain, 10 g salt; pinch to combine."
+                      }
+                    },
+                    {
+                      "type": "StepsItem",
+                      "props": {
+                        "title": "Bulk ferment",
+                        "details": "4–5 h at 24 °C with 4 sets of stretch and folds."
+                      }
+                    },
+                    {
+                      "type": "StepsItem",
+                      "props": {
+                        "title": "Bake",
+                        "details": "Dutch oven, 250 °C lid on 20 min, 230 °C lid off 25 min."
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "Card",
+          "props": {
+            "children": [
+              {
+                "type": "CardHeader",
+                "props": {
+                  "title": "Deploy to production",
+                  "subtitle": "Release 3.14.0"
+                }
+              },
+              {
+                "type": "Steps",
+                "props": {
+                  "items": [
+                    {
+                      "type": "StepsItem",
+                      "props": {
+                        "title": "Tag the release",
+                        "details": "git tag v3.14.0 && git push --tags"
+                      }
+                    },
+                    {
+                      "type": "StepsItem",
+                      "props": {
+                        "title": "Watch the canary",
+                        "details": "5% traffic for 30 minutes; error rate must stay under 0.1%."
+                      }
+                    }
+                  ]
+                }
+              }
+            ],
+            "variant": "sunk"
+          }
+        }
+      ]
+    }
+  },
+  "errors": [],
+  "errorObjects": [],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": false,
+  "state": {}
+}

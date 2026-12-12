@@ -1,0 +1,216 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "InlineHeader",
+          "props": {
+            "heading": "Trip to Tokyo",
+            "description": "Fri 7 Mar – Sun 16 Mar 2025"
+          }
+        },
+        {
+          "type": "SnippetCardBlock",
+          "props": {
+            "items": [
+              {
+                "type": "SnippetCardItem",
+                "props": {
+                  "id": "outbound",
+                  "lhs": {
+                    "type": "IconText",
+                    "props": {
+                      "icon": {
+                        "type": "Icon",
+                        "props": {
+                          "name": "plane-takeoff",
+                          "category": "travel"
+                        }
+                      },
+                      "iconVariant": "info",
+                      "iconSize": "m",
+                      "title": "SFO → HND",
+                      "subtitle": "NH 7 · 11:05",
+                      "bold": false,
+                      "layout": "horizontal"
+                    }
+                  },
+                  "rhs": {
+                    "type": "BoldText",
+                    "props": {
+                      "variant": "text",
+                      "value": "Seat 24A",
+                      "subtextVariant": "text",
+                      "size": "sm"
+                    }
+                  }
+                }
+              },
+              {
+                "type": "SnippetCardItem",
+                "props": {
+                  "id": "return",
+                  "lhs": {
+                    "type": "IconText",
+                    "props": {
+                      "icon": {
+                        "type": "Icon",
+                        "props": {
+                          "name": "plane-landing",
+                          "category": "travel"
+                        }
+                      },
+                      "iconVariant": "info",
+                      "iconSize": "m",
+                      "title": "HND → SFO",
+                      "subtitle": "NH 8 · 17:20",
+                      "bold": false,
+                      "layout": "horizontal"
+                    }
+                  },
+                  "rhs": {
+                    "type": "BoldText",
+                    "props": {
+                      "variant": "text",
+                      "value": "Seat 31K",
+                      "subtextVariant": "text",
+                      "size": "sm"
+                    }
+                  }
+                }
+              },
+              {
+                "type": "SnippetCardItem",
+                "props": {
+                  "id": "baggage",
+                  "lhs": {
+                    "type": "IconText",
+                    "props": {
+                      "icon": {
+                        "type": "Icon",
+                        "props": {
+                          "name": "luggage",
+                          "category": "travel"
+                        }
+                      },
+                      "iconVariant": "neutral",
+                      "iconSize": "m",
+                      "title": "Baggage",
+                      "subtitle": "2 × 23 kg",
+                      "bold": false,
+                      "layout": "horizontal"
+                    }
+                  },
+                  "rhs": {
+                    "type": "Text",
+                    "props": {
+                      "variant": "text",
+                      "value": "Included",
+                      "subtextVariant": "text",
+                      "size": "sm"
+                    }
+                  }
+                }
+              },
+              {
+                "type": "SnippetCardItem",
+                "props": {
+                  "lhs": {
+                    "type": "IconText",
+                    "props": {
+                      "icon": {
+                        "type": "Icon",
+                        "props": {
+                          "name": "ticket",
+                          "category": "travel"
+                        }
+                      },
+                      "iconVariant": "neutral",
+                      "iconSize": "m",
+                      "title": "Booking ref",
+                      "subtitle": "ANA",
+                      "bold": false,
+                      "layout": "horizontal"
+                    }
+                  }
+                }
+              }
+            ],
+            "layout": "grid",
+            "responsive": true
+          }
+        },
+        {
+          "type": "SnippetCardBlock",
+          "props": {
+            "items": [
+              {
+                "type": "SnippetCardItem",
+                "props": {
+                  "id": "hotel",
+                  "lhs": {
+                    "type": "ImageText",
+                    "props": {
+                      "src": "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=96",
+                      "alt": "Hotel lobby",
+                      "title": "Park Hyatt Tokyo",
+                      "subtitle": "Shinjuku",
+                      "bold": false,
+                      "layout": "horizontal"
+                    }
+                  },
+                  "rhs": {
+                    "type": "Text",
+                    "props": {
+                      "variant": "number",
+                      "value": "¥412,000",
+                      "subtext": "9 nights",
+                      "subtextVariant": "number",
+                      "size": "sm"
+                    }
+                  }
+                }
+              },
+              {
+                "type": "SnippetCardItem",
+                "props": {
+                  "id": "ryokan",
+                  "lhs": {
+                    "type": "ImageText",
+                    "props": {
+                      "src": "https://images.unsplash.com/photo-1545569341-9eb8b30979d9?w=96",
+                      "alt": "Ryokan garden",
+                      "title": "Hoshinoya Kyoto",
+                      "subtitle": "Arashiyama",
+                      "bold": false,
+                      "layout": "horizontal"
+                    }
+                  },
+                  "rhs": {
+                    "type": "Text",
+                    "props": {
+                      "variant": "number",
+                      "value": "¥158,000",
+                      "subtext": "2 nights",
+                      "subtextVariant": "number",
+                      "size": "sm"
+                    }
+                  }
+                }
+              }
+            ],
+            "layout": "grid",
+            "responsive": true
+          }
+        }
+      ]
+    }
+  },
+  "errors": [],
+  "errorObjects": [],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": false,
+  "state": {}
+}

@@ -1,0 +1,6 @@
+// ImageBlock: src with alt, and src only.
+root = Stack([title, hero, detail, caption])
+title = TextContent("Product launch · Aurora 14 laptop", "large-heavy")
+hero = ImageBlock("https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=1200", "Aurora 14 open on a desk")
+detail = ImageBlock("https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=800")
+caption = TextContent("From $1,299 · 14\" OLED · 18 h battery · ships 9 January 2025", "small")

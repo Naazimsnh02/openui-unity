@@ -1,0 +1,11 @@
+// SelectItem: options (value, label) for a timezone and a plan picker.
+root = Stack([title, settings])
+title = TextContent("Workspace settings — Acme Analytics", "large-heavy")
+settings = Form("workspace", btns, [fTz, fPlan])
+fTz = FormControl("Timezone", Select("timezone", [tzBerlin, tzNY, tzTokyo, tzSydney], "Select timezone"))
+tzBerlin = SelectItem("Europe/Berlin", "(UTC+01:00) Berlin")
+tzNY = SelectItem("America/New_York", "(UTC−05:00) New York")
+tzTokyo = SelectItem("Asia/Tokyo", "(UTC+09:00) Tokyo")
+tzSydney = SelectItem("Australia/Sydney", "(UTC+11:00) Sydney")
+fPlan = FormControl("Plan", Select("plan", [SelectItem("starter", "Starter — $29/mo"), SelectItem("growth", "Growth — $99/mo"), SelectItem("scale", "Scale — $299/mo")]))
+btns = Buttons([Button("Save settings", @ToAssistant("Save workspace settings"), "primary")])

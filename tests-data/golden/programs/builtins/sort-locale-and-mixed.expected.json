@@ -1,0 +1,58 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "TagBlock",
+          "props": {
+            "tags": [
+              "",
+              "9",
+              "10",
+              "adam",
+              "Ångström",
+              "Bob",
+              "émile",
+              "zoe",
+              "Zoë"
+            ]
+          }
+        },
+        {
+          "type": "TagBlock",
+          "props": {
+            "tags": [
+              "Zoë",
+              "zoe",
+              "émile",
+              "Bob",
+              "Ångström",
+              "adam",
+              "10",
+              "9",
+              ""
+            ]
+          }
+        },
+        {
+          "type": "TagBlock",
+          "props": {
+            "tags": [
+              1,
+              2,
+              "a",
+              "b"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "errors": [],
+  "errorObjects": [],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": false,
+  "state": {}
+}

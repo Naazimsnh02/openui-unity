@@ -1,0 +1,5 @@
+// CardHeader: title and subtitle, title only, subtitle only.
+root = Stack([full, titleOnly, subOnly])
+full = Card([CardHeader("Monthly active users", "Nov 2024 · all platforms"), TextContent("2,481,330 MAU, up 4.7% from October.")])
+titleOnly = Card([CardHeader("Top referrers"), Table([Col("Source", ["google.com", "news.ycombinator.com", "t.co"]), Col("Visits", [182400, 41250, 18920], "number")])])
+subOnly = Card([CardHeader(null, "Data refreshed every 15 minutes"), TextContent("Last sync 09:45 UTC")], "sunk")

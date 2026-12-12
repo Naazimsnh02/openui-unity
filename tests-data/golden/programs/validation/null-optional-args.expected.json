@@ -1,0 +1,35 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "Button",
+          "props": {
+            "label": "Skip action",
+            "variant": "primary",
+            "size": "small"
+          }
+        },
+        {
+          "type": "TextCallout",
+          "props": {
+            "description": "Only a description"
+          }
+        },
+        {
+          "type": "CardHeader",
+          "props": {
+            "subtitle": "Only subtitle"
+          }
+        }
+      ]
+    }
+  },
+  "errors": [],
+  "errorObjects": [],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": false,
+  "state": {}
+}

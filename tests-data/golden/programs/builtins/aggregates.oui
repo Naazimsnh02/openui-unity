@@ -1,0 +1,2 @@
+vals = [12.5, "7.5", null, true, "x", 30]
+root = Stack([EntityList([{left: "Sum", right: "" + @Sum(vals)}, {left: "Avg", right: "" + @Avg(vals)}, {left: "Min", right: "" + @Min(vals)}, {left: "Max", right: "" + @Max(vals)}, {left: "First", right: "" + @First(vals)}, {left: "Last", right: "" + @Last(vals)}, {left: "Count", right: "" + @Count(vals)}])])

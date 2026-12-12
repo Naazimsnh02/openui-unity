@@ -1,0 +1,295 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "TextContent",
+          "props": {
+            "text": "Book your Lisbon getaway",
+            "size": "large-heavy"
+          }
+        },
+        {
+          "type": "Form",
+          "props": {
+            "name": "trip",
+            "buttons": {
+              "type": "Buttons",
+              "props": {
+                "buttons": [
+                  {
+                    "type": "Button",
+                    "props": {
+                      "label": "Check availability",
+                      "action": {
+                        "actions": [
+                          {
+                            "action": "ToAssistant",
+                            "args": [
+                              "Check availability for Lisbon"
+                            ]
+                          }
+                        ]
+                      },
+                      "variant": "primary"
+                    }
+                  }
+                ]
+              }
+            },
+            "fields": [
+              {
+                "type": "FormControl",
+                "props": {
+                  "label": "Lead traveller",
+                  "input": {
+                    "type": "Input",
+                    "props": {
+                      "name": "traveller",
+                      "placeholder": "Maria Santos",
+                      "type": "text",
+                      "rules": {
+                        "required": true
+                      }
+                    }
+                  },
+                  "hint": "As shown on passport"
+                }
+              },
+              {
+                "type": "FormControl",
+                "props": {
+                  "label": "Special requests",
+                  "input": {
+                    "type": "TextArea",
+                    "props": {
+                      "name": "requests",
+                      "placeholder": "Late check-in, cot for a toddler...",
+                      "rows": 3
+                    }
+                  }
+                }
+              },
+              {
+                "type": "FormControl",
+                "props": {
+                  "label": "Room type",
+                  "input": {
+                    "type": "Select",
+                    "props": {
+                      "name": "room",
+                      "items": [
+                        {
+                          "type": "SelectItem",
+                          "props": {
+                            "value": "double",
+                            "label": "Double, city view"
+                          }
+                        },
+                        {
+                          "type": "SelectItem",
+                          "props": {
+                            "value": "suite",
+                            "label": "Junior suite, river view"
+                          }
+                        }
+                      ],
+                      "placeholder": "Choose a room"
+                    }
+                  },
+                  "hint": "Prices include breakfast"
+                }
+              },
+              {
+                "type": "FormControl",
+                "props": {
+                  "label": "Travel dates",
+                  "input": {
+                    "type": "DatePicker",
+                    "props": {
+                      "name": "dates",
+                      "mode": "range",
+                      "rules": {
+                        "required": true
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "type": "FormControl",
+                "props": {
+                  "label": "Nightly budget (EUR)",
+                  "input": {
+                    "type": "Slider",
+                    "props": {
+                      "name": "budget",
+                      "variant": "continuous",
+                      "min": 80,
+                      "max": 450,
+                      "step": 10,
+                      "defaultValue": [
+                        180
+                      ],
+                      "label": "EUR per night"
+                    }
+                  }
+                }
+              },
+              {
+                "type": "FormControl",
+                "props": {
+                  "label": "Extras",
+                  "input": {
+                    "type": "CheckBoxGroup",
+                    "props": {
+                      "name": "extras",
+                      "items": [
+                        {
+                          "type": "CheckBoxItem",
+                          "props": {
+                            "label": "Airport transfer",
+                            "description": "€35 each way",
+                            "name": "transfer"
+                          }
+                        },
+                        {
+                          "type": "CheckBoxItem",
+                          "props": {
+                            "label": "Late checkout",
+                            "description": "Until 15:00, €25",
+                            "name": "lateCheckout"
+                          }
+                        }
+                      ]
+                    }
+                  }
+                }
+              },
+              {
+                "type": "FormControl",
+                "props": {
+                  "label": "Board",
+                  "input": {
+                    "type": "RadioGroup",
+                    "props": {
+                      "name": "board",
+                      "items": [
+                        {
+                          "type": "RadioItem",
+                          "props": {
+                            "label": "Bed & breakfast",
+                            "description": "Included",
+                            "value": "bb"
+                          }
+                        },
+                        {
+                          "type": "RadioItem",
+                          "props": {
+                            "label": "Half board",
+                            "description": "+€38 per night",
+                            "value": "hb"
+                          }
+                        }
+                      ],
+                      "defaultValue": "bb"
+                    }
+                  }
+                }
+              },
+              {
+                "type": "FormControl",
+                "props": {
+                  "label": "Neighbourhood",
+                  "input": {
+                    "type": "Chips",
+                    "props": {
+                      "name": "area",
+                      "type": "single",
+                      "items": [
+                        {
+                          "type": "ChipItem",
+                          "props": {
+                            "value": "alfama",
+                            "label": "Alfama"
+                          }
+                        },
+                        {
+                          "type": "ChipItem",
+                          "props": {
+                            "value": "chiado",
+                            "label": "Chiado"
+                          }
+                        },
+                        {
+                          "type": "ChipItem",
+                          "props": {
+                            "value": "belem",
+                            "label": "Belém"
+                          }
+                        }
+                      ]
+                    }
+                  }
+                }
+              },
+              {
+                "type": "FormControl",
+                "props": {
+                  "label": "Property type",
+                  "input": {
+                    "type": "OptionCards",
+                    "props": {
+                      "name": "property",
+                      "type": "single",
+                      "items": [
+                        {
+                          "type": "OptionCard",
+                          "props": {
+                            "value": "hotel",
+                            "title": "Boutique hotel",
+                            "subtitle": "Concierge, daily cleaning",
+                            "topContent": {
+                              "type": "Icon",
+                              "props": {
+                                "name": "hotel",
+                                "category": "travel"
+                              }
+                            }
+                          }
+                        },
+                        {
+                          "type": "OptionCard",
+                          "props": {
+                            "value": "apartment",
+                            "title": "Apartment",
+                            "subtitle": "Kitchen, washer",
+                            "topContent": {
+                              "type": "Icon",
+                              "props": {
+                                "name": "building",
+                                "category": "travel"
+                              }
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  "hint": "You can change this later"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "errors": [],
+  "errorObjects": [],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": false,
+  "state": {}
+}

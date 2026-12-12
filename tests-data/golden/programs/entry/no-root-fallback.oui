@@ -1,0 +1,2 @@
+title = TextContent("Fallback entry")
+page = Stack([title])

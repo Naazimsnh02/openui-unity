@@ -1,0 +1,190 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "TextContent",
+          "props": {
+            "text": "Seattle · 7-day forecast (16–22 Dec 2024)",
+            "size": "large-heavy"
+          }
+        },
+        {
+          "type": "Tabs",
+          "props": {
+            "items": [
+              {
+                "type": "TabItem",
+                "props": {
+                  "value": "chart",
+                  "trigger": "Temperature",
+                  "content": [
+                    {
+                      "type": "LineChart",
+                      "props": {
+                        "labels": [
+                          "Mon",
+                          "Tue",
+                          "Wed",
+                          "Thu",
+                          "Fri",
+                          "Sat",
+                          "Sun"
+                        ],
+                        "series": [
+                          {
+                            "type": "Series",
+                            "props": {
+                              "category": "High",
+                              "values": [
+                                9,
+                                10,
+                                11,
+                                9,
+                                7,
+                                6,
+                                6
+                              ]
+                            }
+                          },
+                          {
+                            "type": "Series",
+                            "props": {
+                              "category": "Low",
+                              "values": [
+                                4,
+                                6,
+                                7,
+                                5,
+                                3,
+                                1,
+                                0
+                              ]
+                            }
+                          }
+                        ],
+                        "variant": "natural",
+                        "xLabel": "Day",
+                        "yLabel": "°C",
+                        "height": 260
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "type": "TabItem",
+                "props": {
+                  "value": "table",
+                  "trigger": "Details",
+                  "content": [
+                    {
+                      "type": "Table",
+                      "props": {
+                        "columns": [
+                          {
+                            "type": "Col",
+                            "props": {
+                              "label": "Day",
+                              "data": [
+                                "Mon",
+                                "Tue",
+                                "Wed",
+                                "Thu",
+                                "Fri",
+                                "Sat",
+                                "Sun"
+                              ]
+                            }
+                          },
+                          {
+                            "type": "Col",
+                            "props": {
+                              "label": "High °C",
+                              "data": [
+                                9,
+                                10,
+                                11,
+                                9,
+                                7,
+                                6,
+                                6
+                              ],
+                              "type": "number"
+                            }
+                          },
+                          {
+                            "type": "Col",
+                            "props": {
+                              "label": "Low °C",
+                              "data": [
+                                4,
+                                6,
+                                7,
+                                5,
+                                3,
+                                1,
+                                0
+                              ],
+                              "type": "number"
+                            }
+                          },
+                          {
+                            "type": "Col",
+                            "props": {
+                              "label": "Rain mm",
+                              "data": [
+                                2.1,
+                                6.4,
+                                21.7,
+                                16.3,
+                                3,
+                                0.4,
+                                0
+                              ],
+                              "type": "number"
+                            }
+                          }
+                        ]
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "type": "TabItem",
+                "props": {
+                  "value": "notes",
+                  "trigger": "Advisory",
+                  "content": [
+                    {
+                      "type": "Callout",
+                      "props": {
+                        "variant": "warning",
+                        "title": "Atmospheric river",
+                        "description": "Heavy rain expected Wednesday into Thursday; 38 mm total. Minor urban flooding possible."
+                      }
+                    },
+                    {
+                      "type": "TextContent",
+                      "props": {
+                        "text": "Snow levels drop to 900 m by the weekend."
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "errors": [],
+  "errorObjects": [],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": false,
+  "state": {}
+}

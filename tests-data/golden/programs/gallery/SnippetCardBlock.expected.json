@@ -1,0 +1,245 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "InlineHeader",
+          "props": {
+            "heading": "Store performance",
+            "description": "Shopify · December 1–13, 2024"
+          }
+        },
+        {
+          "type": "SnippetCardBlock",
+          "props": {
+            "items": [
+              {
+                "type": "SnippetCardItem",
+                "props": {
+                  "id": "revenue",
+                  "lhs": {
+                    "type": "IconText",
+                    "props": {
+                      "icon": {
+                        "type": "Icon",
+                        "props": {
+                          "name": "circle-dollar-sign",
+                          "category": "finance"
+                        }
+                      },
+                      "iconVariant": "success",
+                      "iconSize": "m",
+                      "title": "Revenue",
+                      "subtitle": "Month to date",
+                      "bold": false,
+                      "layout": "horizontal"
+                    }
+                  },
+                  "rhs": {
+                    "type": "BoldText",
+                    "props": {
+                      "variant": "number",
+                      "value": "$184,920",
+                      "subtext": "+12.4%",
+                      "subtextVariant": "metric",
+                      "size": "sm"
+                    }
+                  }
+                }
+              },
+              {
+                "type": "SnippetCardItem",
+                "props": {
+                  "id": "orders",
+                  "lhs": {
+                    "type": "IconText",
+                    "props": {
+                      "icon": {
+                        "type": "Icon",
+                        "props": {
+                          "name": "shopping-cart",
+                          "category": "shopping"
+                        }
+                      },
+                      "iconVariant": "info",
+                      "iconSize": "m",
+                      "title": "Orders",
+                      "subtitle": "Month to date",
+                      "bold": false,
+                      "layout": "horizontal"
+                    }
+                  },
+                  "rhs": {
+                    "type": "BoldText",
+                    "props": {
+                      "variant": "number",
+                      "value": "2,318",
+                      "subtext": "+6.1%",
+                      "subtextVariant": "metric",
+                      "size": "sm"
+                    }
+                  }
+                }
+              },
+              {
+                "type": "SnippetCardItem",
+                "props": {
+                  "id": "aov",
+                  "lhs": {
+                    "type": "IconText",
+                    "props": {
+                      "icon": {
+                        "type": "Icon",
+                        "props": {
+                          "name": "receipt",
+                          "category": "finance"
+                        }
+                      },
+                      "iconVariant": "neutral",
+                      "iconSize": "m",
+                      "title": "Avg. order value",
+                      "subtitle": "Per checkout",
+                      "bold": false,
+                      "layout": "horizontal"
+                    }
+                  },
+                  "rhs": {
+                    "type": "BoldText",
+                    "props": {
+                      "variant": "number",
+                      "value": "$79.77",
+                      "subtext": "+5.9%",
+                      "subtextVariant": "metric",
+                      "size": "sm"
+                    }
+                  }
+                }
+              },
+              {
+                "type": "SnippetCardItem",
+                "props": {
+                  "id": "returns",
+                  "lhs": {
+                    "type": "IconText",
+                    "props": {
+                      "icon": {
+                        "type": "Icon",
+                        "props": {
+                          "name": "undo-2",
+                          "category": "arrows"
+                        }
+                      },
+                      "iconVariant": "danger",
+                      "iconSize": "m",
+                      "title": "Return rate",
+                      "subtitle": "Rolling 30 days",
+                      "bold": false,
+                      "layout": "horizontal"
+                    }
+                  },
+                  "rhs": {
+                    "type": "BoldText",
+                    "props": {
+                      "variant": "number",
+                      "value": "4.2%",
+                      "subtext": "-0.8%",
+                      "subtextVariant": "metric",
+                      "size": "sm"
+                    }
+                  }
+                }
+              }
+            ],
+            "layout": "grid",
+            "responsive": true,
+            "action": {
+              "actions": [
+                {
+                  "action": "ToAssistant",
+                  "args": [
+                    "Break down store performance by channel"
+                  ]
+                }
+              ]
+            },
+            "gap": 12
+          }
+        },
+        {
+          "type": "InlineHeader",
+          "props": {
+            "heading": "Fulfilment",
+            "description": "Warehouse Reno-02"
+          }
+        },
+        {
+          "type": "SnippetCardBlock",
+          "props": {
+            "items": [
+              {
+                "type": "SnippetCardItem",
+                "props": {
+                  "id": "ship-time",
+                  "lhs": {
+                    "type": "ImageText",
+                    "props": {
+                      "src": "https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?w=96",
+                      "alt": "Warehouse shelves",
+                      "title": "Avg. ship time",
+                      "bold": false,
+                      "layout": "horizontal"
+                    }
+                  },
+                  "rhs": {
+                    "type": "Text",
+                    "props": {
+                      "variant": "number",
+                      "value": "1.6 days",
+                      "subtextVariant": "text",
+                      "size": "sm"
+                    }
+                  }
+                }
+              },
+              {
+                "type": "SnippetCardItem",
+                "props": {
+                  "id": "backlog",
+                  "lhs": {
+                    "type": "ImageText",
+                    "props": {
+                      "src": "https://images.unsplash.com/photo-1566576721346-d4a3b4eaeb55?w=96",
+                      "alt": "Packed boxes",
+                      "title": "Unshipped orders",
+                      "bold": false,
+                      "layout": "horizontal"
+                    }
+                  },
+                  "rhs": {
+                    "type": "Text",
+                    "props": {
+                      "variant": "number",
+                      "value": "37",
+                      "subtextVariant": "text",
+                      "size": "sm"
+                    }
+                  }
+                }
+              }
+            ],
+            "layout": "grid",
+            "responsive": false,
+            "gap": "s"
+          }
+        }
+      ]
+    }
+  },
+  "errors": [],
+  "errorObjects": [],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": false,
+  "state": {}
+}

@@ -1,0 +1,2 @@
+$label = "Dynamic label"
+root = Stack([Button($label), TextContent($label, "large")])

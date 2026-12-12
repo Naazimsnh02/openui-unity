@@ -1,0 +1,4 @@
+// StepsItem: title and details text, in a recipe and a deployment guide.
+root = Stack([recipe, deploy])
+recipe = Card([CardHeader("Sourdough loaf", "Makes 1 × 900 g loaf"), Steps([StepsItem("Autolyse", "Mix 500 g bread flour with 350 g water; rest 45 min."), StepsItem("Add levain and salt", "100 g active levain, 10 g salt; pinch to combine."), StepsItem("Bulk ferment", "4–5 h at 24 °C with 4 sets of stretch and folds."), StepsItem("Bake", "Dutch oven, 250 °C lid on 20 min, 230 °C lid off 25 min.")])])
+deploy = Card([CardHeader("Deploy to production", "Release 3.14.0"), Steps([StepsItem("Tag the release", "git tag v3.14.0 && git push --tags"), StepsItem("Watch the canary", "5% traffic for 30 minutes; error rate must stay under 0.1%.")])], "sunk")

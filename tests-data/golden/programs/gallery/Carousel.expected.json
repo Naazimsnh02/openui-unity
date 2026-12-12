@@ -1,0 +1,120 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "TextContent",
+          "props": {
+            "text": "Explore Iceland · winter tours",
+            "size": "large-heavy"
+          }
+        },
+        {
+          "type": "Carousel",
+          "props": {
+            "children": [
+              [
+                {
+                  "type": "ImageBlock",
+                  "props": {
+                    "src": "https://images.unsplash.com/photo-1531366936337-7c912a4589a7?w=800",
+                    "alt": "Northern lights over Kirkjufell"
+                  }
+                },
+                {
+                  "type": "TextContent",
+                  "props": {
+                    "text": "Northern Lights Hunt · ISK 14,900",
+                    "size": "small-heavy"
+                  }
+                }
+              ],
+              [
+                {
+                  "type": "ImageBlock",
+                  "props": {
+                    "src": "https://images.unsplash.com/photo-1504829857797-ddff29c27927?w=800",
+                    "alt": "Blue ice cave"
+                  }
+                },
+                {
+                  "type": "TextContent",
+                  "props": {
+                    "text": "Vatnajökull Ice Cave · ISK 29,500",
+                    "size": "small-heavy"
+                  }
+                }
+              ],
+              [
+                {
+                  "type": "ImageBlock",
+                  "props": {
+                    "src": "https://images.unsplash.com/photo-1476610182048-b716b8518aae?w=800",
+                    "alt": "Golden Circle"
+                  }
+                },
+                {
+                  "type": "TextContent",
+                  "props": {
+                    "text": "Golden Circle Day Trip · ISK 11,990",
+                    "size": "small-heavy"
+                  }
+                }
+              ]
+            ],
+            "variant": "card"
+          }
+        },
+        {
+          "type": "Carousel",
+          "props": {
+            "children": [
+              [
+                {
+                  "type": "TextContent",
+                  "props": {
+                    "text": "2023 bookings: 18,420"
+                  }
+                }
+              ],
+              [
+                {
+                  "type": "TextContent",
+                  "props": {
+                    "text": "Average rating: 4.8 / 5"
+                  }
+                }
+              ],
+              [
+                {
+                  "type": "PieChart",
+                  "props": {
+                    "labels": [
+                      "EU",
+                      "US",
+                      "Asia"
+                    ],
+                    "values": [
+                      52,
+                      31,
+                      17
+                    ],
+                    "variant": "donut"
+                  }
+                }
+              ]
+            ],
+            "variant": "sunk"
+          }
+        }
+      ]
+    }
+  },
+  "errors": [],
+  "errorObjects": [],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": false,
+  "state": {}
+}

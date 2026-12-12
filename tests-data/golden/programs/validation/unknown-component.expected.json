@@ -1,0 +1,55 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "TextContent",
+          "props": {
+            "text": "Before"
+          }
+        },
+        {
+          "type": "TextContent",
+          "props": {
+            "text": "After"
+          }
+        },
+        {
+          "type": "Card",
+          "props": {
+            "children": []
+          }
+        }
+      ]
+    }
+  },
+  "errors": [
+    {
+      "code": "unknown-component",
+      "statementId": "root"
+    },
+    {
+      "code": "unknown-component",
+      "statementId": "root"
+    }
+  ],
+  "errorObjects": [
+    {
+      "source": "parser",
+      "code": "unknown-component",
+      "statementId": "root",
+      "component": "Sparkline"
+    },
+    {
+      "source": "parser",
+      "code": "unknown-component",
+      "statementId": "root",
+      "component": "Gauge"
+    }
+  ],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": false,
+  "state": {}
+}

@@ -1,0 +1,56 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "TextContent",
+          "props": {
+            "text": "Ada Lovelace (36)"
+          }
+        },
+        {
+          "type": "TagBlock",
+          "props": {
+            "tags": [
+              "math",
+              "poetry"
+            ]
+          }
+        },
+        {
+          "type": "TextContent",
+          "props": {
+            "text": "Theme: dark"
+          }
+        },
+        {
+          "type": "TextContent",
+          "props": {
+            "text": "16"
+          }
+        }
+      ]
+    }
+  },
+  "errors": [],
+  "errorObjects": [],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": false,
+  "state": {
+    "$name": "Ada Lovelace",
+    "$age": 36,
+    "$tags": [
+      "math",
+      "poetry"
+    ],
+    "$prefs": {
+      "theme": "dark",
+      "compact": true
+    },
+    "$nothing": null,
+    "$expr": 16,
+    "$undeclared": null
+  }
+}

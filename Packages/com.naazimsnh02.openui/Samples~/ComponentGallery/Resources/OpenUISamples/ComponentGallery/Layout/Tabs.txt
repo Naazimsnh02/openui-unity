@@ -1,0 +1,13 @@
+// Tabs: tabbed views of the same weather data (chart, table, narrative).
+root = Stack([title, tabs])
+title = TextContent("Seattle · 7-day forecast (16–22 Dec 2024)", "large-heavy")
+tabs = Tabs([tabChart, tabTable, tabNotes])
+tabChart = TabItem("chart", "Temperature", [LineChart(days, [hi, lo], "natural", "Day", "°C", 260)])
+tabTable = TabItem("table", "Details", [Table([Col("Day", days), Col("High °C", highs, "number"), Col("Low °C", lows, "number"), Col("Rain mm", rain, "number")])])
+tabNotes = TabItem("notes", "Advisory", [Callout("warning", "Atmospheric river", "Heavy rain expected Wednesday into Thursday; 38 mm total. Minor urban flooding possible."), TextContent("Snow levels drop to 900 m by the weekend.")])
+days = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"]
+highs = [9, 10, 11, 9, 7, 6, 6]
+lows = [4, 6, 7, 5, 3, 1, 0]
+rain = [2.1, 6.4, 21.7, 16.3, 3.0, 0.4, 0]
+hi = Series("High", highs)
+lo = Series("Low", lows)

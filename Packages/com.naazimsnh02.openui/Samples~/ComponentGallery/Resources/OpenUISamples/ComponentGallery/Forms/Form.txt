@@ -1,0 +1,10 @@
+// Form: a job application form with fields, explicit buttons and a second minimal form without fields.
+root = Stack([title, applyForm, quickForm])
+title = TextContent("Apply: Senior Backend Engineer (Berlin, hybrid)", "large-heavy")
+applyForm = Form("application", applyBtns, [nameField, emailField, roleField, coverField])
+nameField = FormControl("Full name", Input("fullName", "Jordan Rivera", "text", {required: true, minLength: 2}))
+emailField = FormControl("Email", Input("email", "jordan@example.com", "email", {required: true, email: true}))
+roleField = FormControl("Seniority", Select("seniority", [SelectItem("senior", "Senior (5+ years)"), SelectItem("staff", "Staff (8+ years)")], "Select a level", {required: true}))
+coverField = FormControl("Why Northwind?", TextArea("cover", "Tell us about a system you scaled...", 5, {required: true, minLength: 50}), "50 characters minimum")
+applyBtns = Buttons([Button("Submit application", @ToAssistant("Submit application"), "primary"), Button("Save draft", @ToAssistant("Save draft"), "secondary")])
+quickForm = Form("newsletter", Buttons([Button("Subscribe", @ToAssistant("Subscribe to engineering blog"), "primary", "normal", "small")]))

@@ -1,0 +1,8 @@
+{
+  "name": "OpenUI.Components",
+  "rootNamespace": "OpenUI.Components",
+  "references": ["OpenUI.Lang", "OpenUI.UIToolkit"],
+  
+  "allowUnsafeCode": false,
+  "autoReferenced": true
+}

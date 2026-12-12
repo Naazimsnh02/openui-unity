@@ -1,0 +1,8 @@
+// Chips: single and multiple types, items, rules and defaultValue (string and list).
+root = Stack([title, prefs])
+title = TextContent("Personalize your news feed", "large-heavy")
+prefs = Form("feed", btns, [fTopics, fRegion, fFormat])
+fTopics = FormControl("Topics", Chips("topics", "multiple", [ChipItem("tech", "Technology"), ChipItem("climate", "Climate"), ChipItem("markets", "Markets"), ChipItem("health", "Health")], {required: true, minLength: 1}, ["tech", "markets"]))
+fRegion = FormControl("Region", Chips("region", "single", [ChipItem("eu", "Europe"), ChipItem("na", "North America"), ChipItem("apac", "Asia-Pacific")], null, "eu"))
+fFormat = FormControl("Format", Chips("format"))
+btns = Buttons([Button("Save feed", @ToAssistant("Save news feed"), "primary")])

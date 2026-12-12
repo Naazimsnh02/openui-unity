@@ -1,0 +1,100 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "InlineHeader",
+          "props": {
+            "heading": "New arrivals",
+            "description": "Autumn/Winter 2024 collection"
+          }
+        },
+        {
+          "type": "VisualCardBlock",
+          "props": {
+            "items": [
+              {
+                "type": "VisualCardItem",
+                "props": {
+                  "body": {
+                    "type": "BoldText",
+                    "props": {
+                      "variant": "text",
+                      "value": "Merino crew sweater",
+                      "subtext": "$128 · 6 colours",
+                      "subtextVariant": "text",
+                      "size": "sm"
+                    }
+                  },
+                  "id": "merino-crew",
+                  "bgImageSrc": "https://images.unsplash.com/photo-1434389677669-e08b4cac3105?w=800",
+                  "tag": {
+                    "type": "Tag",
+                    "props": {
+                      "text": "New",
+                      "size": "sm",
+                      "variant": "success"
+                    }
+                  },
+                  "bgImageAlt": "Folded knit sweaters"
+                }
+              },
+              {
+                "type": "VisualCardItem",
+                "props": {
+                  "body": {
+                    "type": "BoldText",
+                    "props": {
+                      "variant": "text",
+                      "value": "Waxed field jacket",
+                      "subtext": "$345 · olive",
+                      "subtextVariant": "text",
+                      "size": "sm"
+                    }
+                  },
+                  "id": "field-jacket",
+                  "bgImageSrc": "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=800",
+                  "tag": {
+                    "type": "Tag",
+                    "props": {
+                      "text": "Low stock",
+                      "size": "sm",
+                      "variant": "warning"
+                    }
+                  },
+                  "bgImageAlt": "Jacket on a hanger"
+                }
+              },
+              {
+                "type": "VisualCardItem",
+                "props": {
+                  "body": {
+                    "type": "BoldText",
+                    "props": {
+                      "variant": "text",
+                      "value": "Leather Chelsea boots",
+                      "subtext": "$260 · 2 colours",
+                      "subtextVariant": "text",
+                      "size": "sm"
+                    }
+                  },
+                  "bgImageSrc": "https://images.unsplash.com/photo-1608256246200-53e635b5b65f?w=800",
+                  "bgImageAlt": "Brown leather boots"
+                }
+              }
+            ],
+            "layout": "grid",
+            "responsive": true
+          }
+        }
+      ]
+    }
+  },
+  "errors": [],
+  "errorObjects": [],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": false,
+  "state": {}
+}

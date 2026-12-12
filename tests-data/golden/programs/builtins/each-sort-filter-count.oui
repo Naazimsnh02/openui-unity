@@ -1,0 +1,4 @@
+rows = [{name: "Widget Pro", units: 2410, region: "EU"}, {name: "Widget Mini", units: 980, region: "US"}, {name: "Gadget", units: 1520, region: "EU"}, {name: "Gizmo", units: 310, region: "APAC"}]
+eu = @Filter(rows, "region", "==", "EU")
+sorted = @Sort(rows, "units", "desc")
+root = Stack([TextContent("EU products: " + @Count(eu)), Table([Col("Product", sorted.name), Col("Units", sorted.units, "number")]), TagBlock(@Each(sorted, "r", r.name + " (" + r.region + ")"))])

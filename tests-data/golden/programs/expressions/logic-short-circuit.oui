@@ -1,0 +1,3 @@
+root = Stack([TextContent(name || "Anonymous"), TextContent(empty && "never"), TextContent("" + (!0) + (!"") + (!![]))])
+name = ""
+empty = 0

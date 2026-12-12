@@ -1,0 +1,18 @@
+{
+  "name": "openui-unity-reference",
+  "private": true,
+  "type": "module",
+  "description": "Dev-only: generates the library spec, prompts and golden files from the real OpenUI packages.",
+  "engines": {
+    "node": "22.14.0"
+  },
+  "scripts": {
+    "generate": "node gen-spec.mjs && node gen-prompt-options.mjs && node gen-golden.mjs",
+    "check": "node gen-spec.mjs --check && node gen-prompt-options.mjs --check && node gen-golden.mjs --check"
+  },
+  "dependencies": {
+    "@openuidev/lang-core": "1.3.0",
+    "@openuidev/react-ui": "0.20.3",
+    "zod": "4.6.7"
+  }
+}

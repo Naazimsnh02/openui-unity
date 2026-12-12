@@ -1,0 +1,7 @@
+// SwitchGroup: every variant (clear, card, sunk) and a $binding to a Record<string, boolean>.
+root = Stack([title, privacy, security, labs])
+$privacyFlags = {analytics: true, personalizedAds: false}
+title = TextContent("Account settings — Nova Mail", "large-heavy")
+privacy = SwitchGroup("privacy", [SwitchItem("Usage analytics", "Help us improve Nova Mail", "analytics", true), SwitchItem("Personalized ads", "Based on your activity", "personalizedAds")], "card", $privacyFlags)
+security = SwitchGroup("security", [SwitchItem("Two-factor authentication", "Authenticator app", "twoFactor", true), SwitchItem("Login alerts", "Email me about new sign-ins", "loginAlerts", true)], "sunk")
+labs = SwitchGroup("labs", [SwitchItem("Smart compose", null, "smartCompose")], "clear")

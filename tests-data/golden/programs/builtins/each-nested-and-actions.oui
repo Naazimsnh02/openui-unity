@@ -1,0 +1,3 @@
+$selected = ""
+tickets = [{id: "T-1", title: "Login fails"}, {id: "T-2", title: "Slow dashboard"}]
+root = Stack([Table([Col("Ticket", tickets.title), Col("Actions", @Each(tickets, "t", Button("Select " + t.id, Action([@Set($selected, t.id), @ToAssistant("Selected " + t.id)]), "secondary", "normal", "small")))]), TagBlock(@Each([1, 2], "x", @Each(["a", "b"], "y", y + x)))])

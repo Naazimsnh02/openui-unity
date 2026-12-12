@@ -1,0 +1,1 @@
+root = Stack([TextContent("Value: " + @Percent(0.25)), TextContent(@upper("lower-case builtin name"))])

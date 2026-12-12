@@ -1,0 +1,2 @@
+$show = false
+root = $show ? Stack([TextContent("Visible")]) : null

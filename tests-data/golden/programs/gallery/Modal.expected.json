@@ -1,0 +1,234 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "TextContent",
+          "props": {
+            "text": "Patient: Maria Gonzales · MRN 00428817",
+            "size": "large-heavy"
+          }
+        },
+        {
+          "type": "Buttons",
+          "props": {
+            "buttons": [
+              {
+                "type": "Button",
+                "props": {
+                  "label": "Edit contact",
+                  "action": {
+                    "actions": [
+                      {
+                        "action": "Set",
+                        "args": [
+                          "$showEdit",
+                          true
+                        ]
+                      }
+                    ]
+                  },
+                  "variant": "secondary"
+                }
+              },
+              {
+                "type": "Button",
+                "props": {
+                  "label": "Delete record",
+                  "action": {
+                    "actions": [
+                      {
+                        "action": "Set",
+                        "args": [
+                          "$showDelete",
+                          true
+                        ]
+                      }
+                    ]
+                  },
+                  "variant": "tertiary",
+                  "type": "destructive"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "Modal",
+          "props": {
+            "title": "Edit contact details",
+            "open": {
+              "$binding": "$showEdit"
+            },
+            "children": [
+              {
+                "type": "Form",
+                "props": {
+                  "name": "contact",
+                  "buttons": {
+                    "type": "Buttons",
+                    "props": {
+                      "buttons": [
+                        {
+                          "type": "Button",
+                          "props": {
+                            "label": "Save",
+                            "action": {
+                              "actions": [
+                                {
+                                  "action": "ToAssistant",
+                                  "args": [
+                                    "Save contact"
+                                  ]
+                                },
+                                {
+                                  "action": "Set",
+                                  "args": [
+                                    "$showEdit",
+                                    false
+                                  ]
+                                }
+                              ]
+                            },
+                            "variant": "primary"
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  "fields": [
+                    {
+                      "type": "FormControl",
+                      "props": {
+                        "label": "Mobile phone",
+                        "input": {
+                          "type": "Input",
+                          "props": {
+                            "name": "phone",
+                            "placeholder": "+1 555 0100",
+                            "type": "text",
+                            "rules": {
+                              "required": true
+                            }
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              }
+            ],
+            "size": "md"
+          }
+        },
+        {
+          "type": "Modal",
+          "props": {
+            "title": "Delete record?",
+            "open": {
+              "$binding": "$showDelete"
+            },
+            "children": [
+              {
+                "type": "TextContent",
+                "props": {
+                  "text": "This permanently removes 14 visits and 3 lab reports."
+                }
+              },
+              {
+                "type": "Buttons",
+                "props": {
+                  "buttons": [
+                    {
+                      "type": "Button",
+                      "props": {
+                        "label": "Delete",
+                        "action": {
+                          "actions": [
+                            {
+                              "action": "Set",
+                              "args": [
+                                "$showDelete",
+                                false
+                              ]
+                            }
+                          ]
+                        },
+                        "variant": "primary",
+                        "type": "destructive"
+                      }
+                    }
+                  ]
+                }
+              }
+            ],
+            "size": "sm"
+          }
+        },
+        {
+          "type": "Modal",
+          "props": {
+            "title": "Lab results · 12 Dec 2024",
+            "open": {
+              "$binding": "$showReport"
+            },
+            "children": [
+              {
+                "type": "Table",
+                "props": {
+                  "columns": [
+                    {
+                      "type": "Col",
+                      "props": {
+                        "label": "Test",
+                        "data": [
+                          "HbA1c",
+                          "LDL",
+                          "eGFR"
+                        ]
+                      }
+                    },
+                    {
+                      "type": "Col",
+                      "props": {
+                        "label": "Result",
+                        "data": [
+                          "6.1 %",
+                          "128 mg/dL",
+                          "92 mL/min"
+                        ]
+                      }
+                    },
+                    {
+                      "type": "Col",
+                      "props": {
+                        "label": "Flag",
+                        "data": [
+                          "High",
+                          "High",
+                          "Normal"
+                        ]
+                      }
+                    }
+                  ]
+                }
+              }
+            ],
+            "size": "lg"
+          }
+        }
+      ]
+    }
+  },
+  "errors": [],
+  "errorObjects": [],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": false,
+  "state": {
+    "$showEdit": false,
+    "$showDelete": false,
+    "$showReport": true
+  }
+}

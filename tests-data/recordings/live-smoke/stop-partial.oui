@@ -1,0 +1,4 @@
+root = Stack([title, form])
+title = TextContent("Sign Up", "large-heavy")
+form = Form("signup", btns, [nameField, emailField])
+nameField = FormControl("Name

@@ -1,0 +1,16 @@
+/* The holo-terminal's screen (a RenderTexture panel on the in-world monitor). */
+.term { position: absolute; left: 0; top: 0; right: 0; bottom: 0; background-color: #030B14; color: #E8F7FF; }
+.term-bar { flex-direction: row; align-items: center; height: 48px; padding: 0 22px; background-color: #06182A; border-bottom-width: 1px; border-color: #0F3D5A; flex-shrink: 0; }
+.term-logo { font-size: 20px; color: #22E5FF; margin-right: 10px; }
+.term-title { font-size: 15px; -unity-font-style: bold; letter-spacing: 3px; color: #22E5FF; }
+.term-status { font-size: 13px; -unity-font-style: bold; letter-spacing: 2px; color: #8FB8D8; }
+.term-dot { width: 10px; height: 10px; border-radius: 5px; background-color: #7CFF4F; margin-right: 8px; }
+.term-dot--busy { background-color: #FF2E9A; }
+.term-prompt { flex-direction: row; align-items: center; padding: 12px 22px; border-bottom-width: 1px; border-color: #0B3046; background-color: #041320; flex-shrink: 0; }
+.term-chevron { font-size: 17px; color: #FF2E9A; -unity-font-style: bold; margin-right: 10px; }
+.term-prompt-text { font-size: 16px; color: #E8F7FF; white-space: normal; flex-shrink: 1; }
+.term-scroll { flex-grow: 1; flex-shrink: 1; min-height: 0; }
+.term-footer { flex-direction: row; align-items: center; height: 30px; padding: 0 22px; border-top-width: 1px; border-color: #0B3046; background-color: #041320; flex-shrink: 0; }
+.term-footer-text { font-size: 11px; letter-spacing: 1px; color: #4F7C9C; }
+.term--alert .term-bar { background-color: #2A0610; border-color: #6A1020; }
+.term--alert .term-title { color: #FF5A6A; }

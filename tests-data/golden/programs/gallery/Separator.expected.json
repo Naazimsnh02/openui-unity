@@ -1,0 +1,82 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "CardHeader",
+          "props": {
+            "title": "Quarterly earnings · Contoso Ltd (CTSO)",
+            "subtitle": "Q3 FY2024, reported 24 Oct 2024"
+          }
+        },
+        {
+          "type": "Separator",
+          "props": {
+            "orientation": "horizontal",
+            "decorative": false
+          }
+        },
+        {
+          "type": "Stack",
+          "props": {
+            "children": [
+              {
+                "type": "TextContent",
+                "props": {
+                  "text": "Revenue $65.6B"
+                }
+              },
+              {
+                "type": "Separator",
+                "props": {
+                  "orientation": "vertical",
+                  "decorative": true
+                }
+              },
+              {
+                "type": "TextContent",
+                "props": {
+                  "text": "EPS $3.30"
+                }
+              },
+              {
+                "type": "Separator",
+                "props": {
+                  "orientation": "vertical",
+                  "decorative": false
+                }
+              },
+              {
+                "type": "TextContent",
+                "props": {
+                  "text": "Op. margin 46.6%"
+                }
+              }
+            ],
+            "direction": "row",
+            "gap": "m",
+            "align": "center"
+          }
+        },
+        {
+          "type": "Separator",
+          "props": {}
+        },
+        {
+          "type": "TextContent",
+          "props": {
+            "text": "Guidance raised for Q4: revenue $68.1B–$69.1B.",
+            "size": "small"
+          }
+        }
+      ]
+    }
+  },
+  "errors": [],
+  "errorObjects": [],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": false,
+  "state": {}
+}

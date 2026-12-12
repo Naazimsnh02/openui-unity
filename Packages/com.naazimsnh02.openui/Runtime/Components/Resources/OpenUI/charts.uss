@@ -1,0 +1,286 @@
+/*
+ * Charts. Plots are drawn with Painter2D; these tokens are read in C# through customStyle
+ * (ChartPalette), so they must be declared on .oui-chart itself. Override them after this sheet
+ * to restyle: --oui-chart-1..8 (series), grid, track, surface, hover, crosshair.
+ */
+
+/* Chart tokens: dark (default) */
+.oui-chart {
+    --oui-chart-1: #818CF8;
+    --oui-chart-2: #34D399;
+    --oui-chart-3: #FBBF24;
+    --oui-chart-4: #F472B6;
+    --oui-chart-5: #38BDF8;
+    --oui-chart-6: #A78BFA;
+    --oui-chart-7: #FB923C;
+    --oui-chart-8: #94A3B8;
+    --oui-chart-grid: rgba(255, 255, 255, 0.07);
+    --oui-chart-track: rgba(255, 255, 255, 0.06);
+    --oui-chart-surface: #111113;
+    --oui-chart-hover: rgba(255, 255, 255, 0.045);
+    --oui-chart-crosshair: rgba(255, 255, 255, 0.22);
+}
+
+/* Chart tokens: light */
+.oui-theme-light .oui-chart {
+    --oui-chart-1: #4F46E5;
+    --oui-chart-2: #059669;
+    --oui-chart-3: #D97706;
+    --oui-chart-4: #DB2777;
+    --oui-chart-5: #0284C7;
+    --oui-chart-6: #7C3AED;
+    --oui-chart-7: #EA580C;
+    --oui-chart-8: #64748B;
+    --oui-chart-grid: rgba(9, 9, 11, 0.08);
+    --oui-chart-track: rgba(9, 9, 11, 0.06);
+    --oui-chart-surface: #FFFFFF;
+    --oui-chart-hover: rgba(9, 9, 11, 0.04);
+    --oui-chart-crosshair: rgba(9, 9, 11, 0.22);
+}
+
+.oui-chart {
+    flex-shrink: 0;
+    width: 100%;
+    min-width: 120px;
+    margin: var(--oui-space-1) 0;
+    overflow: visible;
+}
+
+.oui-chart__body {
+    flex-direction: column;
+}
+
+.oui-chart__plot {
+    flex-shrink: 0;
+    width: 100%;
+    overflow: visible;
+}
+
+.oui-chart--legend-side .oui-chart__body {
+    flex-direction: row;
+    align-items: center;
+}
+
+.oui-chart--legend-side .oui-chart__plot {
+    flex-grow: 1;
+    flex-shrink: 1;
+    width: auto;
+    min-width: 160px;
+}
+
+/* Axis and tick labels: absolutely positioned by the chart. */
+.oui-chart__axis-label {
+    position: absolute;
+    height: 16px;
+    margin: 0;
+    padding: 0;
+    font-size: var(--oui-font-size-xs);
+    color: var(--oui-color-muted-foreground);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    -unity-text-align: middle-center;
+}
+
+.oui-chart__value-label--right {
+    -unity-text-align: middle-right;
+}
+
+.oui-chart__category-label {
+    -unity-text-align: upper-center;
+}
+
+.oui-chart__category-label--wrap {
+    height: 30px;
+    white-space: normal;
+    -unity-text-align: upper-center;
+}
+
+.oui-chart__category-label--side {
+    -unity-text-align: middle-right;
+    color: var(--oui-color-foreground);
+}
+
+.oui-chart__radar-label {
+    -unity-text-align: middle-left;
+    color: var(--oui-color-foreground);
+}
+
+.oui-chart__radar-label--end {
+    -unity-text-align: middle-right;
+}
+
+.oui-chart__radar-label--center {
+    -unity-text-align: middle-center;
+}
+
+.oui-chart__axis-title {
+    position: absolute;
+    height: 16px;
+    margin: 0;
+    padding: 0;
+    font-size: var(--oui-font-size-xs);
+    color: var(--oui-color-subtle-foreground);
+    -unity-font-style: bold;
+    -unity-text-align: middle-center;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.oui-chart__axis-title--y {
+    rotate: -90deg;
+}
+
+.oui-chart__empty {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 0;
+    bottom: 0;
+    -unity-text-align: middle-center;
+    font-size: var(--oui-font-size-sm);
+    color: var(--oui-color-subtle-foreground);
+}
+
+/* Donut center */
+.oui-chart__center-value {
+    position: absolute;
+    margin: 0;
+    padding: 0;
+    height: 24px;
+    font-size: var(--oui-font-size-xl);
+    -unity-font-style: bold;
+    color: var(--oui-color-foreground);
+    -unity-text-align: middle-center;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.oui-chart__center-caption {
+    position: absolute;
+    margin: 0;
+    padding: 0;
+    height: 14px;
+    font-size: var(--oui-font-size-2xs);
+    color: var(--oui-color-muted-foreground);
+    -unity-text-align: middle-center;
+}
+
+/* Legend */
+.oui-chart-legend {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: var(--oui-space-2);
+}
+
+.oui-chart--legend-side .oui-chart-legend {
+    flex-direction: column;
+    flex-wrap: nowrap;
+    justify-content: center;
+    margin-top: 0;
+    margin-left: var(--oui-space-4);
+    min-width: 160px;
+    max-width: 45%;
+}
+
+.oui-chart-legend__item {
+    flex-direction: row;
+    align-items: center;
+    margin: var(--oui-space-0-5) var(--oui-space-2);
+    transition-property: opacity;
+    transition-duration: 150ms;
+}
+
+.oui-chart-legend__item--dim {
+    opacity: 0.45;
+}
+
+.oui-chart-legend__swatch {
+    width: 8px;
+    height: 8px;
+    border-radius: var(--oui-radius-xs);
+    margin-right: var(--oui-space-1-5);
+    flex-shrink: 0;
+}
+
+.oui-chart-legend__name {
+    margin: 0;
+    padding: 0;
+    font-size: var(--oui-font-size-sm);
+    color: var(--oui-color-muted-foreground);
+    flex-shrink: 1;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.oui-chart-legend__value {
+    margin: 0 0 0 var(--oui-space-2);
+    padding: 0;
+    font-size: var(--oui-font-size-sm);
+    color: var(--oui-color-foreground);
+    -unity-font-style: bold;
+}
+
+.oui-chart-legend__detail {
+    margin: 0 0 0 var(--oui-space-1-5);
+    padding: 0;
+    font-size: var(--oui-font-size-xs);
+    color: var(--oui-color-subtle-foreground);
+}
+
+.oui-chart--legend-side .oui-chart-legend__name {
+    flex-grow: 1;
+}
+
+/* Tooltip */
+.oui-chart-tooltip {
+    position: absolute;
+    min-width: 120px;
+    padding: var(--oui-space-2) var(--oui-space-3);
+    border-radius: var(--oui-radius-lg);
+    border-width: var(--oui-border-width);
+    border-color: var(--oui-color-border-strong);
+    background-color: var(--oui-color-surface-raised);
+}
+
+.oui-chart-tooltip__title {
+    margin: 0 0 var(--oui-space-1) 0;
+    padding: 0;
+    font-size: var(--oui-font-size-xs);
+    -unity-font-style: bold;
+    color: var(--oui-color-foreground);
+}
+
+.oui-chart-tooltip__row {
+    flex-direction: row;
+    align-items: center;
+    margin: 1px 0;
+}
+
+.oui-chart-tooltip__swatch {
+    width: 8px;
+    height: 8px;
+    border-radius: var(--oui-radius-xs);
+    margin-right: var(--oui-space-1-5);
+}
+
+.oui-chart-tooltip__name {
+    flex-grow: 1;
+    margin: 0 var(--oui-space-3) 0 0;
+    padding: 0;
+    font-size: var(--oui-font-size-xs);
+    color: var(--oui-color-muted-foreground);
+}
+
+.oui-chart-tooltip__value {
+    margin: 0;
+    padding: 0;
+    font-size: var(--oui-font-size-xs);
+    -unity-font-style: bold;
+    color: var(--oui-color-foreground);
+    -unity-text-align: middle-right;
+}

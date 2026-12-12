@@ -1,0 +1,155 @@
+{"t":610,"text":"root = Stack([title,"}
+{"t":860,"text":" intro, tbl, rec, cards, actions])\ntitle = TextContent(\"Laptops"}
+{"t":910,"text":" for Game Development"}
+{"t":960,"text":"\","}
+{"t":1010,"text":" \"large-heavy\")"}
+{"t":1060,"text":"\nintro = TextContent(\""}
+{"t":1110,"text":"Comparing three high-perform"}
+{"t":1160,"text":"ance laptops on"}
+{"t":1210,"text":" the"}
+{"t":1260,"text":" specs that matter most"}
+{"t":1310,"text":" for building games: G"}
+{"t":1360,"text":"PU, CPU, R"}
+{"t":1410,"text":"AM, display, and port"}
+{"t":1460,"text":"ability.\")\ntbl ="}
+{"t":1510,"text":" Table([Col(\"Sp"}
+{"t":1560,"text":"ec\", specs), Col(\""}
+{"t":1660,"text":"Razer Blade 16\","}
+{"t":1710,"text":" raz"}
+{"t":1760,"text":"er), Col(\"ASU"}
+{"t":1810,"text":"S "}
+{"t":1860,"text":"ROG Z"}
+{"t":1910,"text":"ephyr"}
+{"t":1960,"text":"us G16\", as"}
+{"t":2010,"text":"us), Col(\"MacB"}
+{"t":2060,"text":"ook Pro 16 "}
+{"t":2110,"text":"(M3"}
+{"t":2160,"text":" Max)\", mac"}
+{"t":2210,"text":")])\nspecs = [\""}
+{"t":2260,"text":"CPU\", \"GPU"}
+{"t":2310,"text":"\", \"RAM\", \""}
+{"t":2360,"text":"Storage\", \"Display\", \""}
+{"t":2410,"text":"Weight\", \"Battery"}
+{"t":2460,"text":" (d"}
+{"t":2510,"text":"ev work"}
+{"t":2610,"text":")\", \"OS /"}
+{"t":2660,"text":" Engine support\", \"Price ("}
+{"t":2760,"text":"approx.)\"]\nrazer = [\"Intel"}
+{"t":2860,"text":" Core i9-14900HX\", \"RTX 4090"}
+{"t":2910,"text":" (16GB)"}
+{"t":3011,"text":"\", \"32GB DDR5\", \"2TB"}
+{"t":3061,"text":" SSD\", \"16\\"}
+{"t":3111,"text":"\""}
+{"t":3161,"text":" M"}
+{"t":3211,"text":"ini-LED 240H"}
+{"t":3261,"text":"z\", \"2.45"}
+{"t":3311,"text":" kg\", \"~4 "}
+{"t":3361,"text":"hrs\", \"Windows"}
+{"t":3411,"text":";"}
+{"t":3461,"text":" full Unreal/"}
+{"t":3511,"text":"Unity/DirectX\","}
+{"t":3561,"text":" \"$3,999\""}
+{"t":3611,"text":"]\nasus = [\""}
+{"t":3661,"text":"Intel Core Ultra"}
+{"t":3761,"text":" 9 185H\", \"RTX 4080 (12"}
+{"t":3811,"text":"GB)\", \"32GB"}
+{"t":3861,"text":" LPDDR5X\","}
+{"t":3911,"text":" \"2TB SSD\","}
+{"t":4011,"text":" \"16\\\" OLED "}
+{"t":4061,"text":"240Hz\", \"1."}
+{"t":4111,"text":"85 kg\", \"~6"}
+{"t":4161,"text":" hrs\", \"Wind"}
+{"t":4211,"text":"ows; full Unreal/"}
+{"t":4261,"text":"Unity/DirectX"}
+{"t":4311,"text":"\", \"$2,699"}
+{"t":4361,"text":"\"]\nmac = [\""}
+{"t":4461,"text":"Apple M3 Max ("}
+{"t":4511,"text":"16-core)\", \"40"}
+{"t":4561,"text":"-core integ"}
+{"t":4611,"text":"rated GPU\", \"48"}
+{"t":4661,"text":"GB unified\", \"1"}
+{"t":4711,"text":"TB SSD\", \"16"}
+{"t":4761,"text":"."}
+{"t":4811,"text":"2\\\" XDR 120"}
+{"t":4861,"text":"Hz\", \"2"}
+{"t":4911,"text":".14 kg\", \"~14"}
+{"t":5011,"text":" hrs\", \"macO"}
+{"t":5061,"text":"S; Metal only, no"}
+{"t":5111,"text":" DirectX\","}
+{"t":5161,"text":" \"$3,999"}
+{"t":5211,"text":"\"]\nrec = Call"}
+{"t":5261,"text":"out(\"success\", \"Recomm"}
+{"t":5311,"text":"endation: ASUS "}
+{"t":5361,"text":"ROG Zephyrus"}
+{"t":5411,"text":" G16\", \""}
+{"t":5461,"text":"Best balance for most game developers"}
+{"t":5511,"text":": str"}
+{"t":5561,"text":"ong RTX 4080 "}
+{"t":5611,"text":"for Unreal/"}
+{"t":5661,"text":"Unity testing,"}
+{"t":5711,"text":" Windows for"}
+{"t":5761,"text":" DirectX and platform S"}
+{"t":5811,"text":"DKs, light"}
+{"t":5861,"text":" en"}
+{"t":5911,"text":"ough to carry, and about $"}
+{"t":5961,"text":"1,300 less"}
+{"t":6011,"text":" than the al"}
+{"t":6061,"text":"ternatives. Choose the"}
+{"t":6111,"text":" Razer if"}
+{"t":6161,"text":" you need max"}
+{"t":6211,"text":" GPU power for heavy U"}
+{"t":6311,"text":"E5 lighting buil"}
+{"t":6361,"text":"ds; choose the MacB"}
+{"t":6411,"text":"ook only if"}
+{"t":6461,"text":" you target"}
+{"t":6511,"text":" Apple platforms.\")"}
+{"t":6561,"text":"\ncards = "}
+{"t":6611,"text":"ContextCardBlock(["}
+{"t":6661,"text":"c1, c2, c3"}
+{"t":6711,"text":"])\nc1 = Cont"}
+{"t":6761,"text":"extCardItem(\""}
+{"t":6811,"text":"razer\", Tag(\""}
+{"t":6861,"text":"Max Power\", null"}
+{"t":6961,"text":", \"sm\", \"info"}
+{"t":7011,"text":"\"), \"Raz"}
+{"t":7061,"text":"er Blade 16 —"}
+{"t":7111,"text":" top"}
+{"t":7161,"text":" GPU for "}
+{"t":7211,"text":"ray tracing and large"}
+{"t":7261,"text":" buil"}
+{"t":7311,"text":"ds, but heavy and p"}
+{"t":7361,"text":"ricey.\")\nc2 "}
+{"t":7411,"text":"= ContextCardItem"}
+{"t":7511,"text":"(\"asus\", Tag(\"Best Value\", null, \""}
+{"t":7561,"text":"sm\", \"success\"), \""}
+{"t":7661,"text":"Zephyrus G16 "}
+{"t":7761,"text":"— great performance-"}
+{"t":7811,"text":"to-port"}
+{"t":7861,"text":"ability ratio with a"}
+{"t":7911,"text":" g"}
+{"t":7961,"text":"orgeous OLED."}
+{"t":8011,"text":"\")\nc3 = Cont"}
+{"t":8061,"text":"extCardItem(\"mac"}
+{"t":8111,"text":"\", Tag(\"Apple"}
+{"t":8161,"text":" Dev\", null, \"s"}
+{"t":8212,"text":"m\", \"warning\"), \""}
+{"t":8262,"text":"MacBook Pro M"}
+{"t":8312,"text":"3 Max — super"}
+{"t":8362,"text":"b battery and"}
+{"t":8412,"text":" RAM, but limited for"}
+{"t":8512,"text":" Windows/console"}
+{"t":8562,"text":" p"}
+{"t":8612,"text":"ipelines.\")\nactions"}
+{"t":8662,"text":" = Buttons([Button"}
+{"t":8712,"text":"(\"Compare for"}
+{"t":8812,"text":" Unreal Engine 5\", @ToAssist"}
+{"t":8862,"text":"ant(\"Which"}
+{"t":8912,"text":" of"}
+{"t":8962,"text":" these laptops is best for"}
+{"t":9012,"text":" Unreal Engine 5"}
+{"t":9112,"text":" development?\"), \"primary\""}
+{"t":9212,"text":"), Button(\"Show budget options\", @ToAssist"}
+{"t":9312,"text":"ant(\"Show cheaper laptops for game"}
+{"t":9362,"text":" development under $1"}
+{"t":9412,"text":",500\"), \"secondary"}
+{"t":9473,"text":"\")])"}

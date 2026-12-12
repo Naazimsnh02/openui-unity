@@ -1,0 +1,28 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "TextContent",
+          "props": {
+            "text": "Quarterly revenue",
+            "size": "large-heavy"
+          }
+        },
+        {
+          "type": "TextContent",
+          "props": {
+            "text": "Revenue grew 12% quarter over quar"
+          }
+        }
+      ]
+    }
+  },
+  "errors": [],
+  "errorObjects": [],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": true,
+  "state": {}
+}

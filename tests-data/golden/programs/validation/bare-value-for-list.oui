@@ -1,0 +1,1 @@
+root = Stack([TagBlock("single-tag"), Table(Col("A", [1])), BarChart("Q1", [Series("x", [1])])])

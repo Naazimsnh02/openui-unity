@@ -1,0 +1,112 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "InlineHeader",
+          "props": {
+            "heading": "Clinical trial sites",
+            "description": "Edit enrollment targets inline, then Save Changes"
+          }
+        },
+        {
+          "type": "EditableTable",
+          "props": {
+            "name": "sites",
+            "columns": [
+              {
+                "type": "text",
+                "key": "site",
+                "header": "Site",
+                "width": 220
+              },
+              {
+                "type": "select",
+                "key": "country",
+                "header": "Country",
+                "width": 140,
+                "options": [
+                  {
+                    "value": "de",
+                    "label": "Germany"
+                  },
+                  {
+                    "value": "fr",
+                    "label": "France"
+                  },
+                  {
+                    "value": "es",
+                    "label": "Spain"
+                  }
+                ]
+              },
+              {
+                "type": "number",
+                "key": "target",
+                "header": "Target enrollment",
+                "width": 120
+              },
+              {
+                "type": "date-single",
+                "key": "start",
+                "header": "First patient in"
+              },
+              {
+                "type": "url",
+                "key": "portal",
+                "header": "Site portal"
+              }
+            ],
+            "data": [
+              {
+                "id": "s-101",
+                "values": [
+                  "Charité Berlin",
+                  "de",
+                  48,
+                  "2025-02-03",
+                  "https://sites.example.org/charite"
+                ]
+              },
+              {
+                "id": "s-102",
+                "values": [
+                  "Hôpital Pitié-Salpêtrière",
+                  "fr",
+                  36,
+                  "2025-02-17",
+                  "https://sites.example.org/pitie"
+                ]
+              },
+              {
+                "id": "s-103",
+                "values": [
+                  "Hospital Clínic Barcelona",
+                  "es",
+                  30,
+                  "2025-03-10",
+                  "https://sites.example.org/clinic"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "type": "EditableTable",
+          "props": {
+            "name": "",
+            "columns": [],
+            "data": []
+          }
+        }
+      ]
+    }
+  },
+  "errors": [],
+  "errorObjects": [],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": false,
+  "state": {}
+}

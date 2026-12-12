@@ -1,0 +1,3 @@
+root = Stack([title])
+title = TextContent("First definition")
+title = TextContent("Second definition wins", "large")

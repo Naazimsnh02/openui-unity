@@ -1,0 +1,159 @@
+{"meta":{"slug":"alert","prompt":"[OUTPOST SYSTEM EVENT] Proximity alarm: an unidentified craft is inbound from the north ridge, range 4.2 km and closing fast. RAVEN-1 is still airborne. Alert the pilot with the threat details and give one-tap responses: raise the shield dome, and recall the drone.","model":"claude-opus-5-5","stop_reason":"end_turn","fallbacks":0,"history_turns":6,"input_tokens":4389,"output_tokens":1216,"recorded":"2026-12-12"}}
+{"t":954,"text":"root = Stack"}
+{"t":1004,"text":"([header"}
+{"t":1054,"text":", alert, threatBl"}
+{"t":1104,"text":"ock, droneH"}
+{"t":1154,"text":"eader, droneList, act"}
+{"t":1204,"text":"ions, sh"}
+{"t":1254,"text":"ieldN"}
+{"t":1304,"text":"ote, recallNote])"}
+{"t":1354,"text":"\ntele = Query(\"get_"}
+{"t":1404,"text":"drone_telemetry\","}
+{"t":1454,"text":" {}, {callsign:"}
+{"t":1504,"text":" \"RAVEN-1"}
+{"t":1554,"text":"\", status: \"PATROL"}
+{"t":1604,"text":"\", altitude_m: "}
+{"t":1654,"text":"0, speed_ms:"}
+{"t":1704,"text":" 0, battery_pct"}
+{"t":1754,"text":": 0, hull_p"}
+{"t":1804,"text":"ct: 0, signal_"}
+{"t":1904,"text":"pct: 0, thruster_temp_c: "}
+{"t":1954,"text":"0, history: []}, "}
+{"t":2004,"text":"1)\nshield = M"}
+{"t":2105,"text":"utation(\"raise_shield\", {})\nrecall ="}
+{"t":2205,"text":" Mutation(\"recall_drone\", {})\nheader = C"}
+{"t":2255,"text":"ardHeader(\"P"}
+{"t":2305,"text":"ROXIMITY AL"}
+{"t":2355,"text":"ARM // N"}
+{"t":2405,"text":"ORTH RIDGE"}
+{"t":2455,"text":"\", \"Ne"}
+{"t":2505,"text":"on Outpost ·"}
+{"t":2555,"text":" Run 0417 · C"}
+{"t":2605,"text":"mdr. Varga on"}
+{"t":2655,"text":" Ops Deck\")"}
+{"t":2705,"text":"\nalert = Callout(\"error"}
+{"t":2755,"text":"\", \"Unidentified"}
+{"t":2805,"text":" Craft Inbound\", \""}
+{"t":2855,"text":"Bear"}
+{"t":2905,"text":"ing 008"}
+{"t":2955,"text":"°"}
+{"t":3005,"text":", north"}
+{"t":3055,"text":" ridge. Range 4"}
+{"t":3105,"text":".2 km and"}
+{"t":3155,"text":" closing fast. No transpon"}
+{"t":3205,"text":"der."}
+{"t":3305,"text":" Raise the dome and pull RAVEN-1"}
+{"t":3355,"text":" home.\")\nthreatB"}
+{"t":3405,"text":"lock = SnippetC"}
+{"t":3455,"text":"ardBlock([tRange"}
+{"t":3505,"text":", tB"}
+{"t":3555,"text":"earing, tCl"}
+{"t":3605,"text":"ass"}
+{"t":3655,"text":", tE"}
+{"t":3705,"text":"ta])\ntRange = S"}
+{"t":3755,"text":"nippetCardItem(\""}
+{"t":3805,"text":"range\", IconText(Ic"}
+{"t":3855,"text":"on(\"radar\", \"security"}
+{"t":3905,"text":"\"), \"danger\", \"m"}
+{"t":3955,"text":"\", \"Range\", \""}
+{"t":4005,"text":"Closing fast\"), Bo"}
+{"t":4055,"text":"ldText(\"number\", \"4."}
+{"t":4105,"text":"2 km\"))\ntB"}
+{"t":4155,"text":"earing = SnippetC"}
+{"t":4255,"text":"ardItem(\"bearing\", IconText(Icon(\""}
+{"t":4355,"text":"compass\", \"navigation\"), \"warning\", \"m\","}
+{"t":4405,"text":" \"Bearing\", \"North"}
+{"t":4455,"text":" ridge\"), Bold"}
+{"t":4505,"text":"Text(\"number\", \"008°\""}
+{"t":4555,"text":"))\ntClass = Sn"}
+{"t":4655,"text":"ippetCardItem(\"class\", IconText(Icon"}
+{"t":4705,"text":"(\"help-circle\", \"security"}
+{"t":4755,"text":"\"), \"war"}
+{"t":4805,"text":"ning\", \"m\", \"Cont"}
+{"t":4855,"text":"act\", \"No trans"}
+{"t":4905,"text":"ponder\"), BoldText"}
+{"t":4955,"text":"(\"text\", \"UNKN"}
+{"t":5005,"text":"OWN\"))\ntE"}
+{"t":5055,"text":"ta = SnippetCard"}
+{"t":5105,"text":"Item(\"eta\", Icon"}
+{"t":5155,"text":"Text(Icon(\"timer"}
+{"t":5205,"text":"\", \"time\"), \"danger"}
+{"t":5255,"text":"\", \"m\", \"Est."}
+{"t":5305,"text":" Arrival\", \"At"}
+{"t":5355,"text":" current clos"}
+{"t":5405,"text":"ure\"), BoldText(\""}
+{"t":5455,"text":"number\", \"~70"}
+{"t":5505,"text":" s\"))\ndroneH"}
+{"t":5555,"text":"eader = InlineHe"}
+{"t":5605,"text":"ader(tele.callsign"}
+{"t":5655,"text":" + \""}
+{"t":5705,"text":" Ex"}
+{"t":5755,"text":"posure\", \"Live ·"}
+{"t":5805,"text":" still airborne over"}
+{"t":5855,"text":" Gr"}
+{"t":5905,"text":"id K-14\")\ndrone"}
+{"t":5955,"text":"List = EntityList([{"}
+{"t":6005,"text":"left: \"Status\", right:"}
+{"t":6055,"text":" tele.status}, {left"}
+{"t":6105,"text":": \"Altitude\", right"}
+{"t":6155,"text":": tele.altitude_"}
+{"t":6205,"text":"m + \" m\", rightV"}
+{"t":6255,"text":"ariant: \"number\"},"}
+{"t":6305,"text":" {left: \"Battery\","}
+{"t":6406,"text":" right: tele.battery_pct + \"%\", right"}
+{"t":6456,"text":"Variant: \"number\"}"}
+{"t":6506,"text":", {left: \"Hull"}
+{"t":6556,"text":"\", right: tele.hull"}
+{"t":6606,"text":"_pct + \"%\", r"}
+{"t":6656,"text":"ightVariant: \"number\""}
+{"t":6706,"text":"}, {left: \"Sign"}
+{"t":6756,"text":"al\", right: tele.sign"}
+{"t":6806,"text":"al_pct + \"%\","}
+{"t":6856,"text":" rightVariant: \"number"}
+{"t":6906,"text":"\"}], \"default\")\nact"}
+{"t":6956,"text":"ions = Buttons(["}
+{"t":7006,"text":"Button(\"Raise Shield"}
+{"t":7056,"text":" Dome\", @Run("}
+{"t":7106,"text":"shield), \"primary\"),"}
+{"t":7156,"text":" Button(\"Recall RA"}
+{"t":7209,"text":"VEN-1\", Action"}
+{"t":7256,"text":"([@Run(recall),"}
+{"t":7306,"text":" @Run(tele)]"}
+{"t":7356,"text":"), \"prim"}
+{"t":7406,"text":"ary\", \"destructive\")])"}
+{"t":7456,"text":"\nshieldNote = sh"}
+{"t":7506,"text":"ield.status == \"loading\""}
+{"t":7556,"text":" ? Callout(\"info\","}
+{"t":7606,"text":" \"Shield Charging\","}
+{"t":7656,"text":" \"Hex dome spin"}
+{"t":7706,"text":"ning up.\") : shield."}
+{"t":7756,"text":"status == \"success\" ?"}
+{"t":7806,"text":" Callout(shield.data."}
+{"t":7856,"text":"ok ? \"success\" :"}
+{"t":7906,"text":" \"warning\", shield.data"}
+{"t":7956,"text":".ok ? \"Sh"}
+{"t":8006,"text":"ield Up\" : \"Sh"}
+{"t":8056,"text":"ield F"}
+{"t":8106,"text":"ault\", shield.data.message"}
+{"t":8156,"text":") : shield.status == \""}
+{"t":8206,"text":"error\" ? Callout(\""}
+{"t":8256,"text":"error\", \"Shield Fail"}
+{"t":8306,"text":"ed\", shield.error) :"}
+{"t":8356,"text":" null\nrecallNote = rec"}
+{"t":8406,"text":"all.status == \"loading\""}
+{"t":8456,"text":" ? Callout(\"info\","}
+{"t":8506,"text":" \"Recalling\", \""}
+{"t":8556,"text":"Sending return"}
+{"t":8656,"text":" order.\") : recall.status =="}
+{"t":8706,"text":" \"success\" ? Callout"}
+{"t":8756,"text":"(\"info\", \"Recall"}
+{"t":8806,"text":" Ordered\", \"RAV"}
+{"t":8856,"text":"EN-1 returning to"}
+{"t":8906,"text":" Pad 1. ET"}
+{"t":8956,"text":"A \" + recall.data."}
+{"t":9006,"text":"eta_s + \" s."}
+{"t":9056,"text":"\") : recall.status == \""}
+{"t":9106,"text":"error\" ? Callout(\""}
+{"t":9156,"text":"error\", \"Recall Fail"}
+{"t":9206,"text":"ed\", recall.error) :"}
+{"t":9251,"text":" null"}

@@ -1,0 +1,215 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "InlineHeader",
+          "props": {
+            "heading": "Energy usage",
+            "description": "Home · December 2024"
+          }
+        },
+        {
+          "type": "SnippetCardBlock",
+          "props": {
+            "items": [
+              {
+                "type": "SnippetCardItem",
+                "props": {
+                  "id": "kwh",
+                  "lhs": {
+                    "type": "IconText",
+                    "props": {
+                      "icon": {
+                        "type": "Icon",
+                        "props": {
+                          "name": "zap",
+                          "category": "energy"
+                        }
+                      },
+                      "iconVariant": "warning",
+                      "iconSize": "m",
+                      "title": "Electricity",
+                      "bold": false,
+                      "layout": "horizontal"
+                    }
+                  },
+                  "rhs": {
+                    "type": "Text",
+                    "props": {
+                      "variant": "number",
+                      "value": "412 kWh",
+                      "subtext": "-6.2%",
+                      "subtextVariant": "metric",
+                      "size": "lg"
+                    }
+                  }
+                }
+              },
+              {
+                "type": "SnippetCardItem",
+                "props": {
+                  "id": "gas",
+                  "lhs": {
+                    "type": "IconText",
+                    "props": {
+                      "icon": {
+                        "type": "Icon",
+                        "props": {
+                          "name": "flame",
+                          "category": "energy"
+                        }
+                      },
+                      "iconVariant": "danger",
+                      "iconSize": "m",
+                      "title": "Gas",
+                      "bold": false,
+                      "layout": "horizontal"
+                    }
+                  },
+                  "rhs": {
+                    "type": "Text",
+                    "props": {
+                      "variant": "number",
+                      "value": "38 therms",
+                      "subtext": "+3.1%",
+                      "subtextVariant": "metric",
+                      "size": "md"
+                    }
+                  }
+                }
+              }
+            ],
+            "layout": "grid",
+            "responsive": true
+          }
+        },
+        {
+          "type": "OverviewCardBlock",
+          "props": {
+            "items": [
+              {
+                "type": "OverviewCardItem",
+                "props": {
+                  "id": "solar",
+                  "top": {
+                    "type": "Text",
+                    "props": {
+                      "variant": "text",
+                      "value": "Solar generated",
+                      "subtext": "Rooftop 6.4 kW",
+                      "subtextVariant": "text",
+                      "size": "sm"
+                    }
+                  },
+                  "bottom": {
+                    "type": "MetricIndicatorInline",
+                    "props": {
+                      "value": "188 kWh",
+                      "subtext": "this month"
+                    }
+                  }
+                }
+              },
+              {
+                "type": "OverviewCardItem",
+                "props": {
+                  "id": "bill",
+                  "top": {
+                    "type": "Text",
+                    "props": {
+                      "variant": "text",
+                      "value": "Estimated bill",
+                      "subtext": "Due 5 Jan 2025",
+                      "subtextVariant": "text",
+                      "size": "xs"
+                    }
+                  },
+                  "bottom": {
+                    "type": "MetricIndicatorInline",
+                    "props": {
+                      "value": "$142.60",
+                      "subtext": "this month"
+                    }
+                  }
+                }
+              }
+            ],
+            "layout": "grid",
+            "responsive": true
+          }
+        },
+        {
+          "type": "CompositeCardBlock",
+          "props": {
+            "items": [
+              {
+                "type": "CompositeCardItem",
+                "props": {
+                  "id": "peak",
+                  "header": {
+                    "type": "Text",
+                    "props": {
+                      "variant": "text",
+                      "value": "Peak hours",
+                      "subtextVariant": "text",
+                      "size": "sm"
+                    }
+                  },
+                  "body": [
+                    {
+                      "type": "Text",
+                      "props": {
+                        "variant": "number",
+                        "value": "5–9 pm",
+                        "subtext": "31% of usage",
+                        "subtextVariant": "number",
+                        "size": "sm"
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "type": "CompositeCardItem",
+                "props": {
+                  "id": "off-peak",
+                  "header": {
+                    "type": "Text",
+                    "props": {
+                      "variant": "text",
+                      "value": "Off-peak",
+                      "subtextVariant": "text",
+                      "size": "sm"
+                    }
+                  },
+                  "body": [
+                    {
+                      "type": "Text",
+                      "props": {
+                        "variant": "text",
+                        "value": "Overnight",
+                        "subtext": "Cheapest rate",
+                        "subtextVariant": "text",
+                        "size": "sm"
+                      }
+                    }
+                  ]
+                }
+              }
+            ],
+            "layout": "grid",
+            "responsive": true
+          }
+        }
+      ]
+    }
+  },
+  "errors": [],
+  "errorObjects": [],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": false,
+  "state": {}
+}

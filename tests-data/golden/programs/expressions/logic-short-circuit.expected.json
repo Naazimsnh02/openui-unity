@@ -1,0 +1,33 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "TextContent",
+          "props": {
+            "text": "Anonymous"
+          }
+        },
+        {
+          "type": "TextContent",
+          "props": {
+            "text": 0
+          }
+        },
+        {
+          "type": "TextContent",
+          "props": {
+            "text": "truetruetrue"
+          }
+        }
+      ]
+    }
+  },
+  "errors": [],
+  "errorObjects": [],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": false,
+  "state": {}
+}

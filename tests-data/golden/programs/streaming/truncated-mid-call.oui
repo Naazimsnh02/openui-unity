@@ -1,0 +1,2 @@
+root = Stack([chart])
+chart = BarChart(["Jan", "Feb", "Mar"], [Series("2024", [120, 135

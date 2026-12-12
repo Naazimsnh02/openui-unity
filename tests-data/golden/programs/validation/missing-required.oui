@@ -1,0 +1,1 @@
+root = Stack([Callout("info", "Only title"), Image(), BarChart(["Q1"]), TextContent("still renders")])

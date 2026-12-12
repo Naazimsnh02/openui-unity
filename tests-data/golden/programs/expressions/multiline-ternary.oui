@@ -1,0 +1,4 @@
+$count = 0
+root = $count > 0
+  ? Stack([TextContent("Has items")])
+  : Stack([TextContent("Empty cart"), Button("Browse products")])

@@ -1,0 +1,5 @@
+// Table: column-oriented data with string, number and action columns, plucked from rows.
+root = Stack([title, tbl])
+title = TextContent("Open opportunities · Q1 2025 pipeline", "large-heavy")
+tbl = Table([Col("Account", deals.account), Col("Owner", deals.owner, "string"), Col("Amount ($)", deals.amount, "number"), Col("Close", deals.close), Col("Stage", @Each(deals, "d", Tag(d.stage, null, "sm", d.stage == "Commit" ? "success" : "info"))), Col("", @Each(deals, "d", Button("Open", @ToAssistant("Open deal " + d.account), "tertiary", "normal", "small")), "action")])
+deals = [{account: "Globex Corp", owner: "Priya Shah", amount: 184000, close: "2025-02-14", stage: "Commit"}, {account: "Initech", owner: "Marco Rossi", amount: 92500, close: "2025-03-03", stage: "Best case"}, {account: "Umbrella Health", owner: "Priya Shah", amount: 310000, close: "2025-03-28", stage: "Commit"}, {account: "Stark Logistics", owner: "Lena Fischer", amount: 47800, close: "2025-01-31", stage: "Pipeline"}]

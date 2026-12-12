@@ -1,0 +1,28 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "TextContent",
+          "props": {
+            "text": "tax 18, early 1, sum 6, ref 42"
+          }
+        }
+      ]
+    }
+  },
+  "errors": [],
+  "errorObjects": [],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": false,
+  "state": {
+    "$price": 100,
+    "$tax": 18,
+    "$early": 1,
+    "$late": 5,
+    "$sum": 6,
+    "$ref": 42
+  }
+}

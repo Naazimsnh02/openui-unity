@@ -1,0 +1,121 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "TextContent",
+          "props": {
+            "text": "Dinner reservation — Osteria Marina, Sat 18 Jan, 20:00",
+            "size": "large-heavy"
+          }
+        },
+        {
+          "type": "Form",
+          "props": {
+            "name": "diet",
+            "buttons": {
+              "type": "Buttons",
+              "props": {
+                "buttons": [
+                  {
+                    "type": "Button",
+                    "props": {
+                      "label": "Confirm reservation",
+                      "action": {
+                        "actions": [
+                          {
+                            "action": "ToAssistant",
+                            "args": [
+                              "Confirm reservation"
+                            ]
+                          }
+                        ]
+                      },
+                      "variant": "primary"
+                    }
+                  }
+                ]
+              }
+            },
+            "fields": [
+              {
+                "type": "FormControl",
+                "props": {
+                  "label": "Dietary needs",
+                  "input": {
+                    "type": "Chips",
+                    "props": {
+                      "name": "dietary",
+                      "type": "multiple",
+                      "items": [
+                        {
+                          "type": "ChipItem",
+                          "props": {
+                            "value": "vegan",
+                            "label": "Vegan",
+                            "icon": {
+                              "type": "Icon",
+                              "props": {
+                                "name": "leaf",
+                                "category": "food"
+                              }
+                            }
+                          }
+                        },
+                        {
+                          "type": "ChipItem",
+                          "props": {
+                            "value": "gluten-free",
+                            "label": "Gluten-free",
+                            "icon": {
+                              "type": "Icon",
+                              "props": {
+                                "name": "wheat-off",
+                                "category": "food"
+                              }
+                            },
+                            "disabled": false
+                          }
+                        },
+                        {
+                          "type": "ChipItem",
+                          "props": {
+                            "value": "nut-allergy",
+                            "label": "Nut allergy",
+                            "icon": {
+                              "type": "Icon",
+                              "props": {
+                                "name": "nut",
+                                "category": "food"
+                              }
+                            }
+                          }
+                        },
+                        {
+                          "type": "ChipItem",
+                          "props": {
+                            "value": "halal",
+                            "label": "Halal",
+                            "disabled": true
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  "hint": "Halal is not available at this location"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "errors": [],
+  "errorObjects": [],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": false,
+  "state": {}
+}

@@ -1,0 +1,81 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "TextContent",
+          "props": {
+            "text": "Set up Riverside Family Clinic",
+            "size": "large-heavy"
+          }
+        },
+        {
+          "type": "Steps",
+          "props": {
+            "items": [
+              {
+                "type": "StepsItem",
+                "props": {
+                  "title": "Verify your NPI",
+                  "details": "Enter the clinic's 10-digit National Provider Identifier (e.g. 1457389201)."
+                }
+              },
+              {
+                "type": "StepsItem",
+                "props": {
+                  "title": "Connect your EHR",
+                  "details": "Epic, Cerner and athenahealth are supported; setup takes about 15 minutes."
+                }
+              },
+              {
+                "type": "StepsItem",
+                "props": {
+                  "title": "Invite staff",
+                  "details": "Add 12 providers and 30 front-desk users from a CSV."
+                }
+              },
+              {
+                "type": "StepsItem",
+                "props": {
+                  "title": "Go live",
+                  "details": "Patients can book online from Monday 6 January 2025."
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "Buttons",
+          "props": {
+            "buttons": [
+              {
+                "type": "Button",
+                "props": {
+                  "label": "Start setup",
+                  "action": {
+                    "actions": [
+                      {
+                        "action": "ToAssistant",
+                        "args": [
+                          "Start clinic setup"
+                        ]
+                      }
+                    ]
+                  },
+                  "variant": "primary"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "errors": [],
+  "errorObjects": [],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": false,
+  "state": {}
+}

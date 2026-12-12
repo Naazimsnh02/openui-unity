@@ -1,0 +1,33 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "TextContent",
+          "props": {
+            "text": "a=1 b=2"
+          }
+        }
+      ]
+    }
+  },
+  "errors": [
+    {
+      "code": "query-cycle",
+      "statementId": "a"
+    }
+  ],
+  "errorObjects": [
+    {
+      "source": "parser",
+      "code": "query-cycle",
+      "statementId": "a",
+      "component": "Query"
+    }
+  ],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": false,
+  "state": {}
+}

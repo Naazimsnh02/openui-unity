@@ -1,0 +1,105 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "TextContent",
+          "props": {
+            "text": "Shipping FAQ",
+            "size": "large-heavy"
+          }
+        },
+        {
+          "type": "Accordion",
+          "props": {
+            "items": [
+              {
+                "type": "AccordionItem",
+                "props": {
+                  "value": "transit",
+                  "trigger": "How long does EU ground shipping take?",
+                  "content": [
+                    {
+                      "type": "TextContent",
+                      "props": {
+                        "text": "Standard ground delivery within the EU takes 2–5 business days. Express arrives next business day if booked before 14:00 CET."
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "type": "AccordionItem",
+                "props": {
+                  "value": "customs",
+                  "trigger": "Do I pay customs for UK deliveries?",
+                  "content": [
+                    {
+                      "type": "MarkDownRenderer",
+                      "props": {
+                        "textMarkdown": "Since 2021, parcels to the UK may incur **import VAT (20%)** and duty. Choose *DDP* at checkout to prepay.",
+                        "variant": "clear"
+                      }
+                    },
+                    {
+                      "type": "Callout",
+                      "props": {
+                        "variant": "info",
+                        "title": "DDP recommended",
+                        "description": "Prepaid duties avoid a 3–5 day hold at the border."
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "type": "AccordionItem",
+                "props": {
+                  "value": "claims",
+                  "trigger": "How do I file a damage claim?",
+                  "content": [
+                    {
+                      "type": "Steps",
+                      "props": {
+                        "items": [
+                          {
+                            "type": "StepsItem",
+                            "props": {
+                              "title": "Photograph the parcel",
+                              "details": "Outer box and contents, within 48 hours."
+                            }
+                          },
+                          {
+                            "type": "StepsItem",
+                            "props": {
+                              "title": "Open a claim",
+                              "details": "Portal → Shipments → Report a problem."
+                            }
+                          },
+                          {
+                            "type": "StepsItem",
+                            "props": {
+                              "title": "Keep packaging",
+                              "details": "Until the claim is settled (typically 10 days)."
+                            }
+                          }
+                        ]
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "errors": [],
+  "errorObjects": [],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": false,
+  "state": {}
+}

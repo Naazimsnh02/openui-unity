@@ -1,0 +1,10 @@
+// OptionCard: value, title, subtitle, topContent (Icon and Image) and disabled.
+root = Stack([title, roomForm])
+title = TextContent("Pick your cabin — Hurtigruten coastal voyage, 7 nights", "large-heavy")
+roomForm = Form("cabin", btns, [fCabin])
+fCabin = FormControl("Cabin category", OptionCards("cabin", "single", [ocInside, ocSea, ocSuite, ocSoldOut]))
+ocInside = OptionCard("inside", "Inside cabin", "From €1,890 per person", Icon("bed", "travel"))
+ocSea = OptionCard("seaview", "Sea-view cabin", "From €2,340 per person", Image("Sea-view cabin window over a fjord", "https://images.unsplash.com/photo-1507525428034-b723cf961d3e"))
+ocSuite = OptionCard("suite", "Expedition suite", "From €4,120 per person", Icon("crown", "travel"), false)
+ocSoldOut = OptionCard("owner", "Owner's suite", "Sold out", null, true)
+btns = Buttons([Button("Continue", @ToAssistant("Continue cabin booking"), "primary")])

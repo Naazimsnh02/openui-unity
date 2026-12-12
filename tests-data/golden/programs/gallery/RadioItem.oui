@@ -1,0 +1,9 @@
+// RadioItem: label, description and value for a subscription term choice.
+root = Stack([title, planForm])
+title = TextContent("Choose your billing term", "large-heavy")
+planForm = Form("billing", btns, [fTerm])
+fTerm = FormControl("Billing", RadioGroup("term", [rMonthly, rAnnual, rBiennial], "annual"))
+rMonthly = RadioItem("Monthly", "$24 per month, cancel anytime", "monthly")
+rAnnual = RadioItem("Annual", "$240 per year — save 17%", "annual")
+rBiennial = RadioItem("Two years", "$432 every 2 years — save 25%", "biennial")
+btns = Buttons([Button("Confirm", @ToAssistant("Confirm billing term"), "primary")])

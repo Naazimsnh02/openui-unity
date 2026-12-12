@@ -1,0 +1,89 @@
+{"t":1148,"text":"root = Stack([header,"}
+{"t":1391,"text":" form])\nheader = CardHeader(\"Create your account\", \"Sign up in less than a minute\")\nform ="}
+{"t":1441,"text":" Form(\"signup\", btns"}
+{"t":1491,"text":", [nameField, email"}
+{"t":1541,"text":"Field, passwordField, plan"}
+{"t":1591,"text":"Field, termsField])\nn"}
+{"t":1641,"text":"ameField = FormControl(\""}
+{"t":1691,"text":"Full"}
+{"t":1741,"text":" Name\", Input(\"name\", \""}
+{"t":1791,"text":"J"}
+{"t":1841,"text":"ane Doe\", \"text\","}
+{"t":1873,"text":" { required: true, minLength"}
+{"t":1941,"text":": 2 }))\nem"}
+{"t":1991,"text":"ailField = FormControl(\""}
+{"t":2041,"text":"Email\", Input(\"email\","}
+{"t":2091,"text":" \"you@example.com\", \""}
+{"t":2141,"text":"email\", { required: true, email"}
+{"t":2191,"text":": true }))\npassword"}
+{"t":2241,"text":"Field = FormControl(\""}
+{"t":2291,"text":"Password\", Input(\"password\", \""}
+{"t":2341,"text":"At"}
+{"t":2391,"text":" least 8 characters\", \""}
+{"t":2441,"text":"password\", { required: true, min"}
+{"t":2491,"text":"Length: 8 }),"}
+{"t":2522,"text":" \"Use "}
+{"t":2591,"text":"8+"}
+{"t":2641,"text":" characters with a"}
+{"t":2691,"text":" mix of letters and numb"}
+{"t":2741,"text":"ers\")\nplanField = Form"}
+{"t":2791,"text":"Control(\"Cho"}
+{"t":2841,"text":"ose a Plan\", planC"}
+{"t":2891,"text":"ards, \"You"}
+{"t":2941,"text":" can change your plan anytime"}
+{"t":2991,"text":"\")\nplanCards = Opt"}
+{"t":3041,"text":"ionCards(\"plan\", \""}
+{"t":3091,"text":"single\", [planFree, plan"}
+{"t":3141,"text":"Pro, planTeam],"}
+{"t":3191,"text":" { required: true }, \"free"}
+{"t":3241,"text":"\")\nplanFree = Opt"}
+{"t":3291,"text":"ionCard(\"free\", \""}
+{"t":3341,"text":"Free\", \"$0/m"}
+{"t":3391,"text":"o · Basic features\", fre"}
+{"t":3441,"text":"eIcon)\nfree"}
+{"t":3491,"text":"Icon = Icon(\""}
+{"t":3541,"text":"sprout\", \"n"}
+{"t":3591,"text":"ature\")\nplanPro = O"}
+{"t":3641,"text":"ptionCard(\"pro\","}
+{"t":3691,"text":" \"Pro\", \"$12"}
+{"t":3741,"text":"/mo · Advanced"}
+{"t":3791,"text":" tools\", proIcon)"}
+{"t":3841,"text":"\nproIcon = Ic"}
+{"t":3891,"text":"on(\"rocket\", \"t"}
+{"t":3941,"text":"ools\")\nplanTeam ="}
+{"t":3991,"text":" OptionCard(\"team\","}
+{"t":4041,"text":" \"Team\", \"$29"}
+{"t":4091,"text":"/mo · Collabo"}
+{"t":4141,"text":"ration\", teamIcon)"}
+{"t":4191,"text":"\nteamIcon ="}
+{"t":4241,"text":" Icon(\"users\", \"people\")"}
+{"t":4291,"text":"\ntermsField = FormContro"}
+{"t":4341,"text":"l(\"Terms\", term"}
+{"t":4391,"text":"sB"}
+{"t":4441,"text":"ox)\ntermsBox ="}
+{"t":4491,"text":" CheckBoxGro"}
+{"t":4542,"text":"up(\"terms\", [terms"}
+{"t":4592,"text":"Item], { required: true })"}
+{"t":4642,"text":"\ntermsItem = Che"}
+{"t":4692,"text":"ckBoxItem(\"I"}
+{"t":4742,"text":" agree to the Terms of"}
+{"t":4792,"text":" Service\","}
+{"t":4842,"text":" \"and"}
+{"t":4892,"text":" ac"}
+{"t":4942,"text":"knowledge the Privac"}
+{"t":4992,"text":"y Policy\", \"ac"}
+{"t":5042,"text":"ceptTerms\")"}
+{"t":5092,"text":"\nbtns = Buttons"}
+{"t":5142,"text":"([subm"}
+{"t":5192,"text":"itBtn, cancel"}
+{"t":5242,"text":"Btn])\nsubmitB"}
+{"t":5292,"text":"tn = Button(\"Create"}
+{"t":5342,"text":" Account\", @ToAss"}
+{"t":5392,"text":"istant(\"Submit signup"}
+{"t":5442,"text":"\""}
+{"t":5492,"text":"), \"primary\")\ncanc"}
+{"t":5542,"text":"elBtn = Button(\""}
+{"t":5592,"text":"Cancel\", @To"}
+{"t":5642,"text":"Assistant(\"Canc"}
+{"t":5692,"text":"el signup\"), \"second"}
+{"t":5716,"text":"ary\")"}

@@ -1,0 +1,3 @@
+$status = "open"
+tickets = Query("listTickets", {status: $status, limit: 20}, {rows: [{id: "T-1", title: "Login fails", priority: "high"}, {id: "T-2", title: "Typo on pricing page", priority: "low"}], total: 2})
+root = Stack([TextContent("Open tickets: " + tickets.total), Table([Col("ID", tickets.rows.id), Col("Title", tickets.rows.title), Col("Priority", @Each(tickets.rows, "t", Tag(t.priority, null, "sm", t.priority == "high" ? "danger" : "neutral")))])])

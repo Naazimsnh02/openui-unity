@@ -1,0 +1,176 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "TextContent",
+          "props": {
+            "text": "Create your Brightdesk account",
+            "size": "large-heavy"
+          }
+        },
+        {
+          "type": "Form",
+          "props": {
+            "name": "signup",
+            "buttons": {
+              "type": "Buttons",
+              "props": {
+                "buttons": [
+                  {
+                    "type": "Button",
+                    "props": {
+                      "label": "Start 14-day trial",
+                      "action": {
+                        "actions": [
+                          {
+                            "action": "ToAssistant",
+                            "args": [
+                              "Start trial"
+                            ]
+                          }
+                        ]
+                      },
+                      "variant": "primary"
+                    }
+                  }
+                ]
+              }
+            },
+            "fields": [
+              {
+                "type": "FormControl",
+                "props": {
+                  "label": "Username",
+                  "input": {
+                    "type": "Input",
+                    "props": {
+                      "name": "username",
+                      "placeholder": "e.g. alex.chen",
+                      "type": "text",
+                      "rules": {
+                        "required": true,
+                        "minLength": 3,
+                        "maxLength": 24,
+                        "pattern": "^[a-z0-9._]+$"
+                      },
+                      "value": {
+                        "$binding": "$username"
+                      }
+                    }
+                  },
+                  "hint": "Lowercase letters, digits, dots and underscores"
+                }
+              },
+              {
+                "type": "FormControl",
+                "props": {
+                  "label": "Work email",
+                  "input": {
+                    "type": "Input",
+                    "props": {
+                      "name": "email",
+                      "placeholder": "alex@company.com",
+                      "type": "email",
+                      "rules": {
+                        "required": true,
+                        "email": true
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "type": "FormControl",
+                "props": {
+                  "label": "Password",
+                  "input": {
+                    "type": "Input",
+                    "props": {
+                      "name": "password",
+                      "placeholder": "At least 12 characters",
+                      "type": "password",
+                      "rules": {
+                        "required": true,
+                        "minLength": 12
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "type": "FormControl",
+                "props": {
+                  "label": "Seats",
+                  "input": {
+                    "type": "Input",
+                    "props": {
+                      "name": "seats",
+                      "placeholder": "5",
+                      "type": "number",
+                      "rules": {
+                        "numeric": true,
+                        "min": 1,
+                        "max": 500
+                      }
+                    }
+                  },
+                  "hint": "Billed at $12 per seat per month"
+                }
+              },
+              {
+                "type": "FormControl",
+                "props": {
+                  "label": "Company website",
+                  "input": {
+                    "type": "Input",
+                    "props": {
+                      "name": "website",
+                      "placeholder": "https://",
+                      "type": "url",
+                      "rules": {
+                        "url": true
+                      },
+                      "value": {
+                        "$binding": "$website"
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "type": "FormControl",
+                "props": {
+                  "label": "Promo code",
+                  "input": {
+                    "type": "Input",
+                    "props": {
+                      "name": "promo"
+                    }
+                  }
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "TextContent",
+          "props": {
+            "text": "Your profile URL: brightdesk.app/u/alex.chen",
+            "size": "small"
+          }
+        }
+      ]
+    }
+  },
+  "errors": [],
+  "errorObjects": [],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": false,
+  "state": {
+    "$username": "alex.chen",
+    "$website": ""
+  }
+}

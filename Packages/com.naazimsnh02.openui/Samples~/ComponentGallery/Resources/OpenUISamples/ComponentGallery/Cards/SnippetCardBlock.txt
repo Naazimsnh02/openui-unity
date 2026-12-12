@@ -1,0 +1,12 @@
+// SnippetCardBlock: grid layout, responsive on and off, a shared action, numeric and string gap.
+root = Stack([header, kpis, factsHeader, facts])
+header = InlineHeader("Store performance", "Shopify · December 1–13, 2024")
+kpis = SnippetCardBlock([k1, k2, k3, k4], "grid", true, @ToAssistant("Break down store performance by channel"), 12)
+k1 = SnippetCardItem("revenue", IconText(Icon("circle-dollar-sign", "finance"), "success", "m", "Revenue", "Month to date"), BoldText("number", "$184,920", "+12.4%", "metric"))
+k2 = SnippetCardItem("orders", IconText(Icon("shopping-cart", "shopping"), "info", "m", "Orders", "Month to date"), BoldText("number", "2,318", "+6.1%", "metric"))
+k3 = SnippetCardItem("aov", IconText(Icon("receipt", "finance"), "neutral", "m", "Avg. order value", "Per checkout"), BoldText("number", "$79.77", "+5.9%", "metric"))
+k4 = SnippetCardItem("returns", IconText(Icon("undo-2", "arrows"), "danger", "m", "Return rate", "Rolling 30 days"), BoldText("number", "4.2%", "-0.8%", "metric"))
+factsHeader = InlineHeader("Fulfilment", "Warehouse Reno-02")
+facts = SnippetCardBlock([f1, f2], "grid", false, null, "s")
+f1 = SnippetCardItem("ship-time", ImageText("https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?w=96", "Warehouse shelves", "Avg. ship time"), Text("number", "1.6 days"))
+f2 = SnippetCardItem("backlog", ImageText("https://images.unsplash.com/photo-1566576721346-d4a3b4eaeb55?w=96", "Packed boxes", "Unshipped orders"), Text("number", "37"))

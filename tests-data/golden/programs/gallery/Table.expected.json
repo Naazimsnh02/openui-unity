@@ -1,0 +1,204 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "TextContent",
+          "props": {
+            "text": "Open opportunities · Q1 2025 pipeline",
+            "size": "large-heavy"
+          }
+        },
+        {
+          "type": "Table",
+          "props": {
+            "columns": [
+              {
+                "type": "Col",
+                "props": {
+                  "label": "Account",
+                  "data": [
+                    "Globex Corp",
+                    "Initech",
+                    "Umbrella Health",
+                    "Stark Logistics"
+                  ]
+                }
+              },
+              {
+                "type": "Col",
+                "props": {
+                  "label": "Owner",
+                  "data": [
+                    "Priya Shah",
+                    "Marco Rossi",
+                    "Priya Shah",
+                    "Lena Fischer"
+                  ],
+                  "type": "string"
+                }
+              },
+              {
+                "type": "Col",
+                "props": {
+                  "label": "Amount ($)",
+                  "data": [
+                    184000,
+                    92500,
+                    310000,
+                    47800
+                  ],
+                  "type": "number"
+                }
+              },
+              {
+                "type": "Col",
+                "props": {
+                  "label": "Close",
+                  "data": [
+                    "2025-02-14",
+                    "2025-03-03",
+                    "2025-03-28",
+                    "2025-01-31"
+                  ]
+                }
+              },
+              {
+                "type": "Col",
+                "props": {
+                  "label": "Stage",
+                  "data": [
+                    {
+                      "type": "Tag",
+                      "props": {
+                        "text": "Commit",
+                        "size": "sm",
+                        "variant": "success"
+                      }
+                    },
+                    {
+                      "type": "Tag",
+                      "props": {
+                        "text": "Best case",
+                        "size": "sm",
+                        "variant": "info"
+                      }
+                    },
+                    {
+                      "type": "Tag",
+                      "props": {
+                        "text": "Commit",
+                        "size": "sm",
+                        "variant": "success"
+                      }
+                    },
+                    {
+                      "type": "Tag",
+                      "props": {
+                        "text": "Pipeline",
+                        "size": "sm",
+                        "variant": "info"
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "type": "Col",
+                "props": {
+                  "label": "",
+                  "data": [
+                    {
+                      "type": "Button",
+                      "props": {
+                        "label": "Open",
+                        "action": {
+                          "actions": [
+                            {
+                              "action": "ToAssistant",
+                              "args": [
+                                "Open deal Globex Corp"
+                              ]
+                            }
+                          ]
+                        },
+                        "variant": "tertiary",
+                        "type": "normal",
+                        "size": "small"
+                      }
+                    },
+                    {
+                      "type": "Button",
+                      "props": {
+                        "label": "Open",
+                        "action": {
+                          "actions": [
+                            {
+                              "action": "ToAssistant",
+                              "args": [
+                                "Open deal Initech"
+                              ]
+                            }
+                          ]
+                        },
+                        "variant": "tertiary",
+                        "type": "normal",
+                        "size": "small"
+                      }
+                    },
+                    {
+                      "type": "Button",
+                      "props": {
+                        "label": "Open",
+                        "action": {
+                          "actions": [
+                            {
+                              "action": "ToAssistant",
+                              "args": [
+                                "Open deal Umbrella Health"
+                              ]
+                            }
+                          ]
+                        },
+                        "variant": "tertiary",
+                        "type": "normal",
+                        "size": "small"
+                      }
+                    },
+                    {
+                      "type": "Button",
+                      "props": {
+                        "label": "Open",
+                        "action": {
+                          "actions": [
+                            {
+                              "action": "ToAssistant",
+                              "args": [
+                                "Open deal Stark Logistics"
+                              ]
+                            }
+                          ]
+                        },
+                        "variant": "tertiary",
+                        "type": "normal",
+                        "size": "small"
+                      }
+                    }
+                  ],
+                  "type": "action"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "errors": [],
+  "errorObjects": [],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": false,
+  "state": {}
+}

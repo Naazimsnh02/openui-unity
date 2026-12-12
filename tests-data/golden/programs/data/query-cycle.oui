@@ -1,0 +1,3 @@
+a = Query("first", {x: b.value}, {value: 1})
+b = Query("second", {x: a.value}, {value: 2})
+root = Stack([TextContent("a=" + a.value + " b=" + b.value)])

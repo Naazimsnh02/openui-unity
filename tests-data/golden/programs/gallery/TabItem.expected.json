@@ -1,0 +1,200 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "TextContent",
+          "props": {
+            "text": "2024/25 standings after matchday 16",
+            "size": "large-heavy"
+          }
+        },
+        {
+          "type": "Tabs",
+          "props": {
+            "items": [
+              {
+                "type": "TabItem",
+                "props": {
+                  "value": "epl",
+                  "trigger": "Premier League",
+                  "content": [
+                    {
+                      "type": "InlineHeader",
+                      "props": {
+                        "heading": "Premier League",
+                        "description": "Top 4"
+                      }
+                    },
+                    {
+                      "type": "Table",
+                      "props": {
+                        "columns": [
+                          {
+                            "type": "Col",
+                            "props": {
+                              "label": "Club",
+                              "data": [
+                                "Liverpool",
+                                "Chelsea",
+                                "Arsenal",
+                                "Nottingham Forest"
+                              ]
+                            }
+                          },
+                          {
+                            "type": "Col",
+                            "props": {
+                              "label": "Pts",
+                              "data": [
+                                39,
+                                35,
+                                33,
+                                31
+                              ],
+                              "type": "number"
+                            }
+                          },
+                          {
+                            "type": "Col",
+                            "props": {
+                              "label": "GD",
+                              "data": [
+                                21,
+                                18,
+                                15,
+                                4
+                              ],
+                              "type": "number"
+                            }
+                          }
+                        ]
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "type": "TabItem",
+                "props": {
+                  "value": "laliga",
+                  "trigger": "La Liga",
+                  "content": [
+                    {
+                      "type": "InlineHeader",
+                      "props": {
+                        "heading": "La Liga",
+                        "description": "Top 4"
+                      }
+                    },
+                    {
+                      "type": "Table",
+                      "props": {
+                        "columns": [
+                          {
+                            "type": "Col",
+                            "props": {
+                              "label": "Club",
+                              "data": [
+                                "Atlético Madrid",
+                                "Barcelona",
+                                "Real Madrid",
+                                "Athletic Club"
+                              ]
+                            }
+                          },
+                          {
+                            "type": "Col",
+                            "props": {
+                              "label": "Pts",
+                              "data": [
+                                38,
+                                38,
+                                37,
+                                32
+                              ],
+                              "type": "number"
+                            }
+                          },
+                          {
+                            "type": "Col",
+                            "props": {
+                              "label": "GD",
+                              "data": [
+                                21,
+                                29,
+                                21,
+                                12
+                              ],
+                              "type": "number"
+                            }
+                          }
+                        ]
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "type": "TabItem",
+                "props": {
+                  "value": "bundesliga",
+                  "trigger": "Bundesliga",
+                  "content": [
+                    {
+                      "type": "InlineHeader",
+                      "props": {
+                        "heading": "Bundesliga",
+                        "description": "Top 4"
+                      }
+                    },
+                    {
+                      "type": "BarChart",
+                      "props": {
+                        "labels": [
+                          "Bayern",
+                          "Leverkusen",
+                          "Frankfurt",
+                          "Leipzig"
+                        ],
+                        "series": [
+                          {
+                            "type": "Series",
+                            "props": {
+                              "category": "Points",
+                              "values": [
+                                36,
+                                32,
+                                30,
+                                27
+                              ]
+                            }
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "type": "TextCallout",
+                      "props": {
+                        "variant": "info",
+                        "title": "Winter break",
+                        "description": "Bundesliga resumes 10 January 2025."
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "errors": [],
+  "errorObjects": [],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": false,
+  "state": {}
+}

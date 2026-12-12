@@ -1,0 +1,303 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "InlineHeader",
+          "props": {
+            "heading": "System status",
+            "description": "us-east-1 · 13 Dec 2024 14:02 UTC"
+          }
+        },
+        {
+          "type": "SnippetCardBlock",
+          "props": {
+            "items": [
+              {
+                "type": "SnippetCardItem",
+                "props": {
+                  "id": "api",
+                  "lhs": {
+                    "type": "IconText",
+                    "props": {
+                      "icon": {
+                        "type": "Icon",
+                        "props": {
+                          "name": "server",
+                          "category": "devices"
+                        }
+                      },
+                      "iconVariant": "neutral",
+                      "iconSize": "xs",
+                      "title": "API",
+                      "subtitle": "p95 182 ms",
+                      "bold": false,
+                      "layout": "horizontal"
+                    }
+                  },
+                  "rhs": {
+                    "type": "Text",
+                    "props": {
+                      "variant": "text",
+                      "value": "Operational",
+                      "subtextVariant": "text",
+                      "size": "sm"
+                    }
+                  }
+                }
+              },
+              {
+                "type": "SnippetCardItem",
+                "props": {
+                  "id": "db",
+                  "lhs": {
+                    "type": "IconText",
+                    "props": {
+                      "icon": {
+                        "type": "Icon",
+                        "props": {
+                          "name": "database",
+                          "category": "devices"
+                        }
+                      },
+                      "iconVariant": "info",
+                      "iconSize": "s",
+                      "title": "Database",
+                      "subtitle": "Replica lag 0.4 s",
+                      "bold": true,
+                      "layout": "horizontal"
+                    }
+                  },
+                  "rhs": {
+                    "type": "Text",
+                    "props": {
+                      "variant": "text",
+                      "value": "Operational",
+                      "subtextVariant": "text",
+                      "size": "sm"
+                    }
+                  }
+                }
+              },
+              {
+                "type": "SnippetCardItem",
+                "props": {
+                  "id": "queue",
+                  "lhs": {
+                    "type": "IconText",
+                    "props": {
+                      "icon": {
+                        "type": "Icon",
+                        "props": {
+                          "name": "layers",
+                          "category": "devices"
+                        }
+                      },
+                      "iconVariant": "success",
+                      "iconSize": "m",
+                      "title": "Job queue",
+                      "subtitle": "1,204 jobs/min",
+                      "bold": false,
+                      "layout": "vertical"
+                    }
+                  },
+                  "rhs": {
+                    "type": "Text",
+                    "props": {
+                      "variant": "text",
+                      "value": "Healthy",
+                      "subtextVariant": "text",
+                      "size": "sm"
+                    }
+                  }
+                }
+              },
+              {
+                "type": "SnippetCardItem",
+                "props": {
+                  "id": "cdn",
+                  "lhs": {
+                    "type": "IconText",
+                    "props": {
+                      "icon": {
+                        "type": "Icon",
+                        "props": {
+                          "name": "globe",
+                          "category": "network"
+                        }
+                      },
+                      "iconVariant": "warning",
+                      "iconSize": "l",
+                      "title": "CDN",
+                      "subtitle": "Elevated errors in São Paulo",
+                      "bold": true,
+                      "layout": "vertical"
+                    }
+                  },
+                  "rhs": {
+                    "type": "Text",
+                    "props": {
+                      "variant": "text",
+                      "value": "Degraded",
+                      "subtextVariant": "text",
+                      "size": "sm"
+                    }
+                  }
+                }
+              }
+            ],
+            "layout": "grid",
+            "responsive": true
+          }
+        },
+        {
+          "type": "SnippetCardBlock",
+          "props": {
+            "items": [
+              {
+                "type": "SnippetCardItem",
+                "props": {
+                  "id": "waf",
+                  "lhs": {
+                    "type": "IconText",
+                    "props": {
+                      "icon": {
+                        "type": "Icon",
+                        "props": {
+                          "name": "shield-x",
+                          "category": "security"
+                        }
+                      },
+                      "iconVariant": "danger",
+                      "iconSize": "xl",
+                      "title": "WAF",
+                      "subtitle": "312 blocked requests",
+                      "bold": false,
+                      "layout": "horizontal"
+                    }
+                  },
+                  "rhs": {
+                    "type": "Text",
+                    "props": {
+                      "variant": "text",
+                      "value": "Alerting",
+                      "subtextVariant": "text",
+                      "size": "sm"
+                    }
+                  }
+                }
+              },
+              {
+                "type": "SnippetCardItem",
+                "props": {
+                  "id": "certs",
+                  "lhs": {
+                    "type": "IconText",
+                    "props": {
+                      "icon": {
+                        "type": "Icon",
+                        "props": {
+                          "name": "lock",
+                          "category": "security"
+                        }
+                      },
+                      "iconVariant": "inverted",
+                      "iconSize": "sm",
+                      "title": "TLS certificates",
+                      "subtitle": "Renew in 41 days",
+                      "bold": false,
+                      "layout": "horizontal"
+                    }
+                  },
+                  "rhs": {
+                    "type": "Text",
+                    "props": {
+                      "variant": "text",
+                      "value": "OK",
+                      "subtextVariant": "text",
+                      "size": "sm"
+                    }
+                  }
+                }
+              },
+              {
+                "type": "SnippetCardItem",
+                "props": {
+                  "id": "keys",
+                  "lhs": {
+                    "type": "IconText",
+                    "props": {
+                      "icon": {
+                        "type": "Icon",
+                        "props": {
+                          "name": "key-round",
+                          "category": "security"
+                        }
+                      },
+                      "iconVariant": "filled",
+                      "iconSize": "md",
+                      "title": "API keys",
+                      "subtitle": "2 rotated today",
+                      "bold": false,
+                      "layout": "horizontal"
+                    }
+                  },
+                  "rhs": {
+                    "type": "Text",
+                    "props": {
+                      "variant": "text",
+                      "value": "OK",
+                      "subtextVariant": "text",
+                      "size": "sm"
+                    }
+                  }
+                }
+              },
+              {
+                "type": "SnippetCardItem",
+                "props": {
+                  "id": "audit",
+                  "lhs": {
+                    "type": "IconText",
+                    "props": {
+                      "icon": {
+                        "type": "Icon",
+                        "props": {
+                          "name": "scroll-text",
+                          "category": "security"
+                        }
+                      },
+                      "iconVariant": "soft",
+                      "iconSize": "lg",
+                      "title": "Audit log",
+                      "bold": false,
+                      "layout": "horizontal"
+                    }
+                  },
+                  "rhs": {
+                    "type": "Text",
+                    "props": {
+                      "variant": "text",
+                      "value": "Exported",
+                      "subtextVariant": "text",
+                      "size": "sm"
+                    }
+                  }
+                }
+              }
+            ],
+            "layout": "grid",
+            "responsive": true
+          }
+        }
+      ]
+    }
+  },
+  "errors": [],
+  "errorObjects": [],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": false,
+  "state": {}
+}

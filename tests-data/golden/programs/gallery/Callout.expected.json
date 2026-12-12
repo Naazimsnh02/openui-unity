@@ -1,0 +1,67 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "TextContent",
+          "props": {
+            "text": "Payroll run · December 2024",
+            "size": "large-heavy"
+          }
+        },
+        {
+          "type": "Callout",
+          "props": {
+            "variant": "info",
+            "title": "Payroll scheduled",
+            "description": "312 employees will be paid on Friday 20 Dec 2024."
+          }
+        },
+        {
+          "type": "Callout",
+          "props": {
+            "variant": "warning",
+            "title": "Missing tax forms",
+            "description": "4 new hires have not submitted a W-4."
+          }
+        },
+        {
+          "type": "Callout",
+          "props": {
+            "variant": "error",
+            "title": "Bank file rejected",
+            "description": "ACH file 2024-12-18-01 failed validation: routing number 02100002 is invalid."
+          }
+        },
+        {
+          "type": "Callout",
+          "props": {
+            "variant": "success",
+            "title": "Changes saved",
+            "description": "Bonus amounts updated for 27 employees.",
+            "visible": {
+              "$binding": "$saved"
+            }
+          }
+        },
+        {
+          "type": "Callout",
+          "props": {
+            "variant": "neutral",
+            "title": "Reminder",
+            "description": "Year-end W-2s are generated on 15 January 2025."
+          }
+        }
+      ]
+    }
+  },
+  "errors": [],
+  "errorObjects": [],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": false,
+  "state": {
+    "$saved": true
+  }
+}

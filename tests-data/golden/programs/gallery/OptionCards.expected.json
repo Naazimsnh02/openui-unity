@@ -1,0 +1,165 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "TextContent",
+          "props": {
+            "text": "Deploy a new server — Cloudline",
+            "size": "large-heavy"
+          }
+        },
+        {
+          "type": "Form",
+          "props": {
+            "name": "deploy",
+            "buttons": {
+              "type": "Buttons",
+              "props": {
+                "buttons": [
+                  {
+                    "type": "Button",
+                    "props": {
+                      "label": "Create server — $24/mo",
+                      "action": {
+                        "actions": [
+                          {
+                            "action": "ToAssistant",
+                            "args": [
+                              "Create server"
+                            ]
+                          }
+                        ]
+                      },
+                      "variant": "primary"
+                    }
+                  }
+                ]
+              }
+            },
+            "fields": [
+              {
+                "type": "FormControl",
+                "props": {
+                  "label": "Region",
+                  "input": {
+                    "type": "OptionCards",
+                    "props": {
+                      "name": "region",
+                      "type": "single",
+                      "items": [
+                        {
+                          "type": "OptionCard",
+                          "props": {
+                            "value": "fra1",
+                            "title": "Frankfurt",
+                            "subtitle": "fra1 · 12 ms",
+                            "topContent": {
+                              "type": "Icon",
+                              "props": {
+                                "name": "map-pin",
+                                "category": "travel"
+                              }
+                            }
+                          }
+                        },
+                        {
+                          "type": "OptionCard",
+                          "props": {
+                            "value": "nyc3",
+                            "title": "New York",
+                            "subtitle": "nyc3 · 89 ms",
+                            "topContent": {
+                              "type": "Icon",
+                              "props": {
+                                "name": "map-pin",
+                                "category": "travel"
+                              }
+                            }
+                          }
+                        }
+                      ],
+                      "rules": {
+                        "required": true
+                      },
+                      "defaultValue": "fra1"
+                    }
+                  }
+                }
+              },
+              {
+                "type": "FormControl",
+                "props": {
+                  "label": "Add-ons",
+                  "input": {
+                    "type": "OptionCards",
+                    "props": {
+                      "name": "addons",
+                      "type": "multiple",
+                      "items": [
+                        {
+                          "type": "OptionCard",
+                          "props": {
+                            "value": "backups",
+                            "title": "Daily backups",
+                            "subtitle": "+$4.80/mo",
+                            "topContent": {
+                              "type": "Icon",
+                              "props": {
+                                "name": "database-backup",
+                                "category": "tools"
+                              }
+                            }
+                          }
+                        },
+                        {
+                          "type": "OptionCard",
+                          "props": {
+                            "value": "monitoring",
+                            "title": "Monitoring",
+                            "subtitle": "Free",
+                            "topContent": {
+                              "type": "Icon",
+                              "props": {
+                                "name": "activity",
+                                "category": "tools"
+                              }
+                            }
+                          }
+                        }
+                      ],
+                      "defaultValue": [
+                        "monitoring"
+                      ]
+                    }
+                  }
+                }
+              },
+              {
+                "type": "FormControl",
+                "props": {
+                  "label": "Firewall preset",
+                  "input": {
+                    "type": "OptionCards",
+                    "props": {
+                      "name": "firewall",
+                      "type": "single",
+                      "items": []
+                    }
+                  }
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "errors": [],
+  "errorObjects": [],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": false,
+  "state": {}
+}

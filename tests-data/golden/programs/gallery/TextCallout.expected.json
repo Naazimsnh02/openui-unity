@@ -1,0 +1,61 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "TextCallout",
+          "props": {
+            "variant": "neutral",
+            "title": "Tip",
+            "description": "Press / to search across all 1,284 SKUs."
+          }
+        },
+        {
+          "type": "TextCallout",
+          "props": {
+            "variant": "info",
+            "title": "Restock arriving",
+            "description": "Container MSCU 7741203 docks in Hamburg on 23 Dec."
+          }
+        },
+        {
+          "type": "TextCallout",
+          "props": {
+            "variant": "warning",
+            "title": "Low stock",
+            "description": "Only 18 units of SKU HX-220 left at the Leeds warehouse."
+          }
+        },
+        {
+          "type": "TextCallout",
+          "props": {
+            "variant": "success",
+            "title": "Order shipped",
+            "description": "PO-55120 left Shenzhen on 14 Dec 2024."
+          }
+        },
+        {
+          "type": "TextCallout",
+          "props": {
+            "variant": "danger",
+            "title": "Recall notice",
+            "description": "Batch B-0921 of the travel kettle must be pulled from shelves."
+          }
+        },
+        {
+          "type": "TextCallout",
+          "props": {
+            "description": "Inventory counts are updated hourly."
+          }
+        }
+      ]
+    }
+  },
+  "errors": [],
+  "errorObjects": [],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": false,
+  "state": {}
+}

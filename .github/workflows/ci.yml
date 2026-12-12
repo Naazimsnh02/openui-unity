@@ -1,0 +1,151 @@
+# CI for openui-unity.
+#
+# Jobs that need no Unity license (always run):
+#   core        Builds OpenUI.Lang (netstandard2.1, C# 9, warnings as errors) and runs
+#               OpenUI.Lang.Tests under dotnet on Linux and Windows: conformance L1 59/59,
+#               interaction L2 12/12, differential goldens, prompt byte-parity.
+#   meta-check  Every package file has a tracked .meta (a git-URL install needs them), plus a
+#               secret scan.
+#   goldens     Regenerates the spec, prompts and goldens from the real @openuidev packages
+#               into a temp dir and byte-compares them with the committed files.
+#
+# Optional, only when the repository has Unity license secrets (see docs/DEVELOPMENT.md):
+#   unity       Unity EditMode tests through game-ci. Skipped (not failed) without a license.
+#
+# Action versions are pinned to commit SHAs (tag in the trailing comment).
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  DOTNET_CLI_TELEMETRY_OPTOUT: "1"
+  DOTNET_NOLOGO: "1"
+  OPENUI_TELEMETRY_DISABLED: "1"
+
+jobs:
+  core:
+    name: Core tests (dotnet, ${{ matrix.os }})
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-dotnet@0f4a354dd5547a28c70b7853dbd95d5b67886e73 # v6.1.0
+        with:
+          dotnet-version: "10.0.x"
+      - name: Build OpenUI.Lang (netstandard2.1, warnings as errors)
+        run: dotnet build dotnet/OpenUI.Lang -c Release -warnaserror
+      - name: Run OpenUI.Lang.Tests
+        run: >
+          dotnet test dotnet/OpenUI.Lang.Tests -c Release
+          --logger "trx;LogFileName=core-${{ matrix.os }}.trx"
+          --logger "console;verbosity=normal"
+          --results-directory TestResults
+      - name: Upload test results
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: core-tests-${{ matrix.os }}
+          path: TestResults/*.trx
+          if-no-files-found: ignore
+
+  meta-check:
+    name: Package .meta files and secret scan
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: check-meta
+        shell: pwsh
+        run: ./tools/check-meta.ps1
+      - name: Secret scan
+        shell: bash
+        run: |
+          if git grep -nIE 'sk-[A-Za-z0-9_-]{20,}|AKIA[0-9A-Z]{16}|gh[pousr]_[A-Za-z0-9]{30,}|-----BEGIN [A-Z ]*PRIVATE KEY-----' -- . ':!*.md'; then
+            echo "::error::Possible secret committed (see matches above)."
+            exit 1
+          fi
+          echo "secret scan: clean"
+
+  goldens:
+    name: Reference goldens up to date
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: tools/reference
+    env:
+      # The collation tables were generated under an en-* default locale (see ecma/README.md).
+      LANG: en_US.UTF-8
+      LC_ALL: en_US.UTF-8
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version-file: tools/reference/.nvmrc
+          cache: npm
+          cache-dependency-path: tools/reference/package-lock.json
+      - name: Node and ICU versions
+        run: node -e "console.log('node', process.versions.node, 'icu', process.versions.icu)"
+      - run: npm ci --no-audit --no-fund
+      - name: gen-spec --check
+        run: node gen-spec.mjs --check
+      - name: gen-prompt-options --check
+        run: node gen-prompt-options.mjs --check
+      - name: gen-golden --check
+        run: node gen-golden.mjs --check
+
+  unity-license:
+    name: Unity license available?
+    runs-on: ubuntu-latest
+    outputs:
+      available: ${{ steps.check.outputs.available }}
+    steps:
+      - id: check
+        env:
+          UNITY_LICENSE: ${{ secrets.UNITY_LICENSE }}
+        run: |
+          if [ -n "$UNITY_LICENSE" ]; then echo "available=true" >> "$GITHUB_OUTPUT"; else
+            echo "available=false" >> "$GITHUB_OUTPUT"
+            echo "::notice::UNITY_LICENSE secret not set: the Unity EditMode job is skipped (core tests still run)."
+          fi
+
+  unity:
+    name: Unity EditMode tests (game-ci)
+    needs: unity-license
+    if: needs.unity-license.outputs.available == 'true'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      checks: write # game-ci posts the test results as a check run
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: game-ci/unity-test-runner@fa6ced25861c16ef56187828c43f76d00df43a23 # v4.3.2
+        id: tests
+        env:
+          UNITY_LICENSE: ${{ secrets.UNITY_LICENSE }}
+          UNITY_EMAIL: ${{ secrets.UNITY_EMAIL }}
+          UNITY_PASSWORD: ${{ secrets.UNITY_PASSWORD }}
+        with:
+          projectPath: .
+          testMode: editmode
+          githubToken: ${{ secrets.GITHUB_TOKEN }}
+          checkName: Unity EditMode results
+      - name: Upload Unity results
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: unity-editmode-results
+          path: ${{ steps.tests.outputs.artifactsPath }}
+          if-no-files-found: ignore

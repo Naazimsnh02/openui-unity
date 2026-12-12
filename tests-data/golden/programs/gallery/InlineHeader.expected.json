@@ -1,0 +1,82 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "Card",
+          "props": {
+            "children": [
+              {
+                "type": "InlineHeader",
+                "props": {
+                  "heading": "Energy usage",
+                  "description": "Household meter 4471 · last 6 months"
+                }
+              },
+              {
+                "type": "BarChart",
+                "props": {
+                  "labels": [
+                    "Jul",
+                    "Aug",
+                    "Sep",
+                    "Oct",
+                    "Nov",
+                    "Dec"
+                  ],
+                  "series": [
+                    {
+                      "type": "Series",
+                      "props": {
+                        "category": "kWh",
+                        "values": [
+                          312,
+                          298,
+                          284,
+                          341,
+                          402,
+                          455
+                        ]
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "type": "InlineHeader",
+                "props": {
+                  "heading": "Tariff"
+                }
+              },
+              {
+                "type": "EntityList",
+                "props": {
+                  "rows": [
+                    {
+                      "left": "Plan",
+                      "right": "Green Flex 12M",
+                      "rightVariant": "text"
+                    },
+                    {
+                      "left": "Unit rate",
+                      "right": "€0.284 / kWh",
+                      "rightVariant": "number"
+                    }
+                  ],
+                  "size": "default"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "errors": [],
+  "errorObjects": [],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": false,
+  "state": {}
+}

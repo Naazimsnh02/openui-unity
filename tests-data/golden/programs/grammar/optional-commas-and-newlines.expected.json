@@ -1,0 +1,36 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "TextContent",
+          "props": {
+            "text": "one"
+          }
+        },
+        {
+          "type": "TextContent",
+          "props": {
+            "text": "two"
+          }
+        },
+        {
+          "type": "Tag",
+          "props": {
+            "text": "three",
+            "size": "sm",
+            "variant": "info"
+          }
+        }
+      ],
+      "direction": "column"
+    }
+  },
+  "errors": [],
+  "errorObjects": [],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": false,
+  "state": {}
+}

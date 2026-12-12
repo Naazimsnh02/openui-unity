@@ -1,0 +1,12 @@
+<!--
+  IL2CPP / managed code stripping (risk R15). The typed component API reads [OpenUIComponent] and
+  [Prop] by reflection, and the language core is plain reflection-free C#, so keep the package's
+  assemblies whole. Your own TypedComponent args classes live in your assembly: mark them
+  [UnityEngine.Scripting.Preserve] (class and fields), or register with the reflection-free path
+  Extend().Add("Name", schemaJson, () => new MyComponent()).
+-->
+<linker>
+  <assembly fullname="OpenUI.Lang" preserve="all"/>
+  <assembly fullname="OpenUI.UIToolkit" preserve="all"/>
+  <assembly fullname="OpenUI.Components" preserve="all"/>
+</linker>

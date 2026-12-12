@@ -1,0 +1,8 @@
+Here is your dashboard:
+
+```openui
+root = Stack([title])
+title = TextContent("Inside the fence", "large-heavy")
+```
+
+Let me know if you want changes.

@@ -1,0 +1,13 @@
+// ListBlock: numbered and image variants in default and small sizes, with and without item actions.
+root = Stack([header, chartCard, imageCard, compactCard])
+header = CardHeader("Top of the charts", "Global streams, week of 9 Dec 2024")
+chartCard = Card([InlineHeader("Top tracks", "Ranked by streams"), topTracks])
+topTracks = ListBlock([t1, t2, t3], "number", "default")
+t1 = ListItem("APT. — ROSÉ & Bruno Mars", "48.2M streams")
+t2 = ListItem("Die With A Smile — Lady Gaga", "41.7M streams")
+t3 = ListItem("Espresso — Sabrina Carpenter", "33.9M streams")
+imageCard = Card([InlineHeader("New albums", "Released this Friday"), albums])
+albums = ListBlock([a1, a2], "image")
+a1 = ListItem("GNX", "Kendrick Lamar · 12 tracks", {src: "https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=200", alt: "GNX album cover"}, "Play", @ToAssistant("Play GNX by Kendrick Lamar"))
+a2 = ListItem("Moon Music", "Coldplay · 10 tracks", {src: "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=200", alt: "Moon Music album cover"}, "Open", @OpenUrl("https://music.example.com/album/moon-music"))
+compactCard = Card([InlineHeader("Up next"), ListBlock([ListItem("Birds of a Feather", "Billie Eilish · 3:30"), ListItem("Good Luck, Babe!", "Chappell Roan · 3:38")], "number", "small")], "sunk")

@@ -1,0 +1,6 @@
+// Buttons: row (default and explicit) and column directions.
+root = Stack([title, Card([summary, rowBtns]), Card([TextContent("Need help with this order?"), colBtns], "sunk")])
+title = TextContent("Order #A-58213 shipped", "large-heavy")
+summary = TextContent("2× Merino Crew Sweater (Navy, M) · $178.00 · arriving Thu 16 Jan")
+rowBtns = Buttons([Button("Track package", @OpenUrl("https://track.example.com/A-58213"), "primary"), Button("View receipt", @ToAssistant("Show receipt for A-58213"), "secondary")], "row")
+colBtns = Buttons([Button("Start a return", @ToAssistant("Start a return for A-58213"), "secondary"), Button("Chat with support", @ToAssistant("Contact support"), "tertiary"), Button("Cancel order", @ToAssistant("Cancel order A-58213"), "primary", "destructive")], "column")

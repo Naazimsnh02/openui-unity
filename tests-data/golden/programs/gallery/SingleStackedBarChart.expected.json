@@ -1,0 +1,84 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "TextContent",
+          "props": {
+            "text": "Storage and survey breakdowns",
+            "size": "large-heavy"
+          }
+        },
+        {
+          "type": "Card",
+          "props": {
+            "children": [
+              {
+                "type": "CardHeader",
+                "props": {
+                  "title": "MacBook storage · 512 GB",
+                  "subtitle": "118 GB free"
+                }
+              },
+              {
+                "type": "SingleStackedBarChart",
+                "props": {
+                  "labels": [
+                    "Apps",
+                    "Photos",
+                    "Documents",
+                    "System",
+                    "Free"
+                  ],
+                  "values": [
+                    142,
+                    96,
+                    61,
+                    95,
+                    118
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "Card",
+          "props": {
+            "children": [
+              {
+                "type": "CardHeader",
+                "props": {
+                  "title": "Customer survey (n = 2,140)",
+                  "subtitle": "How likely are you to recommend us?"
+                }
+              },
+              {
+                "type": "SingleStackedBarChart",
+                "props": {
+                  "labels": [
+                    "Promoters",
+                    "Passives",
+                    "Detractors"
+                  ],
+                  "values": [
+                    1284,
+                    556,
+                    300
+                  ]
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "errors": [],
+  "errorObjects": [],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": false,
+  "state": {}
+}

@@ -1,0 +1,212 @@
+{"meta":{"slug":"briefing","prompt":"Brief me on tonight's salvage run: the objective, threat level and weather, the crew on shift as a table, and tags for the key conditions.","model":"claude-opus-5-5","stop_reason":"end_turn","fallbacks":0,"history_turns":0,"input_tokens":51,"output_tokens":1434,"recorded":"2026-12-12"}}
+{"t":3106,"text":"root = Stack([header"}
+{"t":3156,"text":", objective, cond"}
+{"t":3206,"text":"Block, crewHe"}
+{"t":3256,"text":"ader, crewTable, t"}
+{"t":3306,"text":"agH"}
+{"t":3356,"text":"eader, conditionTags"}
+{"t":3406,"text":", dro"}
+{"t":3456,"text":"neHeader, dro"}
+{"t":3506,"text":"neList, actions])\nt"}
+{"t":3556,"text":"ele = Query(\"get_dr"}
+{"t":3606,"text":"one_telemetry\", {"}
+{"t":3656,"text":"}, {call"}
+{"t":3706,"text":"sign: \"R"}
+{"t":3756,"text":"AVEN-1\", status"}
+{"t":3806,"text":": \"DOCKED\","}
+{"t":3856,"text":" altitude_m: 0"}
+{"t":3906,"text":", speed_ms: "}
+{"t":3956,"text":"0, battery_pct:"}
+{"t":4006,"text":" 0"}
+{"t":4056,"text":", hull_pct: "}
+{"t":4106,"text":"0, signal_pct:"}
+{"t":4156,"text":" 0, thruster_tem"}
+{"t":4206,"text":"p_c: 0, history"}
+{"t":4256,"text":": []}, 10"}
+{"t":4306,"text":")\nheader = C"}
+{"t":4356,"text":"ardHeader(\"N"}
+{"t":4406,"text":"IGHT R"}
+{"t":4456,"text":"UN "}
+{"t":4506,"text":"0"}
+{"t":4556,"text":"417"}
+{"t":4606,"text":" //"}
+{"t":4656,"text":" BRIEFING\", \""}
+{"t":4700,"text":"Kepler-9c ·"}
+{"t":4749,"text":" Sh"}
+{"t":4805,"text":"ift"}
+{"t":4848,"text":" Delta · 22:40"}
+{"t":4899,"text":" "}
+{"t":4956,"text":"local"}
+{"t":5003,"text":"\")\nobjective = TextC"}
+{"t":5056,"text":"allout(\"info\", \""}
+{"t":5106,"text":"Objective\", \"Recover the"}
+{"t":5141,"text":" re"}
+{"t":5206,"text":"actor core from"}
+{"t":5256,"text":" the wre"}
+{"t":5296,"text":"ck of fre"}
+{"t":5343,"text":"ighter *Halcyon"}
+{"t":5406,"text":" Dr"}
+{"t":5456,"text":"ift*, down in Gr"}
+{"t":5496,"text":"id K"}
+{"t":5556,"text":"-14 ("}
+{"t":5617,"text":"Crater V"}
+{"t":5646,"text":"ell"}
+{"t":5697,"text":", 3"}
+{"t":5739,"text":".2 km N"}
+{"t":5806,"text":"E"}
+{"t":5856,"text":" of"}
+{"t":5906,"text":" Pad 1). Sec"}
+{"t":5956,"text":"ondary: t"}
+{"t":6006,"text":"ag any int"}
+{"t":6039,"text":"act c"}
+{"t":6107,"text":"argo p"}
+{"t":6157,"text":"ods for a"}
+{"t":6207,"text":" morning pickup.\")"}
+{"t":6257,"text":"\ncondBlock = Snipp"}
+{"t":6307,"text":"etCardBlock([c"}
+{"t":6339,"text":"Threat, cWeather"}
+{"t":6407,"text":", cTemp, cV"}
+{"t":6457,"text":"is])\ncThreat ="}
+{"t":6507,"text":" SnippetCardItem"}
+{"t":6557,"text":"(\"threat\", IconText("}
+{"t":6607,"text":"Icon(\"shield-al"}
+{"t":6639,"text":"ert\", \"security"}
+{"t":6707,"text":"\"), \"warning\", \"m"}
+{"t":6757,"text":"\", \"Threat\", \""}
+{"t":6807,"text":"Scavenger p"}
+{"t":6857,"text":"ings,"}
+{"t":6907,"text":" 2 s"}
+{"t":6939,"text":"ect"}
+{"t":7007,"text":"ors out"}
+{"t":7057,"text":"\""}
+{"t":7107,"text":"), BoldText(\"text"}
+{"t":7157,"text":"\", \"A"}
+{"t":7207,"text":"MBER\"))\ncW"}
+{"t":7239,"text":"eather = SnippetC"}
+{"t":7307,"text":"ardItem(\"weather\", I"}
+{"t":7357,"text":"conText(Icon(\"sn"}
+{"t":7407,"text":"owflake\", \"weather\""}
+{"t":7457,"text":"), \"info"}
+{"t":7507,"text":"\", \"m\", \"Weather"}
+{"t":7557,"text":"\", \"C"}
+{"t":7607,"text":"ryo-squ"}
+{"t":7657,"text":"all from"}
+{"t":7707,"text":" the"}
+{"t":7757,"text":" west"}
+{"t":7807,"text":"\"), BoldText(\"text"}
+{"t":7839,"text":"\", \"Gusts 18"}
+{"t":7907,"text":" m/s\"))\nc"}
+{"t":7957,"text":"Temp = Snippet"}
+{"t":8007,"text":"CardItem(\"temp\","}
+{"t":8057,"text":" IconText(Icon(\""}
+{"t":8107,"text":"thermometer-"}
+{"t":8157,"text":"snowflake\", \"weather"}
+{"t":8207,"text":"\"), \"info"}
+{"t":8257,"text":"\", \"m\", \"Surface"}
+{"t":8307,"text":" Temp\", \"Fal"}
+{"t":8357,"text":"ls"}
+{"t":8407,"text":" after 01:00\"), B"}
+{"t":8457,"text":"oldText(\"number\", \"-"}
+{"t":8507,"text":"142 °C\"))\nc"}
+{"t":8558,"text":"Vis = SnippetC"}
+{"t":8608,"text":"ardItem(\"vis\", I"}
+{"t":8658,"text":"conText(Icon(\"e"}
+{"t":8708,"text":"ye-"}
+{"t":8758,"text":"off\", \"we"}
+{"t":8808,"text":"ather\"), \"ne"}
+{"t":8858,"text":"utral\", \"m\", \""}
+{"t":8908,"text":"Visibility\", \"Ice"}
+{"t":8958,"text":" ha"}
+{"t":9008,"text":"ze in the crater\"), B"}
+{"t":9058,"text":"oldText(\"number\", \"400"}
+{"t":9108,"text":" m\"))\ncrewH"}
+{"t":9158,"text":"eader = InlineHe"}
+{"t":9208,"text":"ader(\"Crew on Sh"}
+{"t":9258,"text":"ift\", \"Shift Del"}
+{"t":9308,"text":"ta ro"}
+{"t":9358,"text":"ster\")\ncrewTable ="}
+{"t":9408,"text":" Table([Col(\"Name"}
+{"t":9458,"text":"\", crewNames), Col"}
+{"t":9508,"text":"(\"Role\", crewRo"}
+{"t":9558,"text":"les), Col(\"Station\","}
+{"t":9608,"text":" crewStations)])\ncr"}
+{"t":9658,"text":"ewNames = [\"C"}
+{"t":9708,"text":"mdr. Il"}
+{"t":9758,"text":"s"}
+{"t":9808,"text":"a Var"}
+{"t":9858,"text":"ga\", \"Tomas"}
+{"t":9908,"text":" Okafor\", \"R"}
+{"t":9958,"text":"h"}
+{"t":10008,"text":"ee"}
+{"t":10058,"text":" J"}
+{"t":10108,"text":"un-ho\", \"M"}
+{"t":10158,"text":"ara Qu"}
+{"t":10208,"text":"ill"}
+{"t":10258,"text":"\""}
+{"t":10308,"text":"]\ncrewRoles ="}
+{"t":10358,"text":" [\"Shift L"}
+{"t":10408,"text":"ead\", \"Drone T"}
+{"t":10458,"text":"ech\", \"Com"}
+{"t":10508,"text":"ms /"}
+{"t":10558,"text":" N"}
+{"t":10608,"text":"av\", \"Medic\"]"}
+{"t":10658,"text":"\ncrewStations = [\""}
+{"t":10708,"text":"Ops De"}
+{"t":10758,"text":"ck\", \"Pad 1"}
+{"t":10808,"text":" Hangar\", \""}
+{"t":10858,"text":"Tower"}
+{"t":10908,"text":" Rel"}
+{"t":10958,"text":"ay\", \"Med"}
+{"t":11009,"text":" Bay\"]\ntag"}
+{"t":11059,"text":"Header = InlineH"}
+{"t":11109,"text":"eader(\"Key Condit"}
+{"t":11159,"text":"ions\")"}
+{"t":11209,"text":"\nconditionTags = T"}
+{"t":11259,"text":"agBlock([\"Low"}
+{"t":11309,"text":" Visibility\", \"High"}
+{"t":11359,"text":" Win"}
+{"t":11409,"text":"ds\", \"Scavenger"}
+{"t":11459,"text":" Activity\", \"Ice"}
+{"t":11509,"text":" on"}
+{"t":11559,"text":" P"}
+{"t":11609,"text":"ads"}
+{"t":11659,"text":"\", \"Com"}
+{"t":11709,"text":"ms Drop"}
+{"t":11759,"text":"outs"}
+{"t":11809,"text":" Lik"}
+{"t":11859,"text":"ely\", \"Night "}
+{"t":11909,"text":"Ops\"], \"md\")\ndro"}
+{"t":11959,"text":"neHeader = Inline"}
+{"t":12009,"text":"Header(\"RAVE"}
+{"t":12059,"text":"N-1 Readiness"}
+{"t":12111,"text":"\", \"Live telemetry"}
+{"t":12161,"text":"\")"}
+{"t":12211,"text":"\ndroneList = Entity"}
+{"t":12261,"text":"List([{left: \"Status"}
+{"t":12311,"text":"\", right: tele.status}"}
+{"t":12361,"text":", {left: \"Battery"}
+{"t":12411,"text":"\", right: t"}
+{"t":12461,"text":"ele.battery_pct +"}
+{"t":12511,"text":" \"%\", rightVariant"}
+{"t":12561,"text":": \"number\"}, {left"}
+{"t":12612,"text":": \"Hull\", right:"}
+{"t":12662,"text":" tele.hull_pct"}
+{"t":12712,"text":" + \"%\", rightVari"}
+{"t":12762,"text":"ant: \"number\"}, {"}
+{"t":12812,"text":"left: \"Signal\", right"}
+{"t":12862,"text":": tele.signal_p"}
+{"t":12912,"text":"ct + \"%\", rightV"}
+{"t":12962,"text":"ariant: \"number\"}],"}
+{"t":13013,"text":" \"default\")\nactions ="}
+{"t":13063,"text":" Buttons([Button(\""}
+{"t":13113,"text":"Configure Loadout\", @"}
+{"t":13163,"text":"ToAssistant(\""}
+{"t":13213,"text":"Open the loadout form for R"}
+{"t":13263,"text":"AVEN-1 "}
+{"t":13313,"text":"for t"}
+{"t":13363,"text":"onight's run\"), \"prim"}
+{"t":13413,"text":"ary\"), Button(\"Ref"}
+{"t":13463,"text":"resh Tel"}
+{"t":13513,"text":"emetry\", @Run("}
+{"t":13563,"text":"tele), \"secondary\")"}
+{"t":13613,"text":"])"}

@@ -1,0 +1,8 @@
+{
+  "name": "OpenUI.Lang",
+  "rootNamespace": "OpenUI.Lang",
+  "references": [],
+  "noEngineReferences": true,
+  "allowUnsafeCode": false,
+  "autoReferenced": true
+}

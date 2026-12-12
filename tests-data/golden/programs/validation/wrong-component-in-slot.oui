@@ -1,0 +1,1 @@
+root = Stack([Tabs([TextContent("not a TabItem"), TabItem("ok", "OK", [TextContent("fine")])]), Buttons([Tag("not a button")])])

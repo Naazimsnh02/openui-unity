@@ -1,0 +1,9 @@
+// Steps: an onboarding checklist for a new healthcare clinic account.
+root = Stack([title, steps, cta])
+title = TextContent("Set up Riverside Family Clinic", "large-heavy")
+steps = Steps([s1, s2, s3, s4])
+s1 = StepsItem("Verify your NPI", "Enter the clinic's 10-digit National Provider Identifier (e.g. 1457389201).")
+s2 = StepsItem("Connect your EHR", "Epic, Cerner and athenahealth are supported; setup takes about 15 minutes.")
+s3 = StepsItem("Invite staff", "Add 12 providers and 30 front-desk users from a CSV.")
+s4 = StepsItem("Go live", "Patients can book online from Monday 6 January 2025.")
+cta = Buttons([Button("Start setup", @ToAssistant("Start clinic setup"), "primary")])

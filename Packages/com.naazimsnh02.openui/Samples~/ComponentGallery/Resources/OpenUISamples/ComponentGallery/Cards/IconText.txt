@@ -1,0 +1,13 @@
+// IconText: all eight icon variants and icon sizes, bold, horizontal and vertical layouts, with and without subtitle.
+root = Stack([header, health, security])
+header = InlineHeader("System status", "us-east-1 · 13 Dec 2024 14:02 UTC")
+health = SnippetCardBlock([a, b, c, d])
+a = SnippetCardItem("api", IconText(Icon("server", "devices"), "neutral", "xs", "API", "p95 182 ms", false, "horizontal"), Text("text", "Operational"))
+b = SnippetCardItem("db", IconText(Icon("database", "devices"), "info", "s", "Database", "Replica lag 0.4 s", true, "horizontal"), Text("text", "Operational"))
+c = SnippetCardItem("queue", IconText(Icon("layers", "devices"), "success", "m", "Job queue", "1,204 jobs/min", false, "vertical"), Text("text", "Healthy"))
+d = SnippetCardItem("cdn", IconText(Icon("globe", "network"), "warning", "l", "CDN", "Elevated errors in São Paulo", true, "vertical"), Text("text", "Degraded"))
+security = SnippetCardBlock([e, f, g, h])
+e = SnippetCardItem("waf", IconText(Icon("shield-x", "security"), "danger", "xl", "WAF", "312 blocked requests"), Text("text", "Alerting"))
+f = SnippetCardItem("certs", IconText(Icon("lock", "security"), "inverted", "sm", "TLS certificates", "Renew in 41 days"), Text("text", "OK"))
+g = SnippetCardItem("keys", IconText(Icon("key-round", "security"), "filled", "md", "API keys", "2 rotated today"), Text("text", "OK"))
+h = SnippetCardItem("audit", IconText(Icon("scroll-text", "security"), "soft", "lg", "Audit log"), Text("text", "Exported"))

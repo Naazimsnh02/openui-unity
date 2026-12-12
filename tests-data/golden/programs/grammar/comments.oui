@@ -1,0 +1,5 @@
+// leading comment
+root = Stack([a, b]) // trailing comment
+# hash comment
+a = TextContent("not // a comment inside a string")
+b = TextContent("nor # this one") # but this is

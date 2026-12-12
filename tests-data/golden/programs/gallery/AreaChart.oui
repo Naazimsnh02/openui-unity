@@ -1,0 +1,7 @@
+// AreaChart: linear, natural and step variants, axis labels and height.
+root = Stack([title, solar, storage, grid])
+title = TextContent("Home energy · 18 Dec 2024", "large-heavy")
+hours = ["06:00", "08:00", "10:00", "12:00", "14:00", "16:00", "18:00"]
+solar = Card([CardHeader("Solar generation (kW)"), AreaChart(hours, [Series("PV output", [0.1, 1.2, 3.4, 4.6, 3.9, 1.5, 0.0])], "natural", "Time", "kW", 220)])
+storage = Card([CardHeader("Battery state of charge (%)"), AreaChart(hours, [Series("Battery", [42, 40, 55, 78, 96, 100, 88])], "linear", "Time", "%")])
+grid = Card([CardHeader("Grid import vs export (kW)"), AreaChart(hours, [Series("Import", [1.8, 1.1, 0, 0, 0, 0.4, 2.6]), Series("Export", [0, 0, 1.2, 2.9, 2.1, 0, 0])], "step", "Time", "kW", 200)])

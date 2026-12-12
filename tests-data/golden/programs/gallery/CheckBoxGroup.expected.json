@@ -1,0 +1,126 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "TextContent",
+          "props": {
+            "text": "Notification preferences",
+            "size": "large-heavy"
+          }
+        },
+        {
+          "type": "Form",
+          "props": {
+            "name": "consent",
+            "buttons": {
+              "type": "Buttons",
+              "props": {
+                "buttons": [
+                  {
+                    "type": "Button",
+                    "props": {
+                      "label": "Save preferences",
+                      "action": {
+                        "actions": [
+                          {
+                            "action": "ToAssistant",
+                            "args": [
+                              "Save notification preferences"
+                            ]
+                          }
+                        ]
+                      },
+                      "variant": "primary"
+                    }
+                  }
+                ]
+              }
+            },
+            "fields": [
+              {
+                "type": "FormControl",
+                "props": {
+                  "label": "Notify me by",
+                  "input": {
+                    "type": "CheckBoxGroup",
+                    "props": {
+                      "name": "notify",
+                      "items": [
+                        {
+                          "type": "CheckBoxItem",
+                          "props": {
+                            "label": "Email",
+                            "description": "Order updates and receipts",
+                            "name": "email",
+                            "defaultChecked": true
+                          }
+                        },
+                        {
+                          "type": "CheckBoxItem",
+                          "props": {
+                            "label": "SMS",
+                            "description": "Delivery-day texts to +49 151 2345 6789",
+                            "name": "sms"
+                          }
+                        }
+                      ],
+                      "value": {
+                        "$binding": "$notify"
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "type": "FormControl",
+                "props": {
+                  "label": "Legal",
+                  "input": {
+                    "type": "CheckBoxGroup",
+                    "props": {
+                      "name": "legal",
+                      "items": [
+                        {
+                          "type": "CheckBoxItem",
+                          "props": {
+                            "label": "I accept the Terms of Service",
+                            "description": "Version 3.2, updated 1 Dec 2024",
+                            "name": "tos"
+                          }
+                        },
+                        {
+                          "type": "CheckBoxItem",
+                          "props": {
+                            "label": "I agree to the Privacy Policy",
+                            "description": "How we handle your data",
+                            "name": "privacy"
+                          }
+                        }
+                      ],
+                      "rules": {
+                        "required": true
+                      }
+                    }
+                  }
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "errors": [],
+  "errorObjects": [],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": false,
+  "state": {
+    "$notify": {
+      "email": true,
+      "sms": false
+    }
+  }
+}

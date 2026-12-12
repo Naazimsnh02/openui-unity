@@ -1,0 +1,3 @@
+$title = ""
+save = Mutation("createTicket", {title: $title})
+root = Stack([TextContent("Status: " + save.status), save.status == "error" ? Callout("error", "Failed", save.error) : null, Button("Create", Action([@Run(save), @Reset($title)]), "primary")])

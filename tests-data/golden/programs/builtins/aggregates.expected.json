@@ -1,0 +1,58 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "EntityList",
+          "props": {
+            "rows": [
+              {
+                "left": "Sum",
+                "right": "51",
+                "rightVariant": "text"
+              },
+              {
+                "left": "Avg",
+                "right": "8.5",
+                "rightVariant": "text"
+              },
+              {
+                "left": "Min",
+                "right": "0",
+                "rightVariant": "text"
+              },
+              {
+                "left": "Max",
+                "right": "30",
+                "rightVariant": "text"
+              },
+              {
+                "left": "First",
+                "right": "12.5",
+                "rightVariant": "text"
+              },
+              {
+                "left": "Last",
+                "right": "30",
+                "rightVariant": "text"
+              },
+              {
+                "left": "Count",
+                "right": "6",
+                "rightVariant": "text"
+              }
+            ],
+            "size": "default"
+          }
+        }
+      ]
+    }
+  },
+  "errors": [],
+  "errorObjects": [],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": false,
+  "state": {}
+}

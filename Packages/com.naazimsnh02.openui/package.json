@@ -1,0 +1,60 @@
+{
+  "name": "com.naazimsnh02.openui",
+  "version": "0.1.0",
+  "displayName": "OpenUI for Unity",
+  "description": "Native Unity UI Toolkit renderer for OpenUI Lang, the generative UI language of OpenUI. Model answers stream in and draw as native UI Toolkit elements, updated in place as tokens arrive, with no WebView and no JavaScript. Includes an engine-free C# port of the language (parser, evaluator, state, actions, queries, prompts), all 82 standard components with charts and markdown, an SSE streaming client with provider presets, and deterministic replay for running without an API key.",
+  "unity": "6000.0",
+  "license": "MIT",
+  "keywords": [
+    "openui",
+    "openui-lang",
+    "generative-ui",
+    "genui",
+    "llm",
+    "ai",
+    "streaming",
+    "ui-toolkit",
+    "uitoolkit",
+    "renderer"
+  ],
+  "author": {
+    "name": "Naazimsnh02",
+    "url": "https://github.com/Naazimsnh02"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Naazimsnh02/openui-unity.git",
+    "directory": "Packages/com.naazimsnh02.openui"
+  },
+  "documentationUrl": "https://github.com/Naazimsnh02/openui-unity/blob/main/Packages/com.naazimsnh02.openui/Documentation~/index.md",
+  "changelogUrl": "https://github.com/Naazimsnh02/openui-unity/blob/main/Packages/com.naazimsnh02.openui/CHANGELOG.md",
+  "licensesUrl": "https://github.com/Naazimsnh02/openui-unity/blob/main/Packages/com.naazimsnh02.openui/LICENSE.md",
+  "dependencies": {
+    "com.unity.modules.uielements": "1.0.0",
+    "com.unity.modules.unitywebrequest": "1.0.0",
+    "com.unity.modules.unitywebrequesttexture": "1.0.0",
+    "com.unity.modules.imageconversion": "1.0.0"
+  },
+  "samples": [
+    {
+      "displayName": "Chat Demo",
+      "description": "A chat app whose answers render as native UI Toolkit while they stream. Live with ANTHROPIC_API_KEY (claude-opus-5-5); without a key it replays recorded answers with their real timing. Open ChatDemo.unity and press Play.",
+      "path": "Samples~/ChatDemo"
+    },
+    {
+      "displayName": "Component Gallery",
+      "description": "Browse all 82 standard components by group, with their OpenUI Lang source, a streaming replay and a dark/light switch.",
+      "path": "Samples~/ComponentGallery"
+    },
+    {
+      "displayName": "Custom Component",
+      "description": "Extend the standard library with your own C# components (a 3D ModelViewer and a Rating) and see them in the generated system prompt.",
+      "path": "Samples~/CustomComponent"
+    },
+    {
+      "displayName": "World Space Terminal",
+      "description": "Showcase: answers stream onto a world-space UI Toolkit panel (Unity 6.2+) on an in-game terminal; OpenUI state recolors a 3D hologram and a Mutation spends credits.",
+      "path": "Samples~/WorldSpaceTerminal"
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+root = Stack([TextContent("Line one\nLine two\t\"quoted\" \u00e9\u4e2d"), TextContent('single \'quoted\' and \\ backslash'), TextContent("emoji 😀 and unicode ü")])

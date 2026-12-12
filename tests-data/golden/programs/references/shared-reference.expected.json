@@ -1,0 +1,88 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "Stack",
+          "props": {
+            "children": [
+              {
+                "type": "Tag",
+                "props": {
+                  "text": "Shared",
+                  "size": "sm",
+                  "variant": "info"
+                }
+              },
+              {
+                "type": "TextContent",
+                "props": {
+                  "text": "Referenced three times"
+                }
+              }
+            ],
+            "direction": "row"
+          }
+        },
+        {
+          "type": "Stack",
+          "props": {
+            "children": [
+              {
+                "type": "Tag",
+                "props": {
+                  "text": "Shared",
+                  "size": "sm",
+                  "variant": "info"
+                }
+              },
+              {
+                "type": "TextContent",
+                "props": {
+                  "text": "Referenced three times"
+                }
+              }
+            ],
+            "direction": "row"
+          }
+        },
+        {
+          "type": "Card",
+          "props": {
+            "children": [
+              {
+                "type": "Stack",
+                "props": {
+                  "children": [
+                    {
+                      "type": "Tag",
+                      "props": {
+                        "text": "Shared",
+                        "size": "sm",
+                        "variant": "info"
+                      }
+                    },
+                    {
+                      "type": "TextContent",
+                      "props": {
+                        "text": "Referenced three times"
+                      }
+                    }
+                  ],
+                  "direction": "row"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "errors": [],
+  "errorObjects": [],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": false,
+  "state": {}
+}

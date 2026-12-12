@@ -1,0 +1,42 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "TextContent",
+          "props": {
+            "text": "Product launch · Aurora 14 laptop",
+            "size": "large-heavy"
+          }
+        },
+        {
+          "type": "ImageBlock",
+          "props": {
+            "src": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=1200",
+            "alt": "Aurora 14 open on a desk"
+          }
+        },
+        {
+          "type": "ImageBlock",
+          "props": {
+            "src": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=800"
+          }
+        },
+        {
+          "type": "TextContent",
+          "props": {
+            "text": "From $1,299 · 14\" OLED · 18 h battery · ships 9 January 2025",
+            "size": "small"
+          }
+        }
+      ]
+    }
+  },
+  "errors": [],
+  "errorObjects": [],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": false,
+  "state": {}
+}

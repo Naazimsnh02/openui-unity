@@ -1,0 +1,1595 @@
+{
+  "generatedBy": "tools/reference/gen-golden.mjs",
+  "library": "Packages/com.naazimsnh02.openui/Runtime/Components/Resources/OpenUI/openui-library.spec.json",
+  "streamingChunkSizes": [
+    7,
+    1,
+    3,
+    13
+  ],
+  "programs": [
+    {
+      "program": "expressions/arithmetic-and-concat",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "expressions/coercion-and-equality",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "expressions/logic-short-circuit",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "expressions/ternary-chains",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "expressions/multiline-ternary",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "expressions/member-and-index",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "expressions/unary-and-precedence",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "expressions/string-escapes",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "expressions/objects-and-keys",
+      "errors": 1,
+      "unresolved": 1,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "references/forward-refs",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "references/unresolved-refs",
+      "errors": 0,
+      "unresolved": 2,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "references/orphans",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 2,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "references/cycle",
+      "errors": 0,
+      "unresolved": 1,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "references/self-cycle",
+      "errors": 0,
+      "unresolved": 1,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "references/duplicate-later-wins",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "references/shared-reference",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "references/unresolved-in-component-slot",
+      "errors": 0,
+      "unresolved": 2,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "entry/root-not-first",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "entry/no-root-fallback",
+      "errors": 1,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "entry/no-root-at-all",
+      "errors": 1,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": false,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "entry/root-not-component",
+      "errors": 1,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": false,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "entry/root-wrong-component",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "entry/root-ternary-null",
+      "errors": 1,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": false,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "entry/empty-program",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": true,
+      "rendersRoot": false,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "entry/prose-only",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": false,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "state/declarations-and-defaults",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "state/default-expressions-order",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "state/bindings",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "state/binding-on-non-bindable-prop",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "state/set-reset-actions",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "data/query-defaults",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "data/query-no-defaults",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "data/query-refresh-and-chain",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "data/mutation-idle",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "data/run-query-and-mutation",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "data/inline-query-reserved",
+      "errors": 1,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "data/query-in-computed-expression",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true,
+      "upstreamWarnings": [
+        "[openui] Unexpected unmapped Comp node: Query"
+      ]
+    },
+    {
+      "program": "data/query-cycle",
+      "errors": 1,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "data/dollar-named-query",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "builtins/each-sort-filter-count",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "builtins/aggregates",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "builtins/rounding",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "builtins/sort-locale-and-mixed",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "builtins/filter-operators",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "builtins/each-nested-and-actions",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "builtins/unknown-function",
+      "errors": 3,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "builtins/runtime-error-to-string",
+      "errors": 1,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "builtins/builtin-without-at",
+      "errors": 0,
+      "unresolved": 1,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "validation/unknown-component",
+      "errors": 2,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "validation/type-mismatch-enum",
+      "errors": 3,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "validation/type-mismatch-scalar",
+      "errors": 4,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "validation/missing-required",
+      "errors": 3,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "validation/null-required",
+      "errors": 3,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "validation/excess-args",
+      "errors": 3,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "validation/bare-value-for-list",
+      "errors": 3,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "validation/data-in-component-slot",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "validation/wrong-component-in-slot",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "validation/null-optional-args",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "validation/invalid-array-items",
+      "errors": 2,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "validation/positional-colon-syntax",
+      "errors": 2,
+      "unresolved": 1,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "grammar/comments",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "grammar/fenced",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "grammar/fence-tag-on-open-line",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "grammar/multiple-fences-joined",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "grammar/optional-commas-and-newlines",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "grammar/junk-lines-skipped",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "grammar/negative-numbers-and-minus",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "grammar/crlf-line-endings",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "grammar/dangling-exponent",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "streaming/truncated-mid-string",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": true,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "streaming/truncated-mid-call",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": true,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "streaming/truncated-mid-escape",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": true,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "streaming/truncated-after-ternary-question",
+      "errors": 1,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": false,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "streaming/truncated-object",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": true,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "streaming/unclosed-fence",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "gallery/Stack",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "gallery/Tabs",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "gallery/TabItem",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "gallery/Accordion",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "gallery/AccordionItem",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "gallery/Steps",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "gallery/StepsItem",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "gallery/Carousel",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "gallery/Separator",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "gallery/Modal",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "gallery/Card",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "gallery/CardHeader",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "gallery/TextContent",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "gallery/MarkDownRenderer",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "gallery/Callout",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "gallery/TextCallout",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "gallery/Image",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "gallery/ImageBlock",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "gallery/ImageGallery",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "gallery/CodeBlock",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "gallery/InlineHeader",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "gallery/Table",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "gallery/Col",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "gallery/EditableTable",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "gallery/BarChart",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "gallery/LineChart",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "gallery/AreaChart",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "gallery/RadarChart",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "gallery/HorizontalBarChart",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "gallery/Series",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "gallery/PieChart",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "gallery/RadialChart",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "gallery/SingleStackedBarChart",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "gallery/Slice",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "gallery/ScatterChart",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "gallery/ScatterSeries",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "gallery/Point",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "gallery/Form",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "gallery/FormControl",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "gallery/Label",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "gallery/Input",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "gallery/TextArea",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "gallery/Select",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "gallery/SelectItem",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "gallery/DatePicker",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "gallery/Slider",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "gallery/CheckBoxGroup",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "gallery/CheckBoxItem",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "gallery/RadioGroup",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "gallery/RadioItem",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "gallery/SwitchGroup",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "gallery/SwitchItem",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "gallery/Chips",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "gallery/ChipItem",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "gallery/OptionCards",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "gallery/OptionCard",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "gallery/Button",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "gallery/Buttons",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "gallery/IconButton",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "gallery/TagBlock",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "gallery/Tag",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "gallery/Icon",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "gallery/EntityList",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "gallery/ListBlock",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "gallery/ListItem",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "gallery/SnippetCardBlock",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "gallery/SnippetCardItem",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "gallery/OverviewCardBlock",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "gallery/OverviewCardItem",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "gallery/ContextCardBlock",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "gallery/ContextCardItem",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "gallery/CompositeCardBlock",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "gallery/CompositeCardItem",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "gallery/VisualCardBlock",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "gallery/VisualCardItem",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "gallery/Text",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "gallery/BoldText",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "gallery/IconText",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "gallery/ImageText",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "gallery/ImageTextLarge",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "gallery/MetricIndicatorInline",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "gallery/MetricIndicatorWithStrikethrough",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    },
+    {
+      "program": "gallery/ALL",
+      "errors": 0,
+      "unresolved": 0,
+      "orphans": 0,
+      "incomplete": false,
+      "rendersRoot": true,
+      "streamingEqualsBatch": true,
+      "realLibraryAgrees": true
+    }
+  ]
+}

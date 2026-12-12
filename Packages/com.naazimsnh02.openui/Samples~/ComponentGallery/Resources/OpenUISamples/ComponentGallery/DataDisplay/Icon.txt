@@ -1,0 +1,9 @@
+// Icon: lucide icons by kebab-case name, with and without a fallback category, standalone and inside IconButton, Tag and IconText.
+root = Stack([header, iconRow, actions, tags, cards])
+header = CardHeader("Weather · Lisbon", "Saturday 14 December 2024")
+iconRow = Stack([Icon("sun", "weather"), Icon("cloud-rain", "weather"), Icon("wind", "weather"), Icon("thermometer", "weather"), Icon("umbrella", "weather")], "row", "l", "center")
+actions = Buttons([IconButton("Refresh forecast", Icon("refresh-cw", "arrows"), @ToAssistant("Refresh the Lisbon forecast"), "secondary", "small", "circle"), IconButton("Share", Icon("share-2", "social"), @OpenUrl("https://weather.example.com/lisbon"), "tertiary", "small", "square")])
+tags = TagBlock(["High 17°C", "Low 11°C", "Rain 40%", "Wind 22 km/h NW"], "sm")
+cards = SnippetCardBlock([s1, s2])
+s1 = SnippetCardItem("uv", IconText(Icon("sun-medium", "weather"), "warning", "m", "UV index", "Moderate"), BoldText("number", "5"))
+s2 = SnippetCardItem("humidity", IconText(Icon("droplets", "weather"), "info", "m", "Humidity", "Afternoon"), BoldText("number", "72%"))

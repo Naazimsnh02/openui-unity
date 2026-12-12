@@ -1,0 +1,229 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "InlineHeader",
+          "props": {
+            "heading": "Running log",
+            "description": "Strava · week 50"
+          }
+        },
+        {
+          "type": "SnippetCardBlock",
+          "props": {
+            "items": [
+              {
+                "type": "SnippetCardItem",
+                "props": {
+                  "id": "distance",
+                  "lhs": {
+                    "type": "IconText",
+                    "props": {
+                      "icon": {
+                        "type": "Icon",
+                        "props": {
+                          "name": "footprints",
+                          "category": "sports"
+                        }
+                      },
+                      "iconVariant": "success",
+                      "iconSize": "m",
+                      "title": "Distance",
+                      "bold": false,
+                      "layout": "horizontal"
+                    }
+                  },
+                  "rhs": {
+                    "type": "BoldText",
+                    "props": {
+                      "variant": "number",
+                      "value": "42.6 km",
+                      "subtext": "+8.4 km",
+                      "subtextVariant": "metric",
+                      "size": "lg"
+                    }
+                  }
+                }
+              },
+              {
+                "type": "SnippetCardItem",
+                "props": {
+                  "id": "pace",
+                  "lhs": {
+                    "type": "IconText",
+                    "props": {
+                      "icon": {
+                        "type": "Icon",
+                        "props": {
+                          "name": "timer",
+                          "category": "time"
+                        }
+                      },
+                      "iconVariant": "info",
+                      "iconSize": "m",
+                      "title": "Avg. pace",
+                      "bold": false,
+                      "layout": "horizontal"
+                    }
+                  },
+                  "rhs": {
+                    "type": "BoldText",
+                    "props": {
+                      "variant": "number",
+                      "value": "5:12 /km",
+                      "subtext": "-0:09",
+                      "subtextVariant": "metric",
+                      "size": "md"
+                    }
+                  }
+                }
+              }
+            ],
+            "layout": "grid",
+            "responsive": true
+          }
+        },
+        {
+          "type": "CompositeCardBlock",
+          "props": {
+            "items": [
+              {
+                "type": "CompositeCardItem",
+                "props": {
+                  "id": "long-run",
+                  "header": {
+                    "type": "Text",
+                    "props": {
+                      "variant": "text",
+                      "value": "Long run · Sunday",
+                      "subtextVariant": "text",
+                      "size": "sm"
+                    }
+                  },
+                  "body": [
+                    {
+                      "type": "BoldText",
+                      "props": {
+                        "variant": "text",
+                        "value": "Richmond Park loop",
+                        "subtext": "21.1 km",
+                        "subtextVariant": "number",
+                        "size": "sm"
+                      }
+                    }
+                  ],
+                  "footer": {
+                    "price": {
+                      "type": "BoldText",
+                      "props": {
+                        "variant": "number",
+                        "value": "1:49:32",
+                        "subtext": "moving time",
+                        "subtextVariant": "text",
+                        "size": "xs"
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "type": "CompositeCardItem",
+                "props": {
+                  "id": "intervals",
+                  "header": {
+                    "type": "Text",
+                    "props": {
+                      "variant": "text",
+                      "value": "Intervals · Wednesday",
+                      "subtextVariant": "text",
+                      "size": "sm"
+                    }
+                  },
+                  "body": [
+                    {
+                      "type": "BoldText",
+                      "props": {
+                        "variant": "text",
+                        "value": "8 × 400 m",
+                        "subtext": "Track session",
+                        "subtextVariant": "text",
+                        "size": "sm"
+                      }
+                    }
+                  ],
+                  "footer": {
+                    "price": {
+                      "type": "BoldText",
+                      "props": {
+                        "variant": "number",
+                        "value": "0:46:10",
+                        "subtext": "moving time",
+                        "subtextVariant": "text",
+                        "size": "xs"
+                      }
+                    }
+                  }
+                }
+              }
+            ],
+            "layout": "grid",
+            "responsive": true
+          }
+        },
+        {
+          "type": "VisualCardBlock",
+          "props": {
+            "items": [
+              {
+                "type": "VisualCardItem",
+                "props": {
+                  "body": {
+                    "type": "BoldText",
+                    "props": {
+                      "variant": "text",
+                      "value": "Berlin Marathon 2025",
+                      "subtext": "Registered · 21 Sep",
+                      "subtextVariant": "text",
+                      "size": "sm"
+                    }
+                  },
+                  "id": "berlin",
+                  "bgImageSrc": "https://images.unsplash.com/photo-1452626038306-9aae5e071dd3?w=800",
+                  "bgImageAlt": "Runners on a city street"
+                }
+              },
+              {
+                "type": "VisualCardItem",
+                "props": {
+                  "body": {
+                    "type": "BoldText",
+                    "props": {
+                      "variant": "text",
+                      "value": "Hackney Half 2025",
+                      "subtext": "Waitlist · 18 May",
+                      "subtextVariant": "text",
+                      "size": "sm"
+                    }
+                  },
+                  "id": "hackney",
+                  "bgImageSrc": "https://images.unsplash.com/photo-1513593771513-7b58b6c4af38?w=800",
+                  "bgImageAlt": "Runners in a park"
+                }
+              }
+            ],
+            "layout": "grid",
+            "responsive": true
+          }
+        }
+      ]
+    }
+  },
+  "errors": [],
+  "errorObjects": [],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": false,
+  "state": {}
+}

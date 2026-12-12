@@ -1,0 +1,300 @@
+/*
+ * Tables: Table (rows of cells with zebra stripes and pagination) and EditableTable. Both set
+ * explicit cell widths from TableLayout (HTML-like auto column widths), so rows line up.
+ * Uses the D3 token --oui-color-highlight-subtle (defined again here so this sheet works alone).
+ */
+.oui-theme-dark {
+    --oui-color-highlight-subtle: rgba(255, 255, 255, 0.025);
+}
+
+.oui-theme-light {
+    --oui-color-highlight-subtle: rgba(9, 9, 11, 0.022);
+}
+
+.oui-table,
+.oui-editable-table {
+    width: 100%;
+    flex-shrink: 0;
+}
+
+.oui-table--empty,
+.oui-editable-table--empty {
+    display: none;
+}
+
+.oui-table__frame,
+.oui-editable-table__frame {
+    border-width: var(--oui-border-width);
+    border-color: var(--oui-color-border);
+    border-radius: 14px;
+    overflow: hidden;
+}
+
+.oui-table__scroll {
+    width: 100%;
+}
+
+.oui-table__scroll .unity-scroller--horizontal {
+    margin: 0 var(--oui-space-2) var(--oui-space-1) var(--oui-space-2);
+}
+
+.oui-table__grid {
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+/* Table: rows of cells; TableComponent sets every cell's width (HTML-like auto layout), so the
+   cells of a row share its height and long text wraps. */
+.oui-table__row {
+    flex-direction: row;
+    align-items: stretch;
+    flex-shrink: 0;
+}
+
+.oui-table__head,
+.oui-table__cell {
+    min-height: 44px;
+    padding: 10px var(--oui-space-3);
+    border-bottom-width: var(--oui-border-width);
+    border-color: var(--oui-color-border);
+    flex-shrink: 0;
+    overflow: hidden;
+}
+
+.oui-table__head {
+    margin: 0;
+    color: var(--oui-color-muted-foreground);
+    font-size: var(--oui-font-size-md);
+    white-space: normal;
+    -unity-text-align: middle-left;
+}
+
+.oui-table__head--number {
+    -unity-text-align: middle-right;
+}
+
+.oui-table__cell {
+    flex-direction: row;
+    align-items: center;
+}
+
+.oui-table__cell--even {
+    background-color: var(--oui-color-highlight-subtle);
+}
+
+.oui-table__cell--last {
+    border-bottom-width: 0;
+}
+
+.oui-table__cell-text {
+    flex-grow: 1;
+    flex-shrink: 1;
+    min-width: 0;
+    margin: 0;
+    padding: 0;
+    color: var(--oui-color-foreground);
+    font-size: var(--oui-font-size-md);
+    white-space: normal;
+}
+
+.oui-table__cell-slot {
+    flex-direction: row;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+.oui-table__cell--number {
+    justify-content: flex-end;
+}
+
+.oui-table__cell--number .oui-table__cell-text {
+    -unity-text-align: middle-right;
+}
+
+.oui-table__empty {
+    margin: 0;
+    padding: var(--oui-space-4);
+    color: var(--oui-color-muted-foreground);
+    font-size: var(--oui-font-size-md);
+    -unity-text-align: middle-center;
+}
+
+.oui-table__pager {
+    flex-direction: row;
+    justify-content: flex-end;
+    align-items: center;
+    padding-top: var(--oui-space-2);
+}
+
+.oui-table__page {
+    margin: 0 var(--oui-space-2);
+    color: var(--oui-color-muted-foreground);
+    font-size: var(--oui-font-size-sm);
+}
+
+.oui-view .oui-table__page-button {
+    min-height: 28px;
+    width: 28px;
+    height: 28px;
+    padding: 0;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+}
+
+/* EditableTable */
+.oui-editable-table__frame {
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+}
+
+.oui-editable-table__row {
+    flex-direction: row;
+    align-items: stretch;
+    flex-shrink: 0;
+}
+
+.oui-editable-table__head.oui-editable-table__head--last,
+.oui-view .oui-editable-table__cell--col-last {
+    border-right-width: 0;
+}
+
+.oui-editable-table__head {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    flex-shrink: 0;
+    height: 48px;
+    padding: 0 var(--oui-space-3);
+    background-color: var(--oui-color-highlight-subtle);
+    border-bottom-width: var(--oui-border-width);
+    border-right-width: var(--oui-border-width);
+    border-color: var(--oui-color-border);
+    color: var(--oui-color-muted-foreground);
+    overflow: hidden;
+}
+
+.oui-editable-table__head-text {
+    margin: 0;
+    padding: 0;
+    flex-shrink: 1;
+    font-size: var(--oui-font-size-md);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.oui-editable-table__head-icon {
+    font-size: 14px;
+    margin-left: var(--oui-space-2);
+}
+
+.oui-editable-table__cell {
+    height: 48px;
+    flex-shrink: 0;
+    justify-content: center;
+    border-bottom-width: var(--oui-border-width);
+    border-right-width: var(--oui-border-width);
+    border-color: var(--oui-color-border);
+    overflow: hidden;
+}
+
+.oui-editable-table__cell--last {
+    border-bottom-width: 0;
+}
+
+.oui-view .oui-editable-table__input,
+.oui-view .oui-editable-table__select {
+    flex-grow: 1;
+    margin: 0;
+    padding: 0;
+}
+
+.oui-view .oui-editable-table__input .unity-base-text-field__input,
+.oui-view .oui-editable-table__select .unity-base-popup-field__input {
+    flex-grow: 1;
+    min-height: 46px;
+    margin: 0;
+    padding: 0 var(--oui-space-3);
+    border-width: 1px;
+    border-color: rgba(0, 0, 0, 0);
+    border-radius: 0;
+    background-color: rgba(0, 0, 0, 0);
+    font-size: var(--oui-font-size-md);
+    color: var(--oui-color-foreground);
+}
+
+.oui-view .oui-editable-table__input .unity-base-text-field__input {
+    justify-content: center;
+}
+
+.oui-view .oui-editable-table__select .unity-base-popup-field__input {
+    align-items: center;
+}
+
+/* One line per cell: no wrapping; text that does not fit ends in an ellipsis until edited. */
+.oui-view .oui-editable-table__cell .unity-text-element {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    -unity-text-align: middle-left;
+}
+
+.oui-view .oui-editable-table__input:focus .unity-text-element {
+    text-overflow: clip;
+}
+
+.oui-view .oui-editable-table__select .unity-base-popup-field__text {
+    -unity-text-align: middle-left;
+    flex-grow: 1;
+    flex-shrink: 1;
+    margin: 0;
+}
+
+.oui-view .oui-editable-table__input:focus .unity-base-text-field__input {
+    border-color: var(--oui-color-accent);
+    background-color: var(--oui-color-accent-soft);
+}
+
+.oui-view .oui-editable-table__cell--url .unity-base-text-field__input {
+    color: var(--oui-color-accent);
+}
+
+.oui-editable-table__bar {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: var(--oui-space-2);
+    padding: var(--oui-space-2) var(--oui-space-2) var(--oui-space-2) var(--oui-space-3);
+    background-color: var(--oui-color-surface-raised);
+    border-width: var(--oui-border-width);
+    border-color: var(--oui-color-border);
+    border-radius: var(--oui-radius-xl);
+}
+
+.oui-editable-table__changes {
+    margin: 0;
+    color: var(--oui-color-foreground);
+    font-size: var(--oui-font-size-md);
+}
+
+.oui-editable-table__buttons {
+    flex-direction: row;
+}
+
+.oui-view .oui-editable-table__reset {
+    flex-direction: row;
+    align-items: center;
+    margin-right: var(--oui-space-2);
+}
+
+
+.oui-view .oui-editable-table__save {
+    background-color: var(--oui-color-accent);
+    border-color: var(--oui-color-accent);
+    color: var(--oui-color-accent-foreground);
+}
+
+.oui-view .oui-editable-table__save:hover {
+    background-color: var(--oui-color-accent-hover);
+}

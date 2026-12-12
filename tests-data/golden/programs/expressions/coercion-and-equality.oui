@@ -1,0 +1,3 @@
+root = Stack([Table([Col("expr", labels), Col("value", values)])])
+labels = ["5 == \"5\"", "0 == \"\"", "null == 0", "\"1\" == true", "true + 1", "\"5\" - 2", "\"abc\" * 2", "null >= 0"]
+values = [5 == "5", 0 == "", null == 0, "1" == true, true + 1, "5" - 2, "abc" * 2, null >= 0]

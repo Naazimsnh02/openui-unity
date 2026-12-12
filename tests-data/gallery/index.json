@@ -1,0 +1,1738 @@
+{
+  "generatedBy": "tools/reference/gen-golden.mjs",
+  "components": {
+    "Stack": {
+      "file": "Layout/Stack.oui",
+      "group": "Layout",
+      "propsExercised": [
+        "children",
+        "direction",
+        "gap",
+        "align",
+        "justify",
+        "wrap"
+      ],
+      "propsMissing": [],
+      "enumValuesMissing": {},
+      "instances": 8,
+      "alsoUses": [
+        "Card",
+        "Tag",
+        "TextContent"
+      ]
+    },
+    "Tabs": {
+      "file": "Layout/Tabs.oui",
+      "group": "Layout",
+      "propsExercised": [
+        "items"
+      ],
+      "propsMissing": [],
+      "enumValuesMissing": {},
+      "instances": 1,
+      "alsoUses": [
+        "Callout",
+        "Col",
+        "LineChart",
+        "Series",
+        "Stack",
+        "TabItem",
+        "Table",
+        "TextContent"
+      ]
+    },
+    "TabItem": {
+      "file": "Layout/TabItem.oui",
+      "group": "Layout",
+      "propsExercised": [
+        "value",
+        "trigger",
+        "content"
+      ],
+      "propsMissing": [],
+      "enumValuesMissing": {},
+      "instances": 3,
+      "alsoUses": [
+        "BarChart",
+        "Col",
+        "InlineHeader",
+        "Series",
+        "Stack",
+        "Table",
+        "Tabs",
+        "TextCallout",
+        "TextContent"
+      ]
+    },
+    "Accordion": {
+      "file": "Layout/Accordion.oui",
+      "group": "Layout",
+      "propsExercised": [
+        "items"
+      ],
+      "propsMissing": [],
+      "enumValuesMissing": {},
+      "instances": 1,
+      "alsoUses": [
+        "AccordionItem",
+        "Callout",
+        "MarkDownRenderer",
+        "Stack",
+        "Steps",
+        "StepsItem",
+        "TextContent"
+      ]
+    },
+    "AccordionItem": {
+      "file": "Layout/AccordionItem.oui",
+      "group": "Layout",
+      "propsExercised": [
+        "value",
+        "trigger",
+        "content"
+      ],
+      "propsMissing": [],
+      "enumValuesMissing": {},
+      "instances": 3,
+      "alsoUses": [
+        "Accordion",
+        "AreaChart",
+        "CodeBlock",
+        "Separator",
+        "Series",
+        "Stack",
+        "TagBlock",
+        "TextContent"
+      ]
+    },
+    "Steps": {
+      "file": "Layout/Steps.oui",
+      "group": "Layout",
+      "propsExercised": [
+        "items"
+      ],
+      "propsMissing": [],
+      "enumValuesMissing": {},
+      "instances": 1,
+      "alsoUses": [
+        "Button",
+        "Buttons",
+        "Stack",
+        "StepsItem",
+        "TextContent"
+      ]
+    },
+    "StepsItem": {
+      "file": "Layout/StepsItem.oui",
+      "group": "Layout",
+      "propsExercised": [
+        "title",
+        "details"
+      ],
+      "propsMissing": [],
+      "enumValuesMissing": {},
+      "instances": 6,
+      "alsoUses": [
+        "Card",
+        "CardHeader",
+        "Stack",
+        "Steps"
+      ]
+    },
+    "Carousel": {
+      "file": "Layout/Carousel.oui",
+      "group": "Layout",
+      "propsExercised": [
+        "children",
+        "variant"
+      ],
+      "propsMissing": [],
+      "enumValuesMissing": {},
+      "instances": 2,
+      "alsoUses": [
+        "ImageBlock",
+        "PieChart",
+        "Stack",
+        "TextContent"
+      ]
+    },
+    "Separator": {
+      "file": "Layout/Separator.oui",
+      "group": "Layout",
+      "propsExercised": [
+        "orientation",
+        "decorative"
+      ],
+      "propsMissing": [],
+      "enumValuesMissing": {},
+      "instances": 4,
+      "alsoUses": [
+        "CardHeader",
+        "Stack",
+        "TextContent"
+      ]
+    },
+    "Modal": {
+      "file": "Layout/Modal.oui",
+      "group": "Layout",
+      "propsExercised": [
+        "title",
+        "open",
+        "children",
+        "size"
+      ],
+      "propsMissing": [],
+      "enumValuesMissing": {},
+      "instances": 3,
+      "alsoUses": [
+        "Button",
+        "Buttons",
+        "Col",
+        "Form",
+        "FormControl",
+        "Input",
+        "Stack",
+        "Table",
+        "TextContent"
+      ]
+    },
+    "Card": {
+      "file": "Content/Card.oui",
+      "group": "Content",
+      "propsExercised": [
+        "children",
+        "variant",
+        "direction",
+        "gap",
+        "align",
+        "justify",
+        "wrap"
+      ],
+      "propsMissing": [],
+      "enumValuesMissing": {},
+      "instances": 9,
+      "alsoUses": [
+        "CardHeader",
+        "Image",
+        "Stack",
+        "TextContent"
+      ]
+    },
+    "CardHeader": {
+      "file": "Content/CardHeader.oui",
+      "group": "Content",
+      "propsExercised": [
+        "title",
+        "subtitle"
+      ],
+      "propsMissing": [],
+      "enumValuesMissing": {},
+      "instances": 3,
+      "alsoUses": [
+        "Card",
+        "Col",
+        "Stack",
+        "Table",
+        "TextContent"
+      ]
+    },
+    "TextContent": {
+      "file": "Content/TextContent.oui",
+      "group": "Content",
+      "propsExercised": [
+        "text",
+        "size"
+      ],
+      "propsMissing": [],
+      "enumValuesMissing": {},
+      "instances": 6,
+      "alsoUses": [
+        "Stack"
+      ]
+    },
+    "MarkDownRenderer": {
+      "file": "Content/MarkDownRenderer.oui",
+      "group": "Content",
+      "propsExercised": [
+        "textMarkdown",
+        "variant"
+      ],
+      "propsMissing": [],
+      "enumValuesMissing": {},
+      "instances": 3,
+      "alsoUses": [
+        "Stack"
+      ]
+    },
+    "Callout": {
+      "file": "Content/Callout.oui",
+      "group": "Content",
+      "propsExercised": [
+        "variant",
+        "title",
+        "description",
+        "visible"
+      ],
+      "propsMissing": [],
+      "enumValuesMissing": {},
+      "instances": 5,
+      "alsoUses": [
+        "Stack",
+        "TextContent"
+      ]
+    },
+    "TextCallout": {
+      "file": "Content/TextCallout.oui",
+      "group": "Content",
+      "propsExercised": [
+        "variant",
+        "title",
+        "description"
+      ],
+      "propsMissing": [],
+      "enumValuesMissing": {},
+      "instances": 6,
+      "alsoUses": [
+        "Stack"
+      ]
+    },
+    "Image": {
+      "file": "Content/Image.oui",
+      "group": "Content",
+      "propsExercised": [
+        "alt",
+        "src"
+      ],
+      "propsMissing": [],
+      "enumValuesMissing": {},
+      "instances": 2,
+      "alsoUses": [
+        "Stack",
+        "TextContent"
+      ]
+    },
+    "ImageBlock": {
+      "file": "Content/ImageBlock.oui",
+      "group": "Content",
+      "propsExercised": [
+        "src",
+        "alt"
+      ],
+      "propsMissing": [],
+      "enumValuesMissing": {},
+      "instances": 2,
+      "alsoUses": [
+        "Stack",
+        "TextContent"
+      ]
+    },
+    "ImageGallery": {
+      "file": "Content/ImageGallery.oui",
+      "group": "Content",
+      "propsExercised": [
+        "images"
+      ],
+      "propsMissing": [],
+      "enumValuesMissing": {},
+      "instances": 1,
+      "alsoUses": [
+        "Stack",
+        "TextContent"
+      ]
+    },
+    "CodeBlock": {
+      "file": "Content/CodeBlock.oui",
+      "group": "Content",
+      "propsExercised": [
+        "language",
+        "codeString"
+      ],
+      "propsMissing": [],
+      "enumValuesMissing": {},
+      "instances": 3,
+      "alsoUses": [
+        "Stack",
+        "TextContent"
+      ]
+    },
+    "InlineHeader": {
+      "file": "Content/InlineHeader.oui",
+      "group": "Content",
+      "propsExercised": [
+        "heading",
+        "description"
+      ],
+      "propsMissing": [],
+      "enumValuesMissing": {},
+      "instances": 2,
+      "alsoUses": [
+        "BarChart",
+        "Card",
+        "EntityList",
+        "Series",
+        "Stack"
+      ]
+    },
+    "Table": {
+      "file": "Tables/Table.oui",
+      "group": "Tables",
+      "propsExercised": [
+        "columns"
+      ],
+      "propsMissing": [],
+      "enumValuesMissing": {},
+      "instances": 1,
+      "alsoUses": [
+        "Button",
+        "Col",
+        "Stack",
+        "Tag",
+        "TextContent"
+      ]
+    },
+    "Col": {
+      "file": "Tables/Col.oui",
+      "group": "Tables",
+      "propsExercised": [
+        "label",
+        "data",
+        "type"
+      ],
+      "propsMissing": [],
+      "enumValuesMissing": {},
+      "instances": 6,
+      "alsoUses": [
+        "Button",
+        "Stack",
+        "Table",
+        "Tag",
+        "TextContent"
+      ]
+    },
+    "EditableTable": {
+      "file": "Tables/EditableTable.oui",
+      "group": "Tables",
+      "propsExercised": [
+        "name",
+        "columns",
+        "data"
+      ],
+      "propsMissing": [],
+      "enumValuesMissing": {},
+      "instances": 2,
+      "alsoUses": [
+        "InlineHeader",
+        "Stack"
+      ]
+    },
+    "BarChart": {
+      "file": "Charts2D/BarChart.oui",
+      "group": "Charts (2D)",
+      "propsExercised": [
+        "labels",
+        "series",
+        "variant",
+        "xLabel",
+        "yLabel",
+        "height"
+      ],
+      "propsMissing": [],
+      "enumValuesMissing": {},
+      "instances": 2,
+      "alsoUses": [
+        "Card",
+        "CardHeader",
+        "Series",
+        "Stack",
+        "TextContent"
+      ]
+    },
+    "LineChart": {
+      "file": "Charts2D/LineChart.oui",
+      "group": "Charts (2D)",
+      "propsExercised": [
+        "labels",
+        "series",
+        "variant",
+        "xLabel",
+        "yLabel",
+        "height"
+      ],
+      "propsMissing": [],
+      "enumValuesMissing": {},
+      "instances": 3,
+      "alsoUses": [
+        "Series",
+        "Stack",
+        "TabItem",
+        "Tabs",
+        "TextContent"
+      ]
+    },
+    "AreaChart": {
+      "file": "Charts2D/AreaChart.oui",
+      "group": "Charts (2D)",
+      "propsExercised": [
+        "labels",
+        "series",
+        "variant",
+        "xLabel",
+        "yLabel",
+        "height"
+      ],
+      "propsMissing": [],
+      "enumValuesMissing": {},
+      "instances": 3,
+      "alsoUses": [
+        "Card",
+        "CardHeader",
+        "Series",
+        "Stack",
+        "TextContent"
+      ]
+    },
+    "RadarChart": {
+      "file": "Charts2D/RadarChart.oui",
+      "group": "Charts (2D)",
+      "propsExercised": [
+        "labels",
+        "series"
+      ],
+      "propsMissing": [],
+      "enumValuesMissing": {},
+      "instances": 1,
+      "alsoUses": [
+        "Card",
+        "CardHeader",
+        "Series",
+        "Stack",
+        "TextContent"
+      ]
+    },
+    "HorizontalBarChart": {
+      "file": "Charts2D/HorizontalBarChart.oui",
+      "group": "Charts (2D)",
+      "propsExercised": [
+        "labels",
+        "series",
+        "variant",
+        "xLabel",
+        "yLabel"
+      ],
+      "propsMissing": [],
+      "enumValuesMissing": {},
+      "instances": 2,
+      "alsoUses": [
+        "Series",
+        "Stack",
+        "TextContent"
+      ]
+    },
+    "Series": {
+      "file": "Charts2D/Series.oui",
+      "group": "Charts (2D)",
+      "propsExercised": [
+        "category",
+        "values"
+      ],
+      "propsMissing": [],
+      "enumValuesMissing": {},
+      "instances": 5,
+      "alsoUses": [
+        "BarChart",
+        "LineChart",
+        "Stack",
+        "TextContent"
+      ]
+    },
+    "PieChart": {
+      "file": "Charts1D/PieChart.oui",
+      "group": "Charts (1D)",
+      "propsExercised": [
+        "labels",
+        "values",
+        "variant",
+        "appearance"
+      ],
+      "propsMissing": [],
+      "enumValuesMissing": {},
+      "instances": 3,
+      "alsoUses": [
+        "Card",
+        "CardHeader",
+        "Stack",
+        "TextContent"
+      ]
+    },
+    "RadialChart": {
+      "file": "Charts1D/RadialChart.oui",
+      "group": "Charts (1D)",
+      "propsExercised": [
+        "labels",
+        "values"
+      ],
+      "propsMissing": [],
+      "enumValuesMissing": {},
+      "instances": 1,
+      "alsoUses": [
+        "Card",
+        "CardHeader",
+        "Stack",
+        "TextContent"
+      ]
+    },
+    "SingleStackedBarChart": {
+      "file": "Charts1D/SingleStackedBarChart.oui",
+      "group": "Charts (1D)",
+      "propsExercised": [
+        "labels",
+        "values"
+      ],
+      "propsMissing": [],
+      "enumValuesMissing": {},
+      "instances": 2,
+      "alsoUses": [
+        "Card",
+        "CardHeader",
+        "Stack",
+        "TextContent"
+      ]
+    },
+    "Slice": {
+      "file": "Charts1D/Slice.oui",
+      "group": "Charts (1D)",
+      "propsExercised": [
+        "category",
+        "value"
+      ],
+      "propsMissing": [],
+      "enumValuesMissing": {},
+      "instances": 5,
+      "alsoUses": [
+        "PieChart",
+        "Stack",
+        "TextContent"
+      ]
+    },
+    "ScatterChart": {
+      "file": "ChartsScatter/ScatterChart.oui",
+      "group": "Charts (Scatter)",
+      "propsExercised": [
+        "datasets",
+        "xLabel",
+        "yLabel"
+      ],
+      "propsMissing": [],
+      "enumValuesMissing": {},
+      "instances": 2,
+      "alsoUses": [
+        "Point",
+        "ScatterSeries",
+        "Stack",
+        "TextContent"
+      ]
+    },
+    "ScatterSeries": {
+      "file": "ChartsScatter/ScatterSeries.oui",
+      "group": "Charts (Scatter)",
+      "propsExercised": [
+        "name",
+        "points"
+      ],
+      "propsMissing": [],
+      "enumValuesMissing": {},
+      "instances": 3,
+      "alsoUses": [
+        "Point",
+        "ScatterChart",
+        "Stack",
+        "TextContent"
+      ]
+    },
+    "Point": {
+      "file": "ChartsScatter/Point.oui",
+      "group": "Charts (Scatter)",
+      "propsExercised": [
+        "x",
+        "y",
+        "z"
+      ],
+      "propsMissing": [],
+      "enumValuesMissing": {},
+      "instances": 6,
+      "alsoUses": [
+        "ScatterChart",
+        "ScatterSeries",
+        "Stack",
+        "TextContent"
+      ]
+    },
+    "Form": {
+      "file": "Forms/Form.oui",
+      "group": "Forms",
+      "propsExercised": [
+        "name",
+        "buttons",
+        "fields"
+      ],
+      "propsMissing": [],
+      "enumValuesMissing": {},
+      "instances": 2,
+      "alsoUses": [
+        "Button",
+        "Buttons",
+        "FormControl",
+        "Input",
+        "Select",
+        "SelectItem",
+        "Stack",
+        "TextArea",
+        "TextContent"
+      ]
+    },
+    "FormControl": {
+      "file": "Forms/FormControl.oui",
+      "group": "Forms",
+      "propsExercised": [
+        "label",
+        "input",
+        "hint"
+      ],
+      "propsMissing": [],
+      "enumValuesMissing": {},
+      "instances": 9,
+      "alsoUses": [
+        "Button",
+        "Buttons",
+        "CheckBoxGroup",
+        "CheckBoxItem",
+        "ChipItem",
+        "Chips",
+        "DatePicker",
+        "Form",
+        "Icon",
+        "Input",
+        "OptionCard",
+        "OptionCards",
+        "RadioGroup",
+        "RadioItem",
+        "Select",
+        "SelectItem",
+        "Slider",
+        "Stack",
+        "TextArea",
+        "TextContent"
+      ]
+    },
+    "Label": {
+      "file": "Forms/Label.oui",
+      "group": "Forms",
+      "propsExercised": [
+        "text"
+      ],
+      "propsMissing": [],
+      "enumValuesMissing": {},
+      "instances": 5,
+      "alsoUses": [
+        "Card",
+        "Stack",
+        "TextContent"
+      ]
+    },
+    "Input": {
+      "file": "Forms/Input.oui",
+      "group": "Forms",
+      "propsExercised": [
+        "name",
+        "placeholder",
+        "type",
+        "rules",
+        "value"
+      ],
+      "propsMissing": [],
+      "enumValuesMissing": {},
+      "instances": 6,
+      "alsoUses": [
+        "Button",
+        "Buttons",
+        "Form",
+        "FormControl",
+        "Stack",
+        "TextContent"
+      ]
+    },
+    "TextArea": {
+      "file": "Forms/TextArea.oui",
+      "group": "Forms",
+      "propsExercised": [
+        "name",
+        "placeholder",
+        "rows",
+        "rules",
+        "value"
+      ],
+      "propsMissing": [],
+      "enumValuesMissing": {},
+      "instances": 3,
+      "alsoUses": [
+        "Button",
+        "Buttons",
+        "Form",
+        "FormControl",
+        "Stack",
+        "TextContent"
+      ]
+    },
+    "Select": {
+      "file": "Forms/Select.oui",
+      "group": "Forms",
+      "propsExercised": [
+        "name",
+        "items",
+        "placeholder",
+        "rules",
+        "value",
+        "size"
+      ],
+      "propsMissing": [],
+      "enumValuesMissing": {},
+      "instances": 3,
+      "alsoUses": [
+        "Button",
+        "Buttons",
+        "Form",
+        "FormControl",
+        "SelectItem",
+        "Stack",
+        "TextContent"
+      ]
+    },
+    "SelectItem": {
+      "file": "Forms/SelectItem.oui",
+      "group": "Forms",
+      "propsExercised": [
+        "value",
+        "label"
+      ],
+      "propsMissing": [],
+      "enumValuesMissing": {},
+      "instances": 7,
+      "alsoUses": [
+        "Button",
+        "Buttons",
+        "Form",
+        "FormControl",
+        "Select",
+        "Stack",
+        "TextContent"
+      ]
+    },
+    "DatePicker": {
+      "file": "Forms/DatePicker.oui",
+      "group": "Forms",
+      "propsExercised": [
+        "name",
+        "mode",
+        "rules",
+        "value"
+      ],
+      "propsMissing": [],
+      "enumValuesMissing": {},
+      "instances": 3,
+      "alsoUses": [
+        "Button",
+        "Buttons",
+        "Form",
+        "FormControl",
+        "Stack",
+        "TextContent"
+      ]
+    },
+    "Slider": {
+      "file": "Forms/Slider.oui",
+      "group": "Forms",
+      "propsExercised": [
+        "name",
+        "variant",
+        "min",
+        "max",
+        "step",
+        "defaultValue",
+        "label",
+        "rules",
+        "value"
+      ],
+      "propsMissing": [],
+      "enumValuesMissing": {},
+      "instances": 3,
+      "alsoUses": [
+        "Button",
+        "Buttons",
+        "Form",
+        "FormControl",
+        "Stack",
+        "TextContent"
+      ]
+    },
+    "CheckBoxGroup": {
+      "file": "Forms/CheckBoxGroup.oui",
+      "group": "Forms",
+      "propsExercised": [
+        "name",
+        "items",
+        "rules",
+        "value"
+      ],
+      "propsMissing": [],
+      "enumValuesMissing": {},
+      "instances": 2,
+      "alsoUses": [
+        "Button",
+        "Buttons",
+        "CheckBoxItem",
+        "Form",
+        "FormControl",
+        "Stack",
+        "TextContent"
+      ]
+    },
+    "CheckBoxItem": {
+      "file": "Forms/CheckBoxItem.oui",
+      "group": "Forms",
+      "propsExercised": [
+        "label",
+        "description",
+        "name",
+        "defaultChecked"
+      ],
+      "propsMissing": [],
+      "enumValuesMissing": {},
+      "instances": 3,
+      "alsoUses": [
+        "Button",
+        "Buttons",
+        "CheckBoxGroup",
+        "Form",
+        "FormControl",
+        "Stack",
+        "TextContent"
+      ]
+    },
+    "RadioGroup": {
+      "file": "Forms/RadioGroup.oui",
+      "group": "Forms",
+      "propsExercised": [
+        "name",
+        "items",
+        "defaultValue",
+        "rules",
+        "value"
+      ],
+      "propsMissing": [],
+      "enumValuesMissing": {},
+      "instances": 2,
+      "alsoUses": [
+        "Button",
+        "Buttons",
+        "Form",
+        "FormControl",
+        "RadioItem",
+        "Stack",
+        "TextContent"
+      ]
+    },
+    "RadioItem": {
+      "file": "Forms/RadioItem.oui",
+      "group": "Forms",
+      "propsExercised": [
+        "label",
+        "description",
+        "value"
+      ],
+      "propsMissing": [],
+      "enumValuesMissing": {},
+      "instances": 3,
+      "alsoUses": [
+        "Button",
+        "Buttons",
+        "Form",
+        "FormControl",
+        "RadioGroup",
+        "Stack",
+        "TextContent"
+      ]
+    },
+    "SwitchGroup": {
+      "file": "Forms/SwitchGroup.oui",
+      "group": "Forms",
+      "propsExercised": [
+        "name",
+        "items",
+        "variant",
+        "value"
+      ],
+      "propsMissing": [],
+      "enumValuesMissing": {},
+      "instances": 3,
+      "alsoUses": [
+        "Stack",
+        "SwitchItem",
+        "TextContent"
+      ]
+    },
+    "SwitchItem": {
+      "file": "Forms/SwitchItem.oui",
+      "group": "Forms",
+      "propsExercised": [
+        "label",
+        "description",
+        "name",
+        "defaultChecked"
+      ],
+      "propsMissing": [],
+      "enumValuesMissing": {},
+      "instances": 4,
+      "alsoUses": [
+        "Card",
+        "Stack",
+        "SwitchGroup",
+        "TextContent"
+      ]
+    },
+    "Chips": {
+      "file": "Forms/Chips.oui",
+      "group": "Forms",
+      "propsExercised": [
+        "name",
+        "type",
+        "items",
+        "rules",
+        "defaultValue"
+      ],
+      "propsMissing": [],
+      "enumValuesMissing": {},
+      "instances": 3,
+      "alsoUses": [
+        "Button",
+        "Buttons",
+        "ChipItem",
+        "Form",
+        "FormControl",
+        "Stack",
+        "TextContent"
+      ]
+    },
+    "ChipItem": {
+      "file": "Forms/ChipItem.oui",
+      "group": "Forms",
+      "propsExercised": [
+        "value",
+        "label",
+        "icon",
+        "disabled"
+      ],
+      "propsMissing": [],
+      "enumValuesMissing": {},
+      "instances": 4,
+      "alsoUses": [
+        "Button",
+        "Buttons",
+        "Chips",
+        "Form",
+        "FormControl",
+        "Icon",
+        "Stack",
+        "TextContent"
+      ]
+    },
+    "OptionCards": {
+      "file": "Forms/OptionCards.oui",
+      "group": "Forms",
+      "propsExercised": [
+        "name",
+        "type",
+        "items",
+        "rules",
+        "defaultValue"
+      ],
+      "propsMissing": [],
+      "enumValuesMissing": {},
+      "instances": 3,
+      "alsoUses": [
+        "Button",
+        "Buttons",
+        "Form",
+        "FormControl",
+        "Icon",
+        "OptionCard",
+        "Stack",
+        "TextContent"
+      ]
+    },
+    "OptionCard": {
+      "file": "Forms/OptionCard.oui",
+      "group": "Forms",
+      "propsExercised": [
+        "value",
+        "title",
+        "subtitle",
+        "topContent",
+        "disabled"
+      ],
+      "propsMissing": [],
+      "enumValuesMissing": {},
+      "instances": 4,
+      "alsoUses": [
+        "Button",
+        "Buttons",
+        "Form",
+        "FormControl",
+        "Icon",
+        "Image",
+        "OptionCards",
+        "Stack",
+        "TextContent"
+      ]
+    },
+    "Button": {
+      "file": "Buttons/Button.oui",
+      "group": "Buttons",
+      "propsExercised": [
+        "label",
+        "action",
+        "variant",
+        "type",
+        "size"
+      ],
+      "propsMissing": [],
+      "enumValuesMissing": {},
+      "instances": 6,
+      "alsoUses": [
+        "Buttons",
+        "Card",
+        "CardHeader",
+        "Stack",
+        "TextContent"
+      ]
+    },
+    "Buttons": {
+      "file": "Buttons/Buttons.oui",
+      "group": "Buttons",
+      "propsExercised": [
+        "buttons",
+        "direction"
+      ],
+      "propsMissing": [],
+      "enumValuesMissing": {},
+      "instances": 2,
+      "alsoUses": [
+        "Button",
+        "Card",
+        "Stack",
+        "TextContent"
+      ]
+    },
+    "IconButton": {
+      "file": "Buttons/IconButton.oui",
+      "group": "Buttons",
+      "propsExercised": [
+        "name",
+        "icon",
+        "action",
+        "variant",
+        "size",
+        "shape"
+      ],
+      "propsMissing": [],
+      "enumValuesMissing": {},
+      "instances": 6,
+      "alsoUses": [
+        "Card",
+        "Icon",
+        "Stack",
+        "TextContent"
+      ]
+    },
+    "TagBlock": {
+      "file": "DataDisplay/TagBlock.oui",
+      "group": "Data Display",
+      "propsExercised": [
+        "tags",
+        "size"
+      ],
+      "propsMissing": [],
+      "enumValuesMissing": {},
+      "instances": 3,
+      "alsoUses": [
+        "Card",
+        "CardHeader",
+        "InlineHeader",
+        "Stack"
+      ]
+    },
+    "Tag": {
+      "file": "DataDisplay/Tag.oui",
+      "group": "Data Display",
+      "propsExercised": [
+        "text",
+        "icon",
+        "size",
+        "variant"
+      ],
+      "propsMissing": [],
+      "enumValuesMissing": {},
+      "instances": 9,
+      "alsoUses": [
+        "CardHeader",
+        "Icon",
+        "Stack"
+      ]
+    },
+    "Icon": {
+      "file": "DataDisplay/Icon.oui",
+      "group": "Data Display",
+      "propsExercised": [
+        "name",
+        "category"
+      ],
+      "propsMissing": [],
+      "enumValuesMissing": {},
+      "instances": 9,
+      "alsoUses": [
+        "BoldText",
+        "Buttons",
+        "CardHeader",
+        "IconButton",
+        "IconText",
+        "SnippetCardBlock",
+        "SnippetCardItem",
+        "Stack",
+        "TagBlock"
+      ]
+    },
+    "EntityList": {
+      "file": "DataDisplay/EntityList.oui",
+      "group": "Data Display",
+      "propsExercised": [
+        "rows",
+        "size",
+        "header",
+        "footer"
+      ],
+      "propsMissing": [],
+      "enumValuesMissing": {},
+      "instances": 3,
+      "alsoUses": [
+        "Card",
+        "CardHeader",
+        "CompositeCardBlock",
+        "CompositeCardItem",
+        "InlineHeader",
+        "MetricIndicatorInline",
+        "Stack",
+        "Text"
+      ]
+    },
+    "ListBlock": {
+      "file": "DataDisplay/ListBlock.oui",
+      "group": "Data Display",
+      "propsExercised": [
+        "items",
+        "variant",
+        "size"
+      ],
+      "propsMissing": [],
+      "enumValuesMissing": {},
+      "instances": 3,
+      "alsoUses": [
+        "Card",
+        "CardHeader",
+        "InlineHeader",
+        "ListItem",
+        "Stack"
+      ]
+    },
+    "ListItem": {
+      "file": "DataDisplay/ListItem.oui",
+      "group": "Data Display",
+      "propsExercised": [
+        "title",
+        "subtitle",
+        "image",
+        "actionLabel",
+        "action"
+      ],
+      "propsMissing": [],
+      "enumValuesMissing": {},
+      "instances": 6,
+      "alsoUses": [
+        "CardHeader",
+        "ListBlock",
+        "Stack"
+      ]
+    },
+    "SnippetCardBlock": {
+      "file": "Cards/SnippetCardBlock.oui",
+      "group": "Cards",
+      "propsExercised": [
+        "items",
+        "layout",
+        "responsive",
+        "action",
+        "gap"
+      ],
+      "propsMissing": [],
+      "enumValuesMissing": {},
+      "instances": 2,
+      "alsoUses": [
+        "BoldText",
+        "Icon",
+        "IconText",
+        "ImageText",
+        "InlineHeader",
+        "SnippetCardItem",
+        "Stack",
+        "Text"
+      ]
+    },
+    "SnippetCardItem": {
+      "file": "Cards/SnippetCardItem.oui",
+      "group": "Cards",
+      "propsExercised": [
+        "id",
+        "lhs",
+        "rhs"
+      ],
+      "propsMissing": [],
+      "enumValuesMissing": {},
+      "instances": 6,
+      "alsoUses": [
+        "BoldText",
+        "Icon",
+        "IconText",
+        "ImageText",
+        "InlineHeader",
+        "SnippetCardBlock",
+        "Stack",
+        "Text"
+      ]
+    },
+    "OverviewCardBlock": {
+      "file": "Cards/OverviewCardBlock.oui",
+      "group": "Cards",
+      "propsExercised": [
+        "items",
+        "layout",
+        "responsive",
+        "action",
+        "gap"
+      ],
+      "propsMissing": [],
+      "enumValuesMissing": {},
+      "instances": 2,
+      "alsoUses": [
+        "Icon",
+        "IconText",
+        "InlineHeader",
+        "MetricIndicatorInline",
+        "OverviewCardItem",
+        "Stack",
+        "Text"
+      ]
+    },
+    "OverviewCardItem": {
+      "file": "Cards/OverviewCardItem.oui",
+      "group": "Cards",
+      "propsExercised": [
+        "id",
+        "top",
+        "bottom"
+      ],
+      "propsMissing": [],
+      "enumValuesMissing": {},
+      "instances": 6,
+      "alsoUses": [
+        "Icon",
+        "IconText",
+        "ImageText",
+        "InlineHeader",
+        "MetricIndicatorInline",
+        "OverviewCardBlock",
+        "Stack",
+        "Text"
+      ]
+    },
+    "ContextCardBlock": {
+      "file": "Cards/ContextCardBlock.oui",
+      "group": "Cards",
+      "propsExercised": [
+        "items",
+        "layout",
+        "responsive",
+        "action",
+        "gap"
+      ],
+      "propsMissing": [],
+      "enumValuesMissing": {},
+      "instances": 2,
+      "alsoUses": [
+        "ContextCardItem",
+        "Icon",
+        "InlineHeader",
+        "Stack",
+        "Tag"
+      ]
+    },
+    "ContextCardItem": {
+      "file": "Cards/ContextCardItem.oui",
+      "group": "Cards",
+      "propsExercised": [
+        "id",
+        "title",
+        "body",
+        "bgColor",
+        "bgImageSrc",
+        "bgImageAlt"
+      ],
+      "propsMissing": [],
+      "enumValuesMissing": {},
+      "instances": 5,
+      "alsoUses": [
+        "ContextCardBlock",
+        "Icon",
+        "InlineHeader",
+        "Stack",
+        "Tag"
+      ]
+    },
+    "CompositeCardBlock": {
+      "file": "Cards/CompositeCardBlock.oui",
+      "group": "Cards",
+      "propsExercised": [
+        "items",
+        "layout",
+        "responsive",
+        "action",
+        "gap"
+      ],
+      "propsMissing": [],
+      "enumValuesMissing": {},
+      "instances": 2,
+      "alsoUses": [
+        "BoldText",
+        "Button",
+        "CompositeCardItem",
+        "Icon",
+        "IconText",
+        "InlineHeader",
+        "MetricIndicatorInline",
+        "MetricIndicatorWithStrikethrough",
+        "Stack",
+        "TagBlock",
+        "Text"
+      ]
+    },
+    "CompositeCardItem": {
+      "file": "Cards/CompositeCardItem.oui",
+      "group": "Cards",
+      "propsExercised": [
+        "id",
+        "header",
+        "body",
+        "footer"
+      ],
+      "propsMissing": [],
+      "enumValuesMissing": {},
+      "instances": 6,
+      "alsoUses": [
+        "AreaChart",
+        "BarChart",
+        "BoldText",
+        "Button",
+        "CompositeCardBlock",
+        "EntityList",
+        "Icon",
+        "IconText",
+        "Image",
+        "ImageText",
+        "ImageTextLarge",
+        "InlineHeader",
+        "LineChart",
+        "ListBlock",
+        "ListItem",
+        "MetricIndicatorInline",
+        "MetricIndicatorWithStrikethrough",
+        "Series",
+        "Stack",
+        "TagBlock",
+        "Text"
+      ]
+    },
+    "VisualCardBlock": {
+      "file": "Cards/VisualCardBlock.oui",
+      "group": "Cards",
+      "propsExercised": [
+        "items",
+        "layout",
+        "responsive",
+        "action",
+        "gap"
+      ],
+      "propsMissing": [],
+      "enumValuesMissing": {},
+      "instances": 2,
+      "alsoUses": [
+        "BoldText",
+        "Icon",
+        "InlineHeader",
+        "Stack",
+        "Tag",
+        "VisualCardItem"
+      ]
+    },
+    "VisualCardItem": {
+      "file": "Cards/VisualCardItem.oui",
+      "group": "Cards",
+      "propsExercised": [
+        "body",
+        "id",
+        "bgImageSrc",
+        "tag",
+        "bgImageAlt"
+      ],
+      "propsMissing": [],
+      "enumValuesMissing": {},
+      "instances": 3,
+      "alsoUses": [
+        "BoldText",
+        "InlineHeader",
+        "Stack",
+        "Tag",
+        "VisualCardBlock"
+      ]
+    },
+    "Text": {
+      "file": "Cards/Text.oui",
+      "group": "Cards",
+      "propsExercised": [
+        "variant",
+        "value",
+        "subtext",
+        "subtextVariant",
+        "size"
+      ],
+      "propsMissing": [],
+      "enumValuesMissing": {},
+      "instances": 8,
+      "alsoUses": [
+        "CompositeCardBlock",
+        "CompositeCardItem",
+        "Icon",
+        "IconText",
+        "InlineHeader",
+        "MetricIndicatorInline",
+        "OverviewCardBlock",
+        "OverviewCardItem",
+        "SnippetCardBlock",
+        "SnippetCardItem",
+        "Stack"
+      ]
+    },
+    "BoldText": {
+      "file": "Cards/BoldText.oui",
+      "group": "Cards",
+      "propsExercised": [
+        "variant",
+        "value",
+        "subtext",
+        "subtextVariant",
+        "size"
+      ],
+      "propsMissing": [],
+      "enumValuesMissing": {},
+      "instances": 8,
+      "alsoUses": [
+        "CompositeCardBlock",
+        "CompositeCardItem",
+        "Icon",
+        "IconText",
+        "InlineHeader",
+        "SnippetCardBlock",
+        "SnippetCardItem",
+        "Stack",
+        "Text",
+        "VisualCardBlock",
+        "VisualCardItem"
+      ]
+    },
+    "IconText": {
+      "file": "Cards/IconText.oui",
+      "group": "Cards",
+      "propsExercised": [
+        "icon",
+        "iconVariant",
+        "iconSize",
+        "title",
+        "subtitle",
+        "bold",
+        "layout"
+      ],
+      "propsMissing": [],
+      "enumValuesMissing": {},
+      "instances": 8,
+      "alsoUses": [
+        "Icon",
+        "InlineHeader",
+        "SnippetCardBlock",
+        "SnippetCardItem",
+        "Stack",
+        "Text"
+      ]
+    },
+    "ImageText": {
+      "file": "Cards/ImageText.oui",
+      "group": "Cards",
+      "propsExercised": [
+        "src",
+        "alt",
+        "title",
+        "subtitle",
+        "bold",
+        "layout",
+        "imageSize"
+      ],
+      "propsMissing": [],
+      "enumValuesMissing": {},
+      "instances": 4,
+      "alsoUses": [
+        "BoldText",
+        "InlineHeader",
+        "MetricIndicatorInline",
+        "OverviewCardBlock",
+        "OverviewCardItem",
+        "SnippetCardBlock",
+        "SnippetCardItem",
+        "Stack"
+      ]
+    },
+    "ImageTextLarge": {
+      "file": "Cards/ImageTextLarge.oui",
+      "group": "Cards",
+      "propsExercised": [
+        "src",
+        "alt",
+        "title",
+        "subtitle",
+        "bold"
+      ],
+      "propsMissing": [],
+      "enumValuesMissing": {},
+      "instances": 2,
+      "alsoUses": [
+        "Button",
+        "CompositeCardBlock",
+        "CompositeCardItem",
+        "InlineHeader",
+        "Stack",
+        "TagBlock"
+      ]
+    },
+    "MetricIndicatorInline": {
+      "file": "Cards/MetricIndicatorInline.oui",
+      "group": "Cards",
+      "propsExercised": [
+        "value",
+        "subtext",
+        "trend"
+      ],
+      "propsMissing": [],
+      "enumValuesMissing": {},
+      "instances": 5,
+      "alsoUses": [
+        "CompositeCardBlock",
+        "CompositeCardItem",
+        "Icon",
+        "IconText",
+        "InlineHeader",
+        "OverviewCardBlock",
+        "OverviewCardItem",
+        "Stack",
+        "Text"
+      ]
+    },
+    "MetricIndicatorWithStrikethrough": {
+      "file": "Cards/MetricIndicatorWithStrikethrough.oui",
+      "group": "Cards",
+      "propsExercised": [
+        "value",
+        "subtext",
+        "previousValue",
+        "trend"
+      ],
+      "propsMissing": [],
+      "enumValuesMissing": {},
+      "instances": 3,
+      "alsoUses": [
+        "Button",
+        "CompositeCardBlock",
+        "CompositeCardItem",
+        "InlineHeader",
+        "Stack",
+        "Text"
+      ]
+    }
+  },
+  "showcase": "ALL.oui",
+  "showcaseComponents": [
+    "Accordion",
+    "AccordionItem",
+    "AreaChart",
+    "BarChart",
+    "Button",
+    "Buttons",
+    "Callout",
+    "Card",
+    "CardHeader",
+    "CodeBlock",
+    "Col",
+    "EntityList",
+    "Form",
+    "FormControl",
+    "HorizontalBarChart",
+    "Icon",
+    "IconButton",
+    "IconText",
+    "InlineHeader",
+    "Input",
+    "LineChart",
+    "ListBlock",
+    "ListItem",
+    "MarkDownRenderer",
+    "MetricIndicatorInline",
+    "Modal",
+    "OverviewCardBlock",
+    "OverviewCardItem",
+    "PieChart",
+    "Point",
+    "RadarChart",
+    "RadialChart",
+    "RadioGroup",
+    "RadioItem",
+    "ScatterChart",
+    "ScatterSeries",
+    "Select",
+    "SelectItem",
+    "Separator",
+    "Series",
+    "SingleStackedBarChart",
+    "Stack",
+    "Steps",
+    "StepsItem",
+    "TabItem",
+    "Table",
+    "Tabs",
+    "Tag",
+    "TagBlock",
+    "TextCallout"
+  ]
+}

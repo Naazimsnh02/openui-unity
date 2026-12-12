@@ -1,0 +1,4 @@
+root = Stack([title, missingCard, TextContent("Count: " + @Count([a, b, c]))])
+title = TextContent("Some references are missing", "large-heavy")
+a = 1
+c = 3

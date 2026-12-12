@@ -1,0 +1,22 @@
+{
+  "root": null,
+  "errors": [
+    {
+      "code": "no-root",
+      "statementId": "root"
+    }
+  ],
+  "errorObjects": [
+    {
+      "source": "runtime",
+      "code": "no-root",
+      "statementId": "root"
+    }
+  ],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": false,
+  "state": {
+    "$show": false
+  }
+}

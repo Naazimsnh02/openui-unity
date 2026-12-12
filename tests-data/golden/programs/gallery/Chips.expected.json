@@ -1,0 +1,156 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "TextContent",
+          "props": {
+            "text": "Personalize your news feed",
+            "size": "large-heavy"
+          }
+        },
+        {
+          "type": "Form",
+          "props": {
+            "name": "feed",
+            "buttons": {
+              "type": "Buttons",
+              "props": {
+                "buttons": [
+                  {
+                    "type": "Button",
+                    "props": {
+                      "label": "Save feed",
+                      "action": {
+                        "actions": [
+                          {
+                            "action": "ToAssistant",
+                            "args": [
+                              "Save news feed"
+                            ]
+                          }
+                        ]
+                      },
+                      "variant": "primary"
+                    }
+                  }
+                ]
+              }
+            },
+            "fields": [
+              {
+                "type": "FormControl",
+                "props": {
+                  "label": "Topics",
+                  "input": {
+                    "type": "Chips",
+                    "props": {
+                      "name": "topics",
+                      "type": "multiple",
+                      "items": [
+                        {
+                          "type": "ChipItem",
+                          "props": {
+                            "value": "tech",
+                            "label": "Technology"
+                          }
+                        },
+                        {
+                          "type": "ChipItem",
+                          "props": {
+                            "value": "climate",
+                            "label": "Climate"
+                          }
+                        },
+                        {
+                          "type": "ChipItem",
+                          "props": {
+                            "value": "markets",
+                            "label": "Markets"
+                          }
+                        },
+                        {
+                          "type": "ChipItem",
+                          "props": {
+                            "value": "health",
+                            "label": "Health"
+                          }
+                        }
+                      ],
+                      "rules": {
+                        "required": true,
+                        "minLength": 1
+                      },
+                      "defaultValue": [
+                        "tech",
+                        "markets"
+                      ]
+                    }
+                  }
+                }
+              },
+              {
+                "type": "FormControl",
+                "props": {
+                  "label": "Region",
+                  "input": {
+                    "type": "Chips",
+                    "props": {
+                      "name": "region",
+                      "type": "single",
+                      "items": [
+                        {
+                          "type": "ChipItem",
+                          "props": {
+                            "value": "eu",
+                            "label": "Europe"
+                          }
+                        },
+                        {
+                          "type": "ChipItem",
+                          "props": {
+                            "value": "na",
+                            "label": "North America"
+                          }
+                        },
+                        {
+                          "type": "ChipItem",
+                          "props": {
+                            "value": "apac",
+                            "label": "Asia-Pacific"
+                          }
+                        }
+                      ],
+                      "defaultValue": "eu"
+                    }
+                  }
+                }
+              },
+              {
+                "type": "FormControl",
+                "props": {
+                  "label": "Format",
+                  "input": {
+                    "type": "Chips",
+                    "props": {
+                      "name": "format",
+                      "type": "multiple",
+                      "items": []
+                    }
+                  }
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "errors": [],
+  "errorObjects": [],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": false,
+  "state": {}
+}

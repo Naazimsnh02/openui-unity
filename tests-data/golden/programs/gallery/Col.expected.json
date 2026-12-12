@@ -1,0 +1,175 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "TextContent",
+          "props": {
+            "text": "Marathon results · Berlin 2024 (men's elite)",
+            "size": "large-heavy"
+          }
+        },
+        {
+          "type": "Table",
+          "props": {
+            "columns": [
+              {
+                "type": "Col",
+                "props": {
+                  "label": "Place",
+                  "data": [
+                    1,
+                    2,
+                    3,
+                    4,
+                    5
+                  ],
+                  "type": "number"
+                }
+              },
+              {
+                "type": "Col",
+                "props": {
+                  "label": "Runner",
+                  "data": [
+                    "Milkesa Mengesha",
+                    "Cybrian Kotut",
+                    "Haymanot Alew",
+                    "Tadese Takele",
+                    "Gabriel Geay"
+                  ],
+                  "type": "string"
+                }
+              },
+              {
+                "type": "Col",
+                "props": {
+                  "label": "Country",
+                  "data": [
+                    {
+                      "type": "Tag",
+                      "props": {
+                        "text": "ETH",
+                        "size": "sm",
+                        "variant": "neutral"
+                      }
+                    },
+                    {
+                      "type": "Tag",
+                      "props": {
+                        "text": "KEN",
+                        "size": "sm",
+                        "variant": "neutral"
+                      }
+                    },
+                    {
+                      "type": "Tag",
+                      "props": {
+                        "text": "ETH",
+                        "size": "sm",
+                        "variant": "neutral"
+                      }
+                    },
+                    {
+                      "type": "Tag",
+                      "props": {
+                        "text": "ETH",
+                        "size": "sm",
+                        "variant": "neutral"
+                      }
+                    },
+                    {
+                      "type": "Tag",
+                      "props": {
+                        "text": "TAN",
+                        "size": "sm",
+                        "variant": "neutral"
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "type": "Col",
+                "props": {
+                  "label": "Time",
+                  "data": [
+                    "2:03:17",
+                    "2:03:22",
+                    "2:03:31",
+                    "2:03:39",
+                    "2:03:54"
+                  ]
+                }
+              },
+              {
+                "type": "Col",
+                "props": {
+                  "label": "Pace (s/km)",
+                  "data": [
+                    175.2,
+                    175.3,
+                    175.5,
+                    175.7,
+                    176
+                  ],
+                  "type": "number"
+                }
+              },
+              {
+                "type": "Col",
+                "props": {
+                  "label": "Splits",
+                  "data": [
+                    {
+                      "type": "Button",
+                      "props": {
+                        "label": "View",
+                        "action": {
+                          "actions": [
+                            {
+                              "action": "ToAssistant",
+                              "args": [
+                                "Splits for Mengesha"
+                              ]
+                            }
+                          ]
+                        },
+                        "variant": "tertiary"
+                      }
+                    },
+                    {
+                      "type": "Button",
+                      "props": {
+                        "label": "View",
+                        "action": {
+                          "actions": [
+                            {
+                              "action": "ToAssistant",
+                              "args": [
+                                "Splits for Kotut"
+                              ]
+                            }
+                          ]
+                        },
+                        "variant": "tertiary"
+                      }
+                    }
+                  ],
+                  "type": "action"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "errors": [],
+  "errorObjects": [],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": false,
+  "state": {}
+}

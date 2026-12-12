@@ -1,0 +1,193 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "InlineHeader",
+          "props": {
+            "heading": "SaaS metrics",
+            "description": "November 2024"
+          }
+        },
+        {
+          "type": "OverviewCardBlock",
+          "props": {
+            "items": [
+              {
+                "type": "OverviewCardItem",
+                "props": {
+                  "id": "mrr",
+                  "top": {
+                    "type": "IconText",
+                    "props": {
+                      "icon": {
+                        "type": "Icon",
+                        "props": {
+                          "name": "trending-up",
+                          "category": "finance"
+                        }
+                      },
+                      "iconVariant": "success",
+                      "iconSize": "s",
+                      "title": "MRR",
+                      "bold": false,
+                      "layout": "horizontal"
+                    }
+                  },
+                  "bottom": {
+                    "type": "MetricIndicatorInline",
+                    "props": {
+                      "value": "$482K",
+                      "subtext": "vs. October",
+                      "trend": {
+                        "direction": "up",
+                        "value": 7.4
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "type": "OverviewCardItem",
+                "props": {
+                  "id": "churn",
+                  "top": {
+                    "type": "IconText",
+                    "props": {
+                      "icon": {
+                        "type": "Icon",
+                        "props": {
+                          "name": "user-minus",
+                          "category": "people"
+                        }
+                      },
+                      "iconVariant": "danger",
+                      "iconSize": "s",
+                      "title": "Logo churn",
+                      "bold": false,
+                      "layout": "horizontal"
+                    }
+                  },
+                  "bottom": {
+                    "type": "MetricIndicatorInline",
+                    "props": {
+                      "value": "2.1%",
+                      "subtext": "vs. October",
+                      "trend": {
+                        "direction": "down",
+                        "value": 0.6
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "type": "OverviewCardItem",
+                "props": {
+                  "id": "nps",
+                  "top": {
+                    "type": "IconText",
+                    "props": {
+                      "icon": {
+                        "type": "Icon",
+                        "props": {
+                          "name": "smile",
+                          "category": "people"
+                        }
+                      },
+                      "iconVariant": "info",
+                      "iconSize": "s",
+                      "title": "NPS",
+                      "bold": false,
+                      "layout": "horizontal"
+                    }
+                  },
+                  "bottom": {
+                    "type": "MetricIndicatorInline",
+                    "props": {
+                      "value": "54"
+                    }
+                  }
+                }
+              }
+            ],
+            "layout": "grid",
+            "responsive": true
+          }
+        },
+        {
+          "type": "CompositeCardBlock",
+          "props": {
+            "items": [
+              {
+                "type": "CompositeCardItem",
+                "props": {
+                  "id": "cac",
+                  "header": {
+                    "type": "Text",
+                    "props": {
+                      "variant": "text",
+                      "value": "CAC payback",
+                      "subtextVariant": "text",
+                      "size": "sm"
+                    }
+                  },
+                  "body": [
+                    {
+                      "type": "MetricIndicatorInline",
+                      "props": {
+                        "value": "11.2 months",
+                        "subtext": "target 12",
+                        "trend": {
+                          "direction": "down",
+                          "value": 9
+                        }
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "type": "CompositeCardItem",
+                "props": {
+                  "id": "ltv",
+                  "header": {
+                    "type": "Text",
+                    "props": {
+                      "variant": "text",
+                      "value": "LTV : CAC",
+                      "subtextVariant": "text",
+                      "size": "sm"
+                    }
+                  },
+                  "body": [
+                    {
+                      "type": "MetricIndicatorInline",
+                      "props": {
+                        "value": "4.3x",
+                        "subtext": "target 3x",
+                        "trend": {
+                          "direction": "up",
+                          "value": 12
+                        }
+                      }
+                    }
+                  ]
+                }
+              }
+            ],
+            "layout": "grid",
+            "responsive": true
+          }
+        }
+      ]
+    }
+  },
+  "errors": [],
+  "errorObjects": [],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": false,
+  "state": {}
+}

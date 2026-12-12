@@ -1,0 +1,9 @@
+{
+  "name": "OpenUI.Demo.Editor",
+  "rootNamespace": "OpenUI.Demo.Editor",
+  "references": [
+    "OpenUI.Demo", "OpenUI.Samples.ChatDemo", "OpenUI.Samples.ComponentGallery", "OpenUI.Samples.CustomComponent", "OpenUI.Samples.WorldSpaceTerminal"
+  ],
+  "includePlatforms": ["Editor"],
+  "autoReferenced": false
+}

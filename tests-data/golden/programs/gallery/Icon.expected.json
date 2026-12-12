@@ -1,0 +1,213 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "CardHeader",
+          "props": {
+            "title": "Weather · Lisbon",
+            "subtitle": "Saturday 14 December 2024"
+          }
+        },
+        {
+          "type": "Stack",
+          "props": {
+            "children": [
+              {
+                "type": "Icon",
+                "props": {
+                  "name": "sun",
+                  "category": "weather"
+                }
+              },
+              {
+                "type": "Icon",
+                "props": {
+                  "name": "cloud-rain",
+                  "category": "weather"
+                }
+              },
+              {
+                "type": "Icon",
+                "props": {
+                  "name": "wind",
+                  "category": "weather"
+                }
+              },
+              {
+                "type": "Icon",
+                "props": {
+                  "name": "thermometer",
+                  "category": "weather"
+                }
+              },
+              {
+                "type": "Icon",
+                "props": {
+                  "name": "umbrella",
+                  "category": "weather"
+                }
+              }
+            ],
+            "direction": "row",
+            "gap": "l",
+            "align": "center"
+          }
+        },
+        {
+          "type": "Buttons",
+          "props": {
+            "buttons": [
+              {
+                "type": "IconButton",
+                "props": {
+                  "name": "Refresh forecast",
+                  "icon": {
+                    "type": "Icon",
+                    "props": {
+                      "name": "refresh-cw",
+                      "category": "arrows"
+                    }
+                  },
+                  "action": {
+                    "actions": [
+                      {
+                        "action": "ToAssistant",
+                        "args": [
+                          "Refresh the Lisbon forecast"
+                        ]
+                      }
+                    ]
+                  },
+                  "variant": "secondary",
+                  "size": "small",
+                  "shape": "circle"
+                }
+              },
+              {
+                "type": "IconButton",
+                "props": {
+                  "name": "Share",
+                  "icon": {
+                    "type": "Icon",
+                    "props": {
+                      "name": "share-2",
+                      "category": "social"
+                    }
+                  },
+                  "action": {
+                    "actions": [
+                      {
+                        "action": "OpenUrl",
+                        "args": [
+                          "https://weather.example.com/lisbon"
+                        ]
+                      }
+                    ]
+                  },
+                  "variant": "tertiary",
+                  "size": "small",
+                  "shape": "square"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "TagBlock",
+          "props": {
+            "tags": [
+              "High 17°C",
+              "Low 11°C",
+              "Rain 40%",
+              "Wind 22 km/h NW"
+            ],
+            "size": "sm"
+          }
+        },
+        {
+          "type": "SnippetCardBlock",
+          "props": {
+            "items": [
+              {
+                "type": "SnippetCardItem",
+                "props": {
+                  "id": "uv",
+                  "lhs": {
+                    "type": "IconText",
+                    "props": {
+                      "icon": {
+                        "type": "Icon",
+                        "props": {
+                          "name": "sun-medium",
+                          "category": "weather"
+                        }
+                      },
+                      "iconVariant": "warning",
+                      "iconSize": "m",
+                      "title": "UV index",
+                      "subtitle": "Moderate",
+                      "bold": false,
+                      "layout": "horizontal"
+                    }
+                  },
+                  "rhs": {
+                    "type": "BoldText",
+                    "props": {
+                      "variant": "number",
+                      "value": "5",
+                      "subtextVariant": "text",
+                      "size": "sm"
+                    }
+                  }
+                }
+              },
+              {
+                "type": "SnippetCardItem",
+                "props": {
+                  "id": "humidity",
+                  "lhs": {
+                    "type": "IconText",
+                    "props": {
+                      "icon": {
+                        "type": "Icon",
+                        "props": {
+                          "name": "droplets",
+                          "category": "weather"
+                        }
+                      },
+                      "iconVariant": "info",
+                      "iconSize": "m",
+                      "title": "Humidity",
+                      "subtitle": "Afternoon",
+                      "bold": false,
+                      "layout": "horizontal"
+                    }
+                  },
+                  "rhs": {
+                    "type": "BoldText",
+                    "props": {
+                      "variant": "number",
+                      "value": "72%",
+                      "subtextVariant": "text",
+                      "size": "sm"
+                    }
+                  }
+                }
+              }
+            ],
+            "layout": "grid",
+            "responsive": true
+          }
+        }
+      ]
+    }
+  },
+  "errors": [],
+  "errorObjects": [],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": false,
+  "state": {}
+}

@@ -1,0 +1,33 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "TextContent",
+          "props": {
+            "text": "Fallback entry"
+          }
+        }
+      ]
+    }
+  },
+  "errors": [
+    {
+      "code": "no-root",
+      "statementId": "page"
+    }
+  ],
+  "errorObjects": [
+    {
+      "source": "parser",
+      "code": "no-root",
+      "statementId": "page",
+      "component": "Stack"
+    }
+  ],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": false,
+  "state": {}
+}

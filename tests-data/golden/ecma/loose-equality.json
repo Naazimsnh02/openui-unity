@@ -1,0 +1,13819 @@
+[
+  {
+    "input": [
+      null,
+      null
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      null,
+      true
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      null,
+      false
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      null,
+      0
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      null,
+      {
+        "$number": "-0"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      null,
+      1
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      null,
+      -1
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      null,
+      2
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      null,
+      0.5
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      null,
+      {
+        "$number": "NaN"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      null,
+      {
+        "$number": "Infinity"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      null,
+      {
+        "$number": "-Infinity"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      null,
+      1000
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      null,
+      16
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      null,
+      ""
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      null,
+      " "
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      null,
+      "0"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      null,
+      "1"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      null,
+      "-1"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      null,
+      " 1 "
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      null,
+      "1.0"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      null,
+      "01"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      null,
+      "0x10"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      null,
+      "1e3"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      null,
+      "true"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      null,
+      "false"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      null,
+      "null"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      null,
+      "NaN"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      null,
+      "Infinity"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      null,
+      "abc"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      null,
+      "a"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      null,
+      []
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      null,
+      [
+        0
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      null,
+      [
+        1
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      null,
+      [
+        "1"
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      null,
+      [
+        1,
+        2
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      null,
+      [
+        null
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      null,
+      [
+        []
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      null,
+      [
+        "a"
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      null,
+      {}
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      null,
+      {
+        "a": 1
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      true,
+      null
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      true,
+      true
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      true,
+      false
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      true,
+      0
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      true,
+      {
+        "$number": "-0"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      true,
+      1
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      true,
+      -1
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      true,
+      2
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      true,
+      0.5
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      true,
+      {
+        "$number": "NaN"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      true,
+      {
+        "$number": "Infinity"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      true,
+      {
+        "$number": "-Infinity"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      true,
+      1000
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      true,
+      16
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      true,
+      ""
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      true,
+      " "
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      true,
+      "0"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      true,
+      "1"
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      true,
+      "-1"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      true,
+      " 1 "
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      true,
+      "1.0"
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      true,
+      "01"
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      true,
+      "0x10"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      true,
+      "1e3"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      true,
+      "true"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      true,
+      "false"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      true,
+      "null"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      true,
+      "NaN"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      true,
+      "Infinity"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      true,
+      "abc"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      true,
+      "a"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      true,
+      []
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      true,
+      [
+        0
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      true,
+      [
+        1
+      ]
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      true,
+      [
+        "1"
+      ]
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      true,
+      [
+        1,
+        2
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      true,
+      [
+        null
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      true,
+      [
+        []
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      true,
+      [
+        "a"
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      true,
+      {}
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      true,
+      {
+        "a": 1
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      false,
+      null
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      false,
+      true
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      false,
+      false
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      false,
+      0
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      false,
+      {
+        "$number": "-0"
+      }
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      false,
+      1
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      false,
+      -1
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      false,
+      2
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      false,
+      0.5
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      false,
+      {
+        "$number": "NaN"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      false,
+      {
+        "$number": "Infinity"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      false,
+      {
+        "$number": "-Infinity"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      false,
+      1000
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      false,
+      16
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      false,
+      ""
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      false,
+      " "
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      false,
+      "0"
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      false,
+      "1"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      false,
+      "-1"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      false,
+      " 1 "
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      false,
+      "1.0"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      false,
+      "01"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      false,
+      "0x10"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      false,
+      "1e3"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      false,
+      "true"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      false,
+      "false"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      false,
+      "null"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      false,
+      "NaN"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      false,
+      "Infinity"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      false,
+      "abc"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      false,
+      "a"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      false,
+      []
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      false,
+      [
+        0
+      ]
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      false,
+      [
+        1
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      false,
+      [
+        "1"
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      false,
+      [
+        1,
+        2
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      false,
+      [
+        null
+      ]
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      false,
+      [
+        []
+      ]
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      false,
+      [
+        "a"
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      false,
+      {}
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      false,
+      {
+        "a": 1
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      0,
+      null
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      0,
+      true
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      0,
+      false
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      0,
+      0
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      0,
+      {
+        "$number": "-0"
+      }
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      0,
+      1
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      0,
+      -1
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      0,
+      2
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      0,
+      0.5
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      0,
+      {
+        "$number": "NaN"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      0,
+      {
+        "$number": "Infinity"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      0,
+      {
+        "$number": "-Infinity"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      0,
+      1000
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      0,
+      16
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      0,
+      ""
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      0,
+      " "
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      0,
+      "0"
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      0,
+      "1"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      0,
+      "-1"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      0,
+      " 1 "
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      0,
+      "1.0"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      0,
+      "01"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      0,
+      "0x10"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      0,
+      "1e3"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      0,
+      "true"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      0,
+      "false"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      0,
+      "null"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      0,
+      "NaN"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      0,
+      "Infinity"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      0,
+      "abc"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      0,
+      "a"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      0,
+      []
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      0,
+      [
+        0
+      ]
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      0,
+      [
+        1
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      0,
+      [
+        "1"
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      0,
+      [
+        1,
+        2
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      0,
+      [
+        null
+      ]
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      0,
+      [
+        []
+      ]
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      0,
+      [
+        "a"
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      0,
+      {}
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      0,
+      {
+        "a": 1
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "-0"
+      },
+      null
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "-0"
+      },
+      true
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "-0"
+      },
+      false
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      {
+        "$number": "-0"
+      },
+      0
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      {
+        "$number": "-0"
+      },
+      {
+        "$number": "-0"
+      }
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      {
+        "$number": "-0"
+      },
+      1
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "-0"
+      },
+      -1
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "-0"
+      },
+      2
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "-0"
+      },
+      0.5
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "-0"
+      },
+      {
+        "$number": "NaN"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "-0"
+      },
+      {
+        "$number": "Infinity"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "-0"
+      },
+      {
+        "$number": "-Infinity"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "-0"
+      },
+      1000
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "-0"
+      },
+      16
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "-0"
+      },
+      ""
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      {
+        "$number": "-0"
+      },
+      " "
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      {
+        "$number": "-0"
+      },
+      "0"
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      {
+        "$number": "-0"
+      },
+      "1"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "-0"
+      },
+      "-1"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "-0"
+      },
+      " 1 "
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "-0"
+      },
+      "1.0"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "-0"
+      },
+      "01"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "-0"
+      },
+      "0x10"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "-0"
+      },
+      "1e3"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "-0"
+      },
+      "true"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "-0"
+      },
+      "false"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "-0"
+      },
+      "null"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "-0"
+      },
+      "NaN"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "-0"
+      },
+      "Infinity"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "-0"
+      },
+      "abc"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "-0"
+      },
+      "a"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "-0"
+      },
+      []
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      {
+        "$number": "-0"
+      },
+      [
+        0
+      ]
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      {
+        "$number": "-0"
+      },
+      [
+        1
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "-0"
+      },
+      [
+        "1"
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "-0"
+      },
+      [
+        1,
+        2
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "-0"
+      },
+      [
+        null
+      ]
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      {
+        "$number": "-0"
+      },
+      [
+        []
+      ]
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      {
+        "$number": "-0"
+      },
+      [
+        "a"
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "-0"
+      },
+      {}
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "-0"
+      },
+      {
+        "a": 1
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      1,
+      null
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      1,
+      true
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      1,
+      false
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      1,
+      0
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      1,
+      {
+        "$number": "-0"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      1,
+      1
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      1,
+      -1
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      1,
+      2
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      1,
+      0.5
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      1,
+      {
+        "$number": "NaN"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      1,
+      {
+        "$number": "Infinity"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      1,
+      {
+        "$number": "-Infinity"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      1,
+      1000
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      1,
+      16
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      1,
+      ""
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      1,
+      " "
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      1,
+      "0"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      1,
+      "1"
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      1,
+      "-1"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      1,
+      " 1 "
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      1,
+      "1.0"
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      1,
+      "01"
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      1,
+      "0x10"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      1,
+      "1e3"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      1,
+      "true"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      1,
+      "false"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      1,
+      "null"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      1,
+      "NaN"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      1,
+      "Infinity"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      1,
+      "abc"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      1,
+      "a"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      1,
+      []
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      1,
+      [
+        0
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      1,
+      [
+        1
+      ]
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      1,
+      [
+        "1"
+      ]
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      1,
+      [
+        1,
+        2
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      1,
+      [
+        null
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      1,
+      [
+        []
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      1,
+      [
+        "a"
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      1,
+      {}
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      1,
+      {
+        "a": 1
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      -1,
+      null
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      -1,
+      true
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      -1,
+      false
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      -1,
+      0
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      -1,
+      {
+        "$number": "-0"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      -1,
+      1
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      -1,
+      -1
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      -1,
+      2
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      -1,
+      0.5
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      -1,
+      {
+        "$number": "NaN"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      -1,
+      {
+        "$number": "Infinity"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      -1,
+      {
+        "$number": "-Infinity"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      -1,
+      1000
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      -1,
+      16
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      -1,
+      ""
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      -1,
+      " "
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      -1,
+      "0"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      -1,
+      "1"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      -1,
+      "-1"
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      -1,
+      " 1 "
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      -1,
+      "1.0"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      -1,
+      "01"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      -1,
+      "0x10"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      -1,
+      "1e3"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      -1,
+      "true"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      -1,
+      "false"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      -1,
+      "null"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      -1,
+      "NaN"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      -1,
+      "Infinity"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      -1,
+      "abc"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      -1,
+      "a"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      -1,
+      []
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      -1,
+      [
+        0
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      -1,
+      [
+        1
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      -1,
+      [
+        "1"
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      -1,
+      [
+        1,
+        2
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      -1,
+      [
+        null
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      -1,
+      [
+        []
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      -1,
+      [
+        "a"
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      -1,
+      {}
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      -1,
+      {
+        "a": 1
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      2,
+      null
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      2,
+      true
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      2,
+      false
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      2,
+      0
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      2,
+      {
+        "$number": "-0"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      2,
+      1
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      2,
+      -1
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      2,
+      2
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      2,
+      0.5
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      2,
+      {
+        "$number": "NaN"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      2,
+      {
+        "$number": "Infinity"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      2,
+      {
+        "$number": "-Infinity"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      2,
+      1000
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      2,
+      16
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      2,
+      ""
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      2,
+      " "
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      2,
+      "0"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      2,
+      "1"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      2,
+      "-1"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      2,
+      " 1 "
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      2,
+      "1.0"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      2,
+      "01"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      2,
+      "0x10"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      2,
+      "1e3"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      2,
+      "true"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      2,
+      "false"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      2,
+      "null"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      2,
+      "NaN"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      2,
+      "Infinity"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      2,
+      "abc"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      2,
+      "a"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      2,
+      []
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      2,
+      [
+        0
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      2,
+      [
+        1
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      2,
+      [
+        "1"
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      2,
+      [
+        1,
+        2
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      2,
+      [
+        null
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      2,
+      [
+        []
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      2,
+      [
+        "a"
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      2,
+      {}
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      2,
+      {
+        "a": 1
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      0.5,
+      null
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      0.5,
+      true
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      0.5,
+      false
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      0.5,
+      0
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      0.5,
+      {
+        "$number": "-0"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      0.5,
+      1
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      0.5,
+      -1
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      0.5,
+      2
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      0.5,
+      0.5
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      0.5,
+      {
+        "$number": "NaN"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      0.5,
+      {
+        "$number": "Infinity"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      0.5,
+      {
+        "$number": "-Infinity"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      0.5,
+      1000
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      0.5,
+      16
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      0.5,
+      ""
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      0.5,
+      " "
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      0.5,
+      "0"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      0.5,
+      "1"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      0.5,
+      "-1"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      0.5,
+      " 1 "
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      0.5,
+      "1.0"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      0.5,
+      "01"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      0.5,
+      "0x10"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      0.5,
+      "1e3"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      0.5,
+      "true"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      0.5,
+      "false"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      0.5,
+      "null"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      0.5,
+      "NaN"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      0.5,
+      "Infinity"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      0.5,
+      "abc"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      0.5,
+      "a"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      0.5,
+      []
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      0.5,
+      [
+        0
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      0.5,
+      [
+        1
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      0.5,
+      [
+        "1"
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      0.5,
+      [
+        1,
+        2
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      0.5,
+      [
+        null
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      0.5,
+      [
+        []
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      0.5,
+      [
+        "a"
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      0.5,
+      {}
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      0.5,
+      {
+        "a": 1
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "NaN"
+      },
+      null
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "NaN"
+      },
+      true
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "NaN"
+      },
+      false
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "NaN"
+      },
+      0
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "NaN"
+      },
+      {
+        "$number": "-0"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "NaN"
+      },
+      1
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "NaN"
+      },
+      -1
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "NaN"
+      },
+      2
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "NaN"
+      },
+      0.5
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "NaN"
+      },
+      {
+        "$number": "NaN"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "NaN"
+      },
+      {
+        "$number": "Infinity"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "NaN"
+      },
+      {
+        "$number": "-Infinity"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "NaN"
+      },
+      1000
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "NaN"
+      },
+      16
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "NaN"
+      },
+      ""
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "NaN"
+      },
+      " "
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "NaN"
+      },
+      "0"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "NaN"
+      },
+      "1"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "NaN"
+      },
+      "-1"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "NaN"
+      },
+      " 1 "
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "NaN"
+      },
+      "1.0"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "NaN"
+      },
+      "01"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "NaN"
+      },
+      "0x10"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "NaN"
+      },
+      "1e3"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "NaN"
+      },
+      "true"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "NaN"
+      },
+      "false"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "NaN"
+      },
+      "null"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "NaN"
+      },
+      "NaN"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "NaN"
+      },
+      "Infinity"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "NaN"
+      },
+      "abc"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "NaN"
+      },
+      "a"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "NaN"
+      },
+      []
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "NaN"
+      },
+      [
+        0
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "NaN"
+      },
+      [
+        1
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "NaN"
+      },
+      [
+        "1"
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "NaN"
+      },
+      [
+        1,
+        2
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "NaN"
+      },
+      [
+        null
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "NaN"
+      },
+      [
+        []
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "NaN"
+      },
+      [
+        "a"
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "NaN"
+      },
+      {}
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "NaN"
+      },
+      {
+        "a": 1
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "Infinity"
+      },
+      null
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "Infinity"
+      },
+      true
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "Infinity"
+      },
+      false
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "Infinity"
+      },
+      0
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "Infinity"
+      },
+      {
+        "$number": "-0"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "Infinity"
+      },
+      1
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "Infinity"
+      },
+      -1
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "Infinity"
+      },
+      2
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "Infinity"
+      },
+      0.5
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "Infinity"
+      },
+      {
+        "$number": "NaN"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "Infinity"
+      },
+      {
+        "$number": "Infinity"
+      }
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      {
+        "$number": "Infinity"
+      },
+      {
+        "$number": "-Infinity"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "Infinity"
+      },
+      1000
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "Infinity"
+      },
+      16
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "Infinity"
+      },
+      ""
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "Infinity"
+      },
+      " "
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "Infinity"
+      },
+      "0"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "Infinity"
+      },
+      "1"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "Infinity"
+      },
+      "-1"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "Infinity"
+      },
+      " 1 "
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "Infinity"
+      },
+      "1.0"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "Infinity"
+      },
+      "01"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "Infinity"
+      },
+      "0x10"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "Infinity"
+      },
+      "1e3"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "Infinity"
+      },
+      "true"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "Infinity"
+      },
+      "false"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "Infinity"
+      },
+      "null"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "Infinity"
+      },
+      "NaN"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "Infinity"
+      },
+      "Infinity"
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      {
+        "$number": "Infinity"
+      },
+      "abc"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "Infinity"
+      },
+      "a"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "Infinity"
+      },
+      []
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "Infinity"
+      },
+      [
+        0
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "Infinity"
+      },
+      [
+        1
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "Infinity"
+      },
+      [
+        "1"
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "Infinity"
+      },
+      [
+        1,
+        2
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "Infinity"
+      },
+      [
+        null
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "Infinity"
+      },
+      [
+        []
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "Infinity"
+      },
+      [
+        "a"
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "Infinity"
+      },
+      {}
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "Infinity"
+      },
+      {
+        "a": 1
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "-Infinity"
+      },
+      null
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "-Infinity"
+      },
+      true
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "-Infinity"
+      },
+      false
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "-Infinity"
+      },
+      0
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "-Infinity"
+      },
+      {
+        "$number": "-0"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "-Infinity"
+      },
+      1
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "-Infinity"
+      },
+      -1
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "-Infinity"
+      },
+      2
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "-Infinity"
+      },
+      0.5
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "-Infinity"
+      },
+      {
+        "$number": "NaN"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "-Infinity"
+      },
+      {
+        "$number": "Infinity"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "-Infinity"
+      },
+      {
+        "$number": "-Infinity"
+      }
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      {
+        "$number": "-Infinity"
+      },
+      1000
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "-Infinity"
+      },
+      16
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "-Infinity"
+      },
+      ""
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "-Infinity"
+      },
+      " "
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "-Infinity"
+      },
+      "0"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "-Infinity"
+      },
+      "1"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "-Infinity"
+      },
+      "-1"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "-Infinity"
+      },
+      " 1 "
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "-Infinity"
+      },
+      "1.0"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "-Infinity"
+      },
+      "01"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "-Infinity"
+      },
+      "0x10"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "-Infinity"
+      },
+      "1e3"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "-Infinity"
+      },
+      "true"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "-Infinity"
+      },
+      "false"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "-Infinity"
+      },
+      "null"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "-Infinity"
+      },
+      "NaN"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "-Infinity"
+      },
+      "Infinity"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "-Infinity"
+      },
+      "abc"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "-Infinity"
+      },
+      "a"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "-Infinity"
+      },
+      []
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "-Infinity"
+      },
+      [
+        0
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "-Infinity"
+      },
+      [
+        1
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "-Infinity"
+      },
+      [
+        "1"
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "-Infinity"
+      },
+      [
+        1,
+        2
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "-Infinity"
+      },
+      [
+        null
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "-Infinity"
+      },
+      [
+        []
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "-Infinity"
+      },
+      [
+        "a"
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "-Infinity"
+      },
+      {}
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "$number": "-Infinity"
+      },
+      {
+        "a": 1
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      1000,
+      null
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      1000,
+      true
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      1000,
+      false
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      1000,
+      0
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      1000,
+      {
+        "$number": "-0"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      1000,
+      1
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      1000,
+      -1
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      1000,
+      2
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      1000,
+      0.5
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      1000,
+      {
+        "$number": "NaN"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      1000,
+      {
+        "$number": "Infinity"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      1000,
+      {
+        "$number": "-Infinity"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      1000,
+      1000
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      1000,
+      16
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      1000,
+      ""
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      1000,
+      " "
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      1000,
+      "0"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      1000,
+      "1"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      1000,
+      "-1"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      1000,
+      " 1 "
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      1000,
+      "1.0"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      1000,
+      "01"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      1000,
+      "0x10"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      1000,
+      "1e3"
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      1000,
+      "true"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      1000,
+      "false"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      1000,
+      "null"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      1000,
+      "NaN"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      1000,
+      "Infinity"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      1000,
+      "abc"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      1000,
+      "a"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      1000,
+      []
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      1000,
+      [
+        0
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      1000,
+      [
+        1
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      1000,
+      [
+        "1"
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      1000,
+      [
+        1,
+        2
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      1000,
+      [
+        null
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      1000,
+      [
+        []
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      1000,
+      [
+        "a"
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      1000,
+      {}
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      1000,
+      {
+        "a": 1
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      16,
+      null
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      16,
+      true
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      16,
+      false
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      16,
+      0
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      16,
+      {
+        "$number": "-0"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      16,
+      1
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      16,
+      -1
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      16,
+      2
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      16,
+      0.5
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      16,
+      {
+        "$number": "NaN"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      16,
+      {
+        "$number": "Infinity"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      16,
+      {
+        "$number": "-Infinity"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      16,
+      1000
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      16,
+      16
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      16,
+      ""
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      16,
+      " "
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      16,
+      "0"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      16,
+      "1"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      16,
+      "-1"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      16,
+      " 1 "
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      16,
+      "1.0"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      16,
+      "01"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      16,
+      "0x10"
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      16,
+      "1e3"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      16,
+      "true"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      16,
+      "false"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      16,
+      "null"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      16,
+      "NaN"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      16,
+      "Infinity"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      16,
+      "abc"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      16,
+      "a"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      16,
+      []
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      16,
+      [
+        0
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      16,
+      [
+        1
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      16,
+      [
+        "1"
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      16,
+      [
+        1,
+        2
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      16,
+      [
+        null
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      16,
+      [
+        []
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      16,
+      [
+        "a"
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      16,
+      {}
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      16,
+      {
+        "a": 1
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "",
+      null
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "",
+      true
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "",
+      false
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      "",
+      0
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      "",
+      {
+        "$number": "-0"
+      }
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      "",
+      1
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "",
+      -1
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "",
+      2
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "",
+      0.5
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "",
+      {
+        "$number": "NaN"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "",
+      {
+        "$number": "Infinity"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "",
+      {
+        "$number": "-Infinity"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "",
+      1000
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "",
+      16
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "",
+      ""
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      "",
+      " "
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "",
+      "0"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "",
+      "1"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "",
+      "-1"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "",
+      " 1 "
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "",
+      "1.0"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "",
+      "01"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "",
+      "0x10"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "",
+      "1e3"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "",
+      "true"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "",
+      "false"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "",
+      "null"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "",
+      "NaN"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "",
+      "Infinity"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "",
+      "abc"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "",
+      "a"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "",
+      []
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      "",
+      [
+        0
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "",
+      [
+        1
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "",
+      [
+        "1"
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "",
+      [
+        1,
+        2
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "",
+      [
+        null
+      ]
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      "",
+      [
+        []
+      ]
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      "",
+      [
+        "a"
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "",
+      {}
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "",
+      {
+        "a": 1
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      " ",
+      null
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      " ",
+      true
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      " ",
+      false
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      " ",
+      0
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      " ",
+      {
+        "$number": "-0"
+      }
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      " ",
+      1
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      " ",
+      -1
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      " ",
+      2
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      " ",
+      0.5
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      " ",
+      {
+        "$number": "NaN"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      " ",
+      {
+        "$number": "Infinity"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      " ",
+      {
+        "$number": "-Infinity"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      " ",
+      1000
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      " ",
+      16
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      " ",
+      ""
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      " ",
+      " "
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      " ",
+      "0"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      " ",
+      "1"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      " ",
+      "-1"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      " ",
+      " 1 "
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      " ",
+      "1.0"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      " ",
+      "01"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      " ",
+      "0x10"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      " ",
+      "1e3"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      " ",
+      "true"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      " ",
+      "false"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      " ",
+      "null"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      " ",
+      "NaN"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      " ",
+      "Infinity"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      " ",
+      "abc"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      " ",
+      "a"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      " ",
+      []
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      " ",
+      [
+        0
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      " ",
+      [
+        1
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      " ",
+      [
+        "1"
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      " ",
+      [
+        1,
+        2
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      " ",
+      [
+        null
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      " ",
+      [
+        []
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      " ",
+      [
+        "a"
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      " ",
+      {}
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      " ",
+      {
+        "a": 1
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "0",
+      null
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "0",
+      true
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "0",
+      false
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      "0",
+      0
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      "0",
+      {
+        "$number": "-0"
+      }
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      "0",
+      1
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "0",
+      -1
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "0",
+      2
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "0",
+      0.5
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "0",
+      {
+        "$number": "NaN"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "0",
+      {
+        "$number": "Infinity"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "0",
+      {
+        "$number": "-Infinity"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "0",
+      1000
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "0",
+      16
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "0",
+      ""
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "0",
+      " "
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "0",
+      "0"
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      "0",
+      "1"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "0",
+      "-1"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "0",
+      " 1 "
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "0",
+      "1.0"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "0",
+      "01"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "0",
+      "0x10"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "0",
+      "1e3"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "0",
+      "true"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "0",
+      "false"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "0",
+      "null"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "0",
+      "NaN"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "0",
+      "Infinity"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "0",
+      "abc"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "0",
+      "a"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "0",
+      []
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "0",
+      [
+        0
+      ]
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      "0",
+      [
+        1
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "0",
+      [
+        "1"
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "0",
+      [
+        1,
+        2
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "0",
+      [
+        null
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "0",
+      [
+        []
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "0",
+      [
+        "a"
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "0",
+      {}
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "0",
+      {
+        "a": 1
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "1",
+      null
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "1",
+      true
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      "1",
+      false
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "1",
+      0
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "1",
+      {
+        "$number": "-0"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "1",
+      1
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      "1",
+      -1
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "1",
+      2
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "1",
+      0.5
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "1",
+      {
+        "$number": "NaN"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "1",
+      {
+        "$number": "Infinity"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "1",
+      {
+        "$number": "-Infinity"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "1",
+      1000
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "1",
+      16
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "1",
+      ""
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "1",
+      " "
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "1",
+      "0"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "1",
+      "1"
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      "1",
+      "-1"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "1",
+      " 1 "
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "1",
+      "1.0"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "1",
+      "01"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "1",
+      "0x10"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "1",
+      "1e3"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "1",
+      "true"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "1",
+      "false"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "1",
+      "null"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "1",
+      "NaN"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "1",
+      "Infinity"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "1",
+      "abc"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "1",
+      "a"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "1",
+      []
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "1",
+      [
+        0
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "1",
+      [
+        1
+      ]
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      "1",
+      [
+        "1"
+      ]
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      "1",
+      [
+        1,
+        2
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "1",
+      [
+        null
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "1",
+      [
+        []
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "1",
+      [
+        "a"
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "1",
+      {}
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "1",
+      {
+        "a": 1
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "-1",
+      null
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "-1",
+      true
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "-1",
+      false
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "-1",
+      0
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "-1",
+      {
+        "$number": "-0"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "-1",
+      1
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "-1",
+      -1
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      "-1",
+      2
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "-1",
+      0.5
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "-1",
+      {
+        "$number": "NaN"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "-1",
+      {
+        "$number": "Infinity"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "-1",
+      {
+        "$number": "-Infinity"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "-1",
+      1000
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "-1",
+      16
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "-1",
+      ""
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "-1",
+      " "
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "-1",
+      "0"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "-1",
+      "1"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "-1",
+      "-1"
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      "-1",
+      " 1 "
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "-1",
+      "1.0"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "-1",
+      "01"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "-1",
+      "0x10"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "-1",
+      "1e3"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "-1",
+      "true"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "-1",
+      "false"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "-1",
+      "null"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "-1",
+      "NaN"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "-1",
+      "Infinity"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "-1",
+      "abc"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "-1",
+      "a"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "-1",
+      []
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "-1",
+      [
+        0
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "-1",
+      [
+        1
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "-1",
+      [
+        "1"
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "-1",
+      [
+        1,
+        2
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "-1",
+      [
+        null
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "-1",
+      [
+        []
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "-1",
+      [
+        "a"
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "-1",
+      {}
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "-1",
+      {
+        "a": 1
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      " 1 ",
+      null
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      " 1 ",
+      true
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      " 1 ",
+      false
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      " 1 ",
+      0
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      " 1 ",
+      {
+        "$number": "-0"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      " 1 ",
+      1
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      " 1 ",
+      -1
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      " 1 ",
+      2
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      " 1 ",
+      0.5
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      " 1 ",
+      {
+        "$number": "NaN"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      " 1 ",
+      {
+        "$number": "Infinity"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      " 1 ",
+      {
+        "$number": "-Infinity"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      " 1 ",
+      1000
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      " 1 ",
+      16
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      " 1 ",
+      ""
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      " 1 ",
+      " "
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      " 1 ",
+      "0"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      " 1 ",
+      "1"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      " 1 ",
+      "-1"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      " 1 ",
+      " 1 "
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      " 1 ",
+      "1.0"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      " 1 ",
+      "01"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      " 1 ",
+      "0x10"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      " 1 ",
+      "1e3"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      " 1 ",
+      "true"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      " 1 ",
+      "false"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      " 1 ",
+      "null"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      " 1 ",
+      "NaN"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      " 1 ",
+      "Infinity"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      " 1 ",
+      "abc"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      " 1 ",
+      "a"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      " 1 ",
+      []
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      " 1 ",
+      [
+        0
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      " 1 ",
+      [
+        1
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      " 1 ",
+      [
+        "1"
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      " 1 ",
+      [
+        1,
+        2
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      " 1 ",
+      [
+        null
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      " 1 ",
+      [
+        []
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      " 1 ",
+      [
+        "a"
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      " 1 ",
+      {}
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      " 1 ",
+      {
+        "a": 1
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "1.0",
+      null
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "1.0",
+      true
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      "1.0",
+      false
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "1.0",
+      0
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "1.0",
+      {
+        "$number": "-0"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "1.0",
+      1
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      "1.0",
+      -1
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "1.0",
+      2
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "1.0",
+      0.5
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "1.0",
+      {
+        "$number": "NaN"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "1.0",
+      {
+        "$number": "Infinity"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "1.0",
+      {
+        "$number": "-Infinity"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "1.0",
+      1000
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "1.0",
+      16
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "1.0",
+      ""
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "1.0",
+      " "
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "1.0",
+      "0"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "1.0",
+      "1"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "1.0",
+      "-1"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "1.0",
+      " 1 "
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "1.0",
+      "1.0"
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      "1.0",
+      "01"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "1.0",
+      "0x10"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "1.0",
+      "1e3"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "1.0",
+      "true"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "1.0",
+      "false"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "1.0",
+      "null"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "1.0",
+      "NaN"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "1.0",
+      "Infinity"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "1.0",
+      "abc"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "1.0",
+      "a"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "1.0",
+      []
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "1.0",
+      [
+        0
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "1.0",
+      [
+        1
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "1.0",
+      [
+        "1"
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "1.0",
+      [
+        1,
+        2
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "1.0",
+      [
+        null
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "1.0",
+      [
+        []
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "1.0",
+      [
+        "a"
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "1.0",
+      {}
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "1.0",
+      {
+        "a": 1
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "01",
+      null
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "01",
+      true
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      "01",
+      false
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "01",
+      0
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "01",
+      {
+        "$number": "-0"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "01",
+      1
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      "01",
+      -1
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "01",
+      2
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "01",
+      0.5
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "01",
+      {
+        "$number": "NaN"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "01",
+      {
+        "$number": "Infinity"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "01",
+      {
+        "$number": "-Infinity"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "01",
+      1000
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "01",
+      16
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "01",
+      ""
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "01",
+      " "
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "01",
+      "0"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "01",
+      "1"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "01",
+      "-1"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "01",
+      " 1 "
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "01",
+      "1.0"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "01",
+      "01"
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      "01",
+      "0x10"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "01",
+      "1e3"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "01",
+      "true"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "01",
+      "false"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "01",
+      "null"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "01",
+      "NaN"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "01",
+      "Infinity"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "01",
+      "abc"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "01",
+      "a"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "01",
+      []
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "01",
+      [
+        0
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "01",
+      [
+        1
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "01",
+      [
+        "1"
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "01",
+      [
+        1,
+        2
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "01",
+      [
+        null
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "01",
+      [
+        []
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "01",
+      [
+        "a"
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "01",
+      {}
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "01",
+      {
+        "a": 1
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "0x10",
+      null
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "0x10",
+      true
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "0x10",
+      false
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "0x10",
+      0
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "0x10",
+      {
+        "$number": "-0"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "0x10",
+      1
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "0x10",
+      -1
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "0x10",
+      2
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "0x10",
+      0.5
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "0x10",
+      {
+        "$number": "NaN"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "0x10",
+      {
+        "$number": "Infinity"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "0x10",
+      {
+        "$number": "-Infinity"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "0x10",
+      1000
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "0x10",
+      16
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      "0x10",
+      ""
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "0x10",
+      " "
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "0x10",
+      "0"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "0x10",
+      "1"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "0x10",
+      "-1"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "0x10",
+      " 1 "
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "0x10",
+      "1.0"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "0x10",
+      "01"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "0x10",
+      "0x10"
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      "0x10",
+      "1e3"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "0x10",
+      "true"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "0x10",
+      "false"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "0x10",
+      "null"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "0x10",
+      "NaN"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "0x10",
+      "Infinity"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "0x10",
+      "abc"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "0x10",
+      "a"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "0x10",
+      []
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "0x10",
+      [
+        0
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "0x10",
+      [
+        1
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "0x10",
+      [
+        "1"
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "0x10",
+      [
+        1,
+        2
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "0x10",
+      [
+        null
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "0x10",
+      [
+        []
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "0x10",
+      [
+        "a"
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "0x10",
+      {}
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "0x10",
+      {
+        "a": 1
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "1e3",
+      null
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "1e3",
+      true
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "1e3",
+      false
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "1e3",
+      0
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "1e3",
+      {
+        "$number": "-0"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "1e3",
+      1
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "1e3",
+      -1
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "1e3",
+      2
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "1e3",
+      0.5
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "1e3",
+      {
+        "$number": "NaN"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "1e3",
+      {
+        "$number": "Infinity"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "1e3",
+      {
+        "$number": "-Infinity"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "1e3",
+      1000
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      "1e3",
+      16
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "1e3",
+      ""
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "1e3",
+      " "
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "1e3",
+      "0"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "1e3",
+      "1"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "1e3",
+      "-1"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "1e3",
+      " 1 "
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "1e3",
+      "1.0"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "1e3",
+      "01"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "1e3",
+      "0x10"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "1e3",
+      "1e3"
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      "1e3",
+      "true"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "1e3",
+      "false"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "1e3",
+      "null"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "1e3",
+      "NaN"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "1e3",
+      "Infinity"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "1e3",
+      "abc"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "1e3",
+      "a"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "1e3",
+      []
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "1e3",
+      [
+        0
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "1e3",
+      [
+        1
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "1e3",
+      [
+        "1"
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "1e3",
+      [
+        1,
+        2
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "1e3",
+      [
+        null
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "1e3",
+      [
+        []
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "1e3",
+      [
+        "a"
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "1e3",
+      {}
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "1e3",
+      {
+        "a": 1
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "true",
+      null
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "true",
+      true
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "true",
+      false
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "true",
+      0
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "true",
+      {
+        "$number": "-0"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "true",
+      1
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "true",
+      -1
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "true",
+      2
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "true",
+      0.5
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "true",
+      {
+        "$number": "NaN"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "true",
+      {
+        "$number": "Infinity"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "true",
+      {
+        "$number": "-Infinity"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "true",
+      1000
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "true",
+      16
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "true",
+      ""
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "true",
+      " "
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "true",
+      "0"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "true",
+      "1"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "true",
+      "-1"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "true",
+      " 1 "
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "true",
+      "1.0"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "true",
+      "01"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "true",
+      "0x10"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "true",
+      "1e3"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "true",
+      "true"
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      "true",
+      "false"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "true",
+      "null"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "true",
+      "NaN"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "true",
+      "Infinity"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "true",
+      "abc"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "true",
+      "a"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "true",
+      []
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "true",
+      [
+        0
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "true",
+      [
+        1
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "true",
+      [
+        "1"
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "true",
+      [
+        1,
+        2
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "true",
+      [
+        null
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "true",
+      [
+        []
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "true",
+      [
+        "a"
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "true",
+      {}
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "true",
+      {
+        "a": 1
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "false",
+      null
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "false",
+      true
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "false",
+      false
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "false",
+      0
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "false",
+      {
+        "$number": "-0"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "false",
+      1
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "false",
+      -1
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "false",
+      2
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "false",
+      0.5
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "false",
+      {
+        "$number": "NaN"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "false",
+      {
+        "$number": "Infinity"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "false",
+      {
+        "$number": "-Infinity"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "false",
+      1000
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "false",
+      16
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "false",
+      ""
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "false",
+      " "
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "false",
+      "0"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "false",
+      "1"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "false",
+      "-1"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "false",
+      " 1 "
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "false",
+      "1.0"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "false",
+      "01"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "false",
+      "0x10"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "false",
+      "1e3"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "false",
+      "true"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "false",
+      "false"
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      "false",
+      "null"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "false",
+      "NaN"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "false",
+      "Infinity"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "false",
+      "abc"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "false",
+      "a"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "false",
+      []
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "false",
+      [
+        0
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "false",
+      [
+        1
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "false",
+      [
+        "1"
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "false",
+      [
+        1,
+        2
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "false",
+      [
+        null
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "false",
+      [
+        []
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "false",
+      [
+        "a"
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "false",
+      {}
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "false",
+      {
+        "a": 1
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "null",
+      null
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "null",
+      true
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "null",
+      false
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "null",
+      0
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "null",
+      {
+        "$number": "-0"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "null",
+      1
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "null",
+      -1
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "null",
+      2
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "null",
+      0.5
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "null",
+      {
+        "$number": "NaN"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "null",
+      {
+        "$number": "Infinity"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "null",
+      {
+        "$number": "-Infinity"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "null",
+      1000
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "null",
+      16
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "null",
+      ""
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "null",
+      " "
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "null",
+      "0"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "null",
+      "1"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "null",
+      "-1"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "null",
+      " 1 "
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "null",
+      "1.0"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "null",
+      "01"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "null",
+      "0x10"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "null",
+      "1e3"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "null",
+      "true"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "null",
+      "false"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "null",
+      "null"
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      "null",
+      "NaN"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "null",
+      "Infinity"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "null",
+      "abc"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "null",
+      "a"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "null",
+      []
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "null",
+      [
+        0
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "null",
+      [
+        1
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "null",
+      [
+        "1"
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "null",
+      [
+        1,
+        2
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "null",
+      [
+        null
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "null",
+      [
+        []
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "null",
+      [
+        "a"
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "null",
+      {}
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "null",
+      {
+        "a": 1
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "NaN",
+      null
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "NaN",
+      true
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "NaN",
+      false
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "NaN",
+      0
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "NaN",
+      {
+        "$number": "-0"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "NaN",
+      1
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "NaN",
+      -1
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "NaN",
+      2
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "NaN",
+      0.5
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "NaN",
+      {
+        "$number": "NaN"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "NaN",
+      {
+        "$number": "Infinity"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "NaN",
+      {
+        "$number": "-Infinity"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "NaN",
+      1000
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "NaN",
+      16
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "NaN",
+      ""
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "NaN",
+      " "
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "NaN",
+      "0"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "NaN",
+      "1"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "NaN",
+      "-1"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "NaN",
+      " 1 "
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "NaN",
+      "1.0"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "NaN",
+      "01"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "NaN",
+      "0x10"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "NaN",
+      "1e3"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "NaN",
+      "true"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "NaN",
+      "false"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "NaN",
+      "null"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "NaN",
+      "NaN"
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      "NaN",
+      "Infinity"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "NaN",
+      "abc"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "NaN",
+      "a"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "NaN",
+      []
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "NaN",
+      [
+        0
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "NaN",
+      [
+        1
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "NaN",
+      [
+        "1"
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "NaN",
+      [
+        1,
+        2
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "NaN",
+      [
+        null
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "NaN",
+      [
+        []
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "NaN",
+      [
+        "a"
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "NaN",
+      {}
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "NaN",
+      {
+        "a": 1
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "Infinity",
+      null
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "Infinity",
+      true
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "Infinity",
+      false
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "Infinity",
+      0
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "Infinity",
+      {
+        "$number": "-0"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "Infinity",
+      1
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "Infinity",
+      -1
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "Infinity",
+      2
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "Infinity",
+      0.5
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "Infinity",
+      {
+        "$number": "NaN"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "Infinity",
+      {
+        "$number": "Infinity"
+      }
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      "Infinity",
+      {
+        "$number": "-Infinity"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "Infinity",
+      1000
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "Infinity",
+      16
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "Infinity",
+      ""
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "Infinity",
+      " "
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "Infinity",
+      "0"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "Infinity",
+      "1"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "Infinity",
+      "-1"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "Infinity",
+      " 1 "
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "Infinity",
+      "1.0"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "Infinity",
+      "01"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "Infinity",
+      "0x10"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "Infinity",
+      "1e3"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "Infinity",
+      "true"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "Infinity",
+      "false"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "Infinity",
+      "null"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "Infinity",
+      "NaN"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "Infinity",
+      "Infinity"
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      "Infinity",
+      "abc"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "Infinity",
+      "a"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "Infinity",
+      []
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "Infinity",
+      [
+        0
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "Infinity",
+      [
+        1
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "Infinity",
+      [
+        "1"
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "Infinity",
+      [
+        1,
+        2
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "Infinity",
+      [
+        null
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "Infinity",
+      [
+        []
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "Infinity",
+      [
+        "a"
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "Infinity",
+      {}
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "Infinity",
+      {
+        "a": 1
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "abc",
+      null
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "abc",
+      true
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "abc",
+      false
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "abc",
+      0
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "abc",
+      {
+        "$number": "-0"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "abc",
+      1
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "abc",
+      -1
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "abc",
+      2
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "abc",
+      0.5
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "abc",
+      {
+        "$number": "NaN"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "abc",
+      {
+        "$number": "Infinity"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "abc",
+      {
+        "$number": "-Infinity"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "abc",
+      1000
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "abc",
+      16
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "abc",
+      ""
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "abc",
+      " "
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "abc",
+      "0"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "abc",
+      "1"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "abc",
+      "-1"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "abc",
+      " 1 "
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "abc",
+      "1.0"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "abc",
+      "01"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "abc",
+      "0x10"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "abc",
+      "1e3"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "abc",
+      "true"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "abc",
+      "false"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "abc",
+      "null"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "abc",
+      "NaN"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "abc",
+      "Infinity"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "abc",
+      "abc"
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      "abc",
+      "a"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "abc",
+      []
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "abc",
+      [
+        0
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "abc",
+      [
+        1
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "abc",
+      [
+        "1"
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "abc",
+      [
+        1,
+        2
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "abc",
+      [
+        null
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "abc",
+      [
+        []
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "abc",
+      [
+        "a"
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "abc",
+      {}
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "abc",
+      {
+        "a": 1
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "a",
+      null
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "a",
+      true
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "a",
+      false
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "a",
+      0
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "a",
+      {
+        "$number": "-0"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "a",
+      1
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "a",
+      -1
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "a",
+      2
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "a",
+      0.5
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "a",
+      {
+        "$number": "NaN"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "a",
+      {
+        "$number": "Infinity"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "a",
+      {
+        "$number": "-Infinity"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "a",
+      1000
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "a",
+      16
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "a",
+      ""
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "a",
+      " "
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "a",
+      "0"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "a",
+      "1"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "a",
+      "-1"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "a",
+      " 1 "
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "a",
+      "1.0"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "a",
+      "01"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "a",
+      "0x10"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "a",
+      "1e3"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "a",
+      "true"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "a",
+      "false"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "a",
+      "null"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "a",
+      "NaN"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "a",
+      "Infinity"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "a",
+      "abc"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "a",
+      "a"
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      "a",
+      []
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "a",
+      [
+        0
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "a",
+      [
+        1
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "a",
+      [
+        "1"
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "a",
+      [
+        1,
+        2
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "a",
+      [
+        null
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "a",
+      [
+        []
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "a",
+      [
+        "a"
+      ]
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      "a",
+      {}
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      "a",
+      {
+        "a": 1
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [],
+      null
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [],
+      true
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [],
+      false
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      [],
+      0
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      [],
+      {
+        "$number": "-0"
+      }
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      [],
+      1
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [],
+      -1
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [],
+      2
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [],
+      0.5
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [],
+      {
+        "$number": "NaN"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [],
+      {
+        "$number": "Infinity"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [],
+      {
+        "$number": "-Infinity"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [],
+      1000
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [],
+      16
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [],
+      ""
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      [],
+      " "
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [],
+      "0"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [],
+      "1"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [],
+      "-1"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [],
+      " 1 "
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [],
+      "1.0"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [],
+      "01"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [],
+      "0x10"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [],
+      "1e3"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [],
+      "true"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [],
+      "false"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [],
+      "null"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [],
+      "NaN"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [],
+      "Infinity"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [],
+      "abc"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [],
+      "a"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [],
+      []
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [],
+      [
+        0
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [],
+      [
+        1
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [],
+      [
+        "1"
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [],
+      [
+        1,
+        2
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [],
+      [
+        null
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [],
+      [
+        []
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [],
+      [
+        "a"
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [],
+      {}
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [],
+      {
+        "a": 1
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        0
+      ],
+      null
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        0
+      ],
+      true
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        0
+      ],
+      false
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      [
+        0
+      ],
+      0
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      [
+        0
+      ],
+      {
+        "$number": "-0"
+      }
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      [
+        0
+      ],
+      1
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        0
+      ],
+      -1
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        0
+      ],
+      2
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        0
+      ],
+      0.5
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        0
+      ],
+      {
+        "$number": "NaN"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        0
+      ],
+      {
+        "$number": "Infinity"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        0
+      ],
+      {
+        "$number": "-Infinity"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        0
+      ],
+      1000
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        0
+      ],
+      16
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        0
+      ],
+      ""
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        0
+      ],
+      " "
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        0
+      ],
+      "0"
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      [
+        0
+      ],
+      "1"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        0
+      ],
+      "-1"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        0
+      ],
+      " 1 "
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        0
+      ],
+      "1.0"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        0
+      ],
+      "01"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        0
+      ],
+      "0x10"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        0
+      ],
+      "1e3"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        0
+      ],
+      "true"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        0
+      ],
+      "false"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        0
+      ],
+      "null"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        0
+      ],
+      "NaN"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        0
+      ],
+      "Infinity"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        0
+      ],
+      "abc"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        0
+      ],
+      "a"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        0
+      ],
+      []
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        0
+      ],
+      [
+        0
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        0
+      ],
+      [
+        1
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        0
+      ],
+      [
+        "1"
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        0
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        0
+      ],
+      [
+        null
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        0
+      ],
+      [
+        []
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        0
+      ],
+      [
+        "a"
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        0
+      ],
+      {}
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        0
+      ],
+      {
+        "a": 1
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        1
+      ],
+      null
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        1
+      ],
+      true
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      [
+        1
+      ],
+      false
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        1
+      ],
+      0
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        1
+      ],
+      {
+        "$number": "-0"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        1
+      ],
+      1
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      [
+        1
+      ],
+      -1
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        1
+      ],
+      2
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        1
+      ],
+      0.5
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        1
+      ],
+      {
+        "$number": "NaN"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        1
+      ],
+      {
+        "$number": "Infinity"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        1
+      ],
+      {
+        "$number": "-Infinity"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        1
+      ],
+      1000
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        1
+      ],
+      16
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        1
+      ],
+      ""
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        1
+      ],
+      " "
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        1
+      ],
+      "0"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        1
+      ],
+      "1"
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      [
+        1
+      ],
+      "-1"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        1
+      ],
+      " 1 "
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        1
+      ],
+      "1.0"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        1
+      ],
+      "01"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        1
+      ],
+      "0x10"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        1
+      ],
+      "1e3"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        1
+      ],
+      "true"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        1
+      ],
+      "false"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        1
+      ],
+      "null"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        1
+      ],
+      "NaN"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        1
+      ],
+      "Infinity"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        1
+      ],
+      "abc"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        1
+      ],
+      "a"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        1
+      ],
+      []
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        1
+      ],
+      [
+        0
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        1
+      ],
+      [
+        1
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        1
+      ],
+      [
+        "1"
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        1
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        1
+      ],
+      [
+        null
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        1
+      ],
+      [
+        []
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        1
+      ],
+      [
+        "a"
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        1
+      ],
+      {}
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        1
+      ],
+      {
+        "a": 1
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        "1"
+      ],
+      null
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        "1"
+      ],
+      true
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      [
+        "1"
+      ],
+      false
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        "1"
+      ],
+      0
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        "1"
+      ],
+      {
+        "$number": "-0"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        "1"
+      ],
+      1
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      [
+        "1"
+      ],
+      -1
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        "1"
+      ],
+      2
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        "1"
+      ],
+      0.5
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        "1"
+      ],
+      {
+        "$number": "NaN"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        "1"
+      ],
+      {
+        "$number": "Infinity"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        "1"
+      ],
+      {
+        "$number": "-Infinity"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        "1"
+      ],
+      1000
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        "1"
+      ],
+      16
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        "1"
+      ],
+      ""
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        "1"
+      ],
+      " "
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        "1"
+      ],
+      "0"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        "1"
+      ],
+      "1"
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      [
+        "1"
+      ],
+      "-1"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        "1"
+      ],
+      " 1 "
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        "1"
+      ],
+      "1.0"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        "1"
+      ],
+      "01"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        "1"
+      ],
+      "0x10"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        "1"
+      ],
+      "1e3"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        "1"
+      ],
+      "true"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        "1"
+      ],
+      "false"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        "1"
+      ],
+      "null"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        "1"
+      ],
+      "NaN"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        "1"
+      ],
+      "Infinity"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        "1"
+      ],
+      "abc"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        "1"
+      ],
+      "a"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        "1"
+      ],
+      []
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        "1"
+      ],
+      [
+        0
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        "1"
+      ],
+      [
+        1
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        "1"
+      ],
+      [
+        "1"
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        "1"
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        "1"
+      ],
+      [
+        null
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        "1"
+      ],
+      [
+        []
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        "1"
+      ],
+      [
+        "a"
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        "1"
+      ],
+      {}
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        "1"
+      ],
+      {
+        "a": 1
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        1,
+        2
+      ],
+      null
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        1,
+        2
+      ],
+      true
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        1,
+        2
+      ],
+      false
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        1,
+        2
+      ],
+      0
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        1,
+        2
+      ],
+      {
+        "$number": "-0"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        1,
+        2
+      ],
+      1
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        1,
+        2
+      ],
+      -1
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        1,
+        2
+      ],
+      2
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        1,
+        2
+      ],
+      0.5
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        1,
+        2
+      ],
+      {
+        "$number": "NaN"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        1,
+        2
+      ],
+      {
+        "$number": "Infinity"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        1,
+        2
+      ],
+      {
+        "$number": "-Infinity"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        1,
+        2
+      ],
+      1000
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        1,
+        2
+      ],
+      16
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        1,
+        2
+      ],
+      ""
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        1,
+        2
+      ],
+      " "
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        1,
+        2
+      ],
+      "0"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        1,
+        2
+      ],
+      "1"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        1,
+        2
+      ],
+      "-1"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        1,
+        2
+      ],
+      " 1 "
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        1,
+        2
+      ],
+      "1.0"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        1,
+        2
+      ],
+      "01"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        1,
+        2
+      ],
+      "0x10"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        1,
+        2
+      ],
+      "1e3"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        1,
+        2
+      ],
+      "true"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        1,
+        2
+      ],
+      "false"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        1,
+        2
+      ],
+      "null"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        1,
+        2
+      ],
+      "NaN"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        1,
+        2
+      ],
+      "Infinity"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        1,
+        2
+      ],
+      "abc"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        1,
+        2
+      ],
+      "a"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        1,
+        2
+      ],
+      []
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        1,
+        2
+      ],
+      [
+        0
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        1,
+        2
+      ],
+      [
+        1
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        1,
+        2
+      ],
+      [
+        "1"
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        1,
+        2
+      ],
+      [
+        null
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        1,
+        2
+      ],
+      [
+        []
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        1,
+        2
+      ],
+      [
+        "a"
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        1,
+        2
+      ],
+      {}
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        1,
+        2
+      ],
+      {
+        "a": 1
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        null
+      ],
+      null
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        null
+      ],
+      true
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        null
+      ],
+      false
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      [
+        null
+      ],
+      0
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      [
+        null
+      ],
+      {
+        "$number": "-0"
+      }
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      [
+        null
+      ],
+      1
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        null
+      ],
+      -1
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        null
+      ],
+      2
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        null
+      ],
+      0.5
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        null
+      ],
+      {
+        "$number": "NaN"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        null
+      ],
+      {
+        "$number": "Infinity"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        null
+      ],
+      {
+        "$number": "-Infinity"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        null
+      ],
+      1000
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        null
+      ],
+      16
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        null
+      ],
+      ""
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      [
+        null
+      ],
+      " "
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        null
+      ],
+      "0"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        null
+      ],
+      "1"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        null
+      ],
+      "-1"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        null
+      ],
+      " 1 "
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        null
+      ],
+      "1.0"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        null
+      ],
+      "01"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        null
+      ],
+      "0x10"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        null
+      ],
+      "1e3"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        null
+      ],
+      "true"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        null
+      ],
+      "false"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        null
+      ],
+      "null"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        null
+      ],
+      "NaN"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        null
+      ],
+      "Infinity"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        null
+      ],
+      "abc"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        null
+      ],
+      "a"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        null
+      ],
+      []
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        null
+      ],
+      [
+        0
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        null
+      ],
+      [
+        1
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        null
+      ],
+      [
+        "1"
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        null
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        null
+      ],
+      [
+        null
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        null
+      ],
+      [
+        []
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        null
+      ],
+      [
+        "a"
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        null
+      ],
+      {}
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        null
+      ],
+      {
+        "a": 1
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        []
+      ],
+      null
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        []
+      ],
+      true
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        []
+      ],
+      false
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      [
+        []
+      ],
+      0
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      [
+        []
+      ],
+      {
+        "$number": "-0"
+      }
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      [
+        []
+      ],
+      1
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        []
+      ],
+      -1
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        []
+      ],
+      2
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        []
+      ],
+      0.5
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        []
+      ],
+      {
+        "$number": "NaN"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        []
+      ],
+      {
+        "$number": "Infinity"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        []
+      ],
+      {
+        "$number": "-Infinity"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        []
+      ],
+      1000
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        []
+      ],
+      16
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        []
+      ],
+      ""
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      [
+        []
+      ],
+      " "
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        []
+      ],
+      "0"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        []
+      ],
+      "1"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        []
+      ],
+      "-1"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        []
+      ],
+      " 1 "
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        []
+      ],
+      "1.0"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        []
+      ],
+      "01"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        []
+      ],
+      "0x10"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        []
+      ],
+      "1e3"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        []
+      ],
+      "true"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        []
+      ],
+      "false"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        []
+      ],
+      "null"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        []
+      ],
+      "NaN"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        []
+      ],
+      "Infinity"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        []
+      ],
+      "abc"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        []
+      ],
+      "a"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        []
+      ],
+      []
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        []
+      ],
+      [
+        0
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        []
+      ],
+      [
+        1
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        []
+      ],
+      [
+        "1"
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        []
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        []
+      ],
+      [
+        null
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        []
+      ],
+      [
+        []
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        []
+      ],
+      [
+        "a"
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        []
+      ],
+      {}
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        []
+      ],
+      {
+        "a": 1
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        "a"
+      ],
+      null
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        "a"
+      ],
+      true
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        "a"
+      ],
+      false
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        "a"
+      ],
+      0
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        "a"
+      ],
+      {
+        "$number": "-0"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        "a"
+      ],
+      1
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        "a"
+      ],
+      -1
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        "a"
+      ],
+      2
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        "a"
+      ],
+      0.5
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        "a"
+      ],
+      {
+        "$number": "NaN"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        "a"
+      ],
+      {
+        "$number": "Infinity"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        "a"
+      ],
+      {
+        "$number": "-Infinity"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        "a"
+      ],
+      1000
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        "a"
+      ],
+      16
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        "a"
+      ],
+      ""
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        "a"
+      ],
+      " "
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        "a"
+      ],
+      "0"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        "a"
+      ],
+      "1"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        "a"
+      ],
+      "-1"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        "a"
+      ],
+      " 1 "
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        "a"
+      ],
+      "1.0"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        "a"
+      ],
+      "01"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        "a"
+      ],
+      "0x10"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        "a"
+      ],
+      "1e3"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        "a"
+      ],
+      "true"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        "a"
+      ],
+      "false"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        "a"
+      ],
+      "null"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        "a"
+      ],
+      "NaN"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        "a"
+      ],
+      "Infinity"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        "a"
+      ],
+      "abc"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        "a"
+      ],
+      "a"
+    ],
+    "output": true
+  },
+  {
+    "input": [
+      [
+        "a"
+      ],
+      []
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        "a"
+      ],
+      [
+        0
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        "a"
+      ],
+      [
+        1
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        "a"
+      ],
+      [
+        "1"
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        "a"
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        "a"
+      ],
+      [
+        null
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        "a"
+      ],
+      [
+        []
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        "a"
+      ],
+      [
+        "a"
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        "a"
+      ],
+      {}
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      [
+        "a"
+      ],
+      {
+        "a": 1
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {},
+      null
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {},
+      true
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {},
+      false
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {},
+      0
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {},
+      {
+        "$number": "-0"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {},
+      1
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {},
+      -1
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {},
+      2
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {},
+      0.5
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {},
+      {
+        "$number": "NaN"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {},
+      {
+        "$number": "Infinity"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {},
+      {
+        "$number": "-Infinity"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {},
+      1000
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {},
+      16
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {},
+      ""
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {},
+      " "
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {},
+      "0"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {},
+      "1"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {},
+      "-1"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {},
+      " 1 "
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {},
+      "1.0"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {},
+      "01"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {},
+      "0x10"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {},
+      "1e3"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {},
+      "true"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {},
+      "false"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {},
+      "null"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {},
+      "NaN"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {},
+      "Infinity"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {},
+      "abc"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {},
+      "a"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {},
+      []
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {},
+      [
+        0
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {},
+      [
+        1
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {},
+      [
+        "1"
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {},
+      [
+        1,
+        2
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {},
+      [
+        null
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {},
+      [
+        []
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {},
+      [
+        "a"
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {},
+      {}
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {},
+      {
+        "a": 1
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "a": 1
+      },
+      null
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "a": 1
+      },
+      true
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "a": 1
+      },
+      false
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "a": 1
+      },
+      0
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "a": 1
+      },
+      {
+        "$number": "-0"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "a": 1
+      },
+      1
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "a": 1
+      },
+      -1
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "a": 1
+      },
+      2
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "a": 1
+      },
+      0.5
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "a": 1
+      },
+      {
+        "$number": "NaN"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "a": 1
+      },
+      {
+        "$number": "Infinity"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "a": 1
+      },
+      {
+        "$number": "-Infinity"
+      }
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "a": 1
+      },
+      1000
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "a": 1
+      },
+      16
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "a": 1
+      },
+      ""
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "a": 1
+      },
+      " "
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "a": 1
+      },
+      "0"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "a": 1
+      },
+      "1"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "a": 1
+      },
+      "-1"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "a": 1
+      },
+      " 1 "
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "a": 1
+      },
+      "1.0"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "a": 1
+      },
+      "01"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "a": 1
+      },
+      "0x10"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "a": 1
+      },
+      "1e3"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "a": 1
+      },
+      "true"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "a": 1
+      },
+      "false"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "a": 1
+      },
+      "null"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "a": 1
+      },
+      "NaN"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "a": 1
+      },
+      "Infinity"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "a": 1
+      },
+      "abc"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "a": 1
+      },
+      "a"
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "a": 1
+      },
+      []
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "a": 1
+      },
+      [
+        0
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "a": 1
+      },
+      [
+        1
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "a": 1
+      },
+      [
+        "1"
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "a": 1
+      },
+      [
+        1,
+        2
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "a": 1
+      },
+      [
+        null
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "a": 1
+      },
+      [
+        []
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "a": 1
+      },
+      [
+        "a"
+      ]
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "a": 1
+      },
+      {}
+    ],
+    "output": false
+  },
+  {
+    "input": [
+      {
+        "a": 1
+      },
+      {
+        "a": 1
+      }
+    ],
+    "output": false
+  }
+]

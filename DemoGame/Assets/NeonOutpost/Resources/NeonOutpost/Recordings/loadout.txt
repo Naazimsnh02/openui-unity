@@ -1,0 +1,205 @@
+{"meta":{"slug":"loadout","prompt":"Set up RAVEN-1's loadout as a form: hull paint (select), thrust (slider), floodlights and shield (switches) and cargo modules (checkboxes). Paint is required. Submitting should apply the loadout and launch the drone.","model":"claude-opus-5-5","stop_reason":"end_turn","fallbacks":0,"history_turns":2,"input_tokens":1347,"output_tokens":1880,"recorded":"2026-12-12"}}
+{"t":4514,"text":"root"}
+{"t":4564,"text":" = Stack([header, int"}
+{"t":4614,"text":"ro, loadoutForm"}
+{"t":4664,"text":", statusB"}
+{"t":4714,"text":"lock, res"}
+{"t":4764,"text":"ultN"}
+{"t":4814,"text":"ote, tel"}
+{"t":4864,"text":"emetryHeader, dro"}
+{"t":4964,"text":"neList])\n$paint = \"\"\n$thrust ="}
+{"t":5064,"text":" [70]\ntele = Query(\""}
+{"t":5114,"text":"get_drone_telemet"}
+{"t":5164,"text":"ry\", {}, {calls"}
+{"t":5214,"text":"ign: \"RAVEN"}
+{"t":5265,"text":"-1\", status: \"DO"}
+{"t":5315,"text":"CKED\", altitude_"}
+{"t":5365,"text":"m: 0, speed_"}
+{"t":5415,"text":"ms: 0, battery"}
+{"t":5465,"text":"_pct: 0, h"}
+{"t":5515,"text":"ull_pct: 0,"}
+{"t":5565,"text":" signal_pct: 0"}
+{"t":5615,"text":", thruster_temp_"}
+{"t":5665,"text":"c: 0, history: []"}
+{"t":5715,"text":"}, 5)\nlaun"}
+{"t":5765,"text":"ch = Mutation(\"ap"}
+{"t":5865,"text":"ply_loadout\", {paint: $paint, thr"}
+{"t":5915,"text":"ust_pct: $thr"}
+{"t":5965,"text":"ust[0], floodlights"}
+{"t":6015,"text":": $syst"}
+{"t":6103,"text":"ems.floodlights == true"}
+{"t":6167,"text":", shield: $systems.shield == true, modules:"}
+{"t":6217,"text":" selectedModules})\nmo"}
+{"t":6267,"text":"duleF"}
+{"t":6318,"text":"lags = [{id: \""}
+{"t":6368,"text":"salvage_claw\", on"}
+{"t":6418,"text":": $mods.salvage"}
+{"t":6468,"text":"_claw == true}, {"}
+{"t":6518,"text":"id: \"cargo_p"}
+{"t":6568,"text":"od\", on: $mods."}
+{"t":6618,"text":"cargo_pod == true"}
+{"t":6668,"text":"}, {id: \"scan"}
+{"t":6768,"text":"ner\", on: $mods.scanner == true}, {"}
+{"t":6818,"text":"id: \"flare_pack"}
+{"t":6868,"text":"\", on: $mods.fl"}
+{"t":6918,"text":"are_pack == true}]"}
+{"t":6968,"text":"\nselectedModules = @"}
+{"t":7018,"text":"Filter(moduleF"}
+{"t":7068,"text":"lags, \"on\", \"=="}
+{"t":7118,"text":"\", true).id\nheader = C"}
+{"t":7168,"text":"ardHeader(\"RAV"}
+{"t":7268,"text":"EN-1 // LO"}
+{"t":7303,"text":"ADOUT B"}
+{"t":7318,"text":"AY\", \"Pad "}
+{"t":7418,"text":"1 · Run 0417 · Crater Vell"}
+{"t":7518,"text":", Grid K-14\")\nintro = TextCall"}
+{"t":7568,"text":"out(\"ne"}
+{"t":7669,"text":"utral\", \"Okafor,"}
+{"t":7719,"text":" Pad 1 "}
+{"t":7769,"text":"Hangar\", \"P"}
+{"t":7819,"text":"ads are i"}
+{"t":7869,"text":"ced. G"}
+{"t":7919,"text":"usts 18 m/s"}
+{"t":7969,"text":" from the west. Rec"}
+{"t":8019,"text":"ommend flo"}
+{"t":8069,"text":"odlights on"}
+{"t":8119,"text":" and the claw for the react"}
+{"t":8203,"text":"or core.\")\nloado"}
+{"t":8219,"text":"utForm = Form(\"lo"}
+{"t":8269,"text":"adout\", formB"}
+{"t":8319,"text":"tns, [paintField,"}
+{"t":8369,"text":" thrustField, systems"}
+{"t":8419,"text":"Field, mod"}
+{"t":8469,"text":"ulesField])\npaintField"}
+{"t":8519,"text":" = FormControl(\"H"}
+{"t":8569,"text":"ull Paint\", Select(\""}
+{"t":8669,"text":"paint\", paintOpts, \"Select paint...\","}
+{"t":8719,"text":" {required: true}, $pa"}
+{"t":8769,"text":"int), \"Required"}
+{"t":8819,"text":"."}
+{"t":8920,"text":" Repa"}
+{"t":8971,"text":"ints"}
+{"t":9021,"text":" the"}
+{"t":9071,"text":" hull before launch\")\npa"}
+{"t":9121,"text":"intOpts = [Sel"}
+{"t":9171,"text":"ectItem(\"cyan\","}
+{"t":9221,"text":" \"Cyan\""}
+{"t":9271,"text":"), SelectItem(\"mag"}
+{"t":9321,"text":"enta\", \"Magenta"}
+{"t":9371,"text":"\"), SelectItem(\""}
+{"t":9471,"text":"amber\", \"Amber\"), SelectItem(\"l"}
+{"t":9571,"text":"ime\", \"Lime\")]\nthrustField = Form"}
+{"t":9621,"text":"Control(\"Thrust\","}
+{"t":9672,"text":" Slider(\"thrust\","}
+{"t":9772,"text":" \"discrete\", 0, 100"}
+{"t":9822,"text":", 5"}
+{"t":9872,"text":", [70], \"Thr"}
+{"t":9922,"text":"ust %\", null"}
+{"t":9972,"text":", $thrust), \""}
+{"t":10022,"text":"Above 85% is ris"}
+{"t":10072,"text":"ky in cr"}
+{"t":10122,"text":"osswinds\")\nsystem"}
+{"t":10172,"text":"sField = FormControl(\""}
+{"t":10222,"text":"Systems\", S"}
+{"t":10272,"text":"witchGroup(\"syst"}
+{"t":10322,"text":"ems\", ["}
+{"t":10372,"text":"S"}
+{"t":10472,"text":"witchItem(\"Floodlights\", \"C"}
+{"t":10522,"text":"uts through the"}
+{"t":10572,"text":" "}
+{"t":10622,"text":"400 m ice haze\","}
+{"t":10672,"text":" \"floodlights\", true),"}
+{"t":10722,"text":" SwitchItem(\""}
+{"t":10772,"text":"Shield\", \"De"}
+{"t":10822,"text":"flector"}
+{"t":10872,"text":" for scavenger f"}
+{"t":10922,"text":"ire,"}
+{"t":10973,"text":" u"}
+{"t":11023,"text":"ses more battery\", \"shield"}
+{"t":11073,"text":"\", false)], \"sunk"}
+{"t":11123,"text":"\", $systems))\nmodul"}
+{"t":11173,"text":"esField = FormControl(\""}
+{"t":11223,"text":"Cargo Modules\","}
+{"t":11273,"text":" CheckBoxGro"}
+{"t":11323,"text":"up(\"modules\", [Che"}
+{"t":11373,"text":"ckBoxItem(\""}
+{"t":11423,"text":"Salvage Claw\", \""}
+{"t":11473,"text":"Lifts the"}
+{"t":11523,"text":" Halcyon reactor core"}
+{"t":11573,"text":"\", \"salvage_claw"}
+{"t":11623,"text":"\", true), CheckBo"}
+{"t":11673,"text":"xItem(\"Cargo"}
+{"t":11723,"text":" Pod\", \"Hol"}
+{"t":11803,"text":"ds lo"}
+{"t":11823,"text":"ose salvage\", \"carg"}
+{"t":11873,"text":"o_pod\""}
+{"t":11923,"text":"), CheckBoxIt"}
+{"t":11973,"text":"em(\"Scanner\", \""}
+{"t":12023,"text":"Finds intact cargo"}
+{"t":12074,"text":" pods\", \"scanner\""}
+{"t":12124,"text":"), CheckBoxIt"}
+{"t":12174,"text":"em(\"Flare Pack"}
+{"t":12224,"text":"\", \"Marks p"}
+{"t":12274,"text":"ods"}
+{"t":12324,"text":" for the morning pickup\","}
+{"t":12374,"text":" \"flare_pack\")],"}
+{"t":12476,"text":" null, $mods))\nformBtns = Bu"}
+{"t":12526,"text":"ttons([Button(\"Ap"}
+{"t":12576,"text":"ply & Launch\", Action"}
+{"t":12626,"text":"([@Run(launch),"}
+{"t":12676,"text":" @Run(tele)]"}
+{"t":12726,"text":"), \"primary\"), Button"}
+{"t":12776,"text":"(\"Reset\", @Re"}
+{"t":12826,"text":"set($paint, $thr"}
+{"t":12876,"text":"ust), \"secondary\")])"}
+{"t":12926,"text":"\nstatusBlock = laun"}
+{"t":12976,"text":"ch.status == \"loading\""}
+{"t":13026,"text":" ?"}
+{"t":13076,"text":" Callout(\"info\", \"Laun"}
+{"t":13126,"text":"ching\", \""}
+{"t":13176,"text":"Applying loadout. Cl"}
+{"t":13226,"text":"ear Pad 1."}
+{"t":13304,"text":"\") : null\nresultNote"}
+{"t":13327,"text":" = launch.status == \"success"}
+{"t":13377,"text":"\" ?"}
+{"t":13427,"text":" Callout("}
+{"t":13477,"text":"launch.data.ok "}
+{"t":13528,"text":"? \"success\" : \"war"}
+{"t":13578,"text":"ning\", launch.data."}
+{"t":13628,"text":"ok ? \"RAVE"}
+{"t":13678,"text":"N-1 "}
+{"t":13728,"text":"Airborne\" : \"Laun"}
+{"t":13778,"text":"ch Held\", launch.data"}
+{"t":13828,"text":".message) : launch.status"}
+{"t":13878,"text":" == \"error\" ? Call"}
+{"t":13928,"text":"out(\"error\", \"Launch"}
+{"t":13978,"text":" Failed\", launch.error"}
+{"t":14028,"text":") : null\ntelemetry"}
+{"t":14078,"text":"Header = InlineH"}
+{"t":14128,"text":"eader(\""}
+{"t":14178,"text":"Live Status\", \"RAV"}
+{"t":14228,"text":"EN-1 telemet"}
+{"t":14278,"text":"ry\")\ndroneList = E"}
+{"t":14328,"text":"ntityList([{left: \""}
+{"t":14378,"text":"Status\", right: tele."}
+{"t":14428,"text":"status}, {left: \""}
+{"t":14479,"text":"Alt"}
+{"t":14529,"text":"itude\", right: tele."}
+{"t":14579,"text":"altitude_m + \" m"}
+{"t":14629,"text":"\", rightVariant: \""}
+{"t":14679,"text":"number\"}, {left: \""}
+{"t":14730,"text":"Spe"}
+{"t":14780,"text":"ed\", right: tele.spe"}
+{"t":14830,"text":"ed_ms + \" m/"}
+{"t":14880,"text":"s\", rightVariant:"}
+{"t":14930,"text":" \"number\"}, {left:"}
+{"t":14981,"text":" \"Battery\", right: t"}
+{"t":15031,"text":"ele.battery_pct +"}
+{"t":15081,"text":" \"%\", rightVariant"}
+{"t":15131,"text":": \"number\"}, {left"}
+{"t":15181,"text":": \"Thr"}
+{"t":15231,"text":"usters\", right: tele."}
+{"t":15282,"text":"thruster_temp_c"}
+{"t":15331,"text":" + \" °C\", rightV"}
+{"t":15382,"text":"ariant: \"number\"}],"}
+{"t":15421,"text":" \"default\")"}

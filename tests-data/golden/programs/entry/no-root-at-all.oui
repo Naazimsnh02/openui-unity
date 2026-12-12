@@ -1,0 +1,2 @@
+title = TextContent("No Stack anywhere")
+card = Card([title])

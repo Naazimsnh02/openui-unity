@@ -1,0 +1,169 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "CardHeader",
+          "props": {
+            "title": "Top of the charts",
+            "subtitle": "Global streams, week of 9 Dec 2024"
+          }
+        },
+        {
+          "type": "Card",
+          "props": {
+            "children": [
+              {
+                "type": "InlineHeader",
+                "props": {
+                  "heading": "Top tracks",
+                  "description": "Ranked by streams"
+                }
+              },
+              {
+                "type": "ListBlock",
+                "props": {
+                  "items": [
+                    {
+                      "type": "ListItem",
+                      "props": {
+                        "title": "APT. — ROSÉ & Bruno Mars",
+                        "subtitle": "48.2M streams"
+                      }
+                    },
+                    {
+                      "type": "ListItem",
+                      "props": {
+                        "title": "Die With A Smile — Lady Gaga",
+                        "subtitle": "41.7M streams"
+                      }
+                    },
+                    {
+                      "type": "ListItem",
+                      "props": {
+                        "title": "Espresso — Sabrina Carpenter",
+                        "subtitle": "33.9M streams"
+                      }
+                    }
+                  ],
+                  "variant": "number",
+                  "size": "default"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "Card",
+          "props": {
+            "children": [
+              {
+                "type": "InlineHeader",
+                "props": {
+                  "heading": "New albums",
+                  "description": "Released this Friday"
+                }
+              },
+              {
+                "type": "ListBlock",
+                "props": {
+                  "items": [
+                    {
+                      "type": "ListItem",
+                      "props": {
+                        "title": "GNX",
+                        "subtitle": "Kendrick Lamar · 12 tracks",
+                        "image": {
+                          "src": "https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=200",
+                          "alt": "GNX album cover"
+                        },
+                        "actionLabel": "Play",
+                        "action": {
+                          "actions": [
+                            {
+                              "action": "ToAssistant",
+                              "args": [
+                                "Play GNX by Kendrick Lamar"
+                              ]
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    {
+                      "type": "ListItem",
+                      "props": {
+                        "title": "Moon Music",
+                        "subtitle": "Coldplay · 10 tracks",
+                        "image": {
+                          "src": "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=200",
+                          "alt": "Moon Music album cover"
+                        },
+                        "actionLabel": "Open",
+                        "action": {
+                          "actions": [
+                            {
+                              "action": "OpenUrl",
+                              "args": [
+                                "https://music.example.com/album/moon-music"
+                              ]
+                            }
+                          ]
+                        }
+                      }
+                    }
+                  ],
+                  "variant": "image"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "Card",
+          "props": {
+            "children": [
+              {
+                "type": "InlineHeader",
+                "props": {
+                  "heading": "Up next"
+                }
+              },
+              {
+                "type": "ListBlock",
+                "props": {
+                  "items": [
+                    {
+                      "type": "ListItem",
+                      "props": {
+                        "title": "Birds of a Feather",
+                        "subtitle": "Billie Eilish · 3:30"
+                      }
+                    },
+                    {
+                      "type": "ListItem",
+                      "props": {
+                        "title": "Good Luck, Babe!",
+                        "subtitle": "Chappell Roan · 3:38"
+                      }
+                    }
+                  ],
+                  "variant": "number",
+                  "size": "small"
+                }
+              }
+            ],
+            "variant": "sunk"
+          }
+        }
+      ]
+    }
+  },
+  "errors": [],
+  "errorObjects": [],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": false,
+  "state": {}
+}

@@ -1,0 +1,6 @@
+// HorizontalBarChart: grouped and stacked variants with long labels and axis labels.
+root = Stack([title, ranked, split])
+title = TextContent("Hospital emergency departments · median wait, Nov 2024", "large-heavy")
+ranked = HorizontalBarChart(hospitals, [Series("Median wait (min)", [38, 52, 61, 74, 88])], "grouped", "Hospital", "Minutes")
+split = HorizontalBarChart(hospitals, [Series("Triage", [9, 12, 14, 15, 21]), Series("Waiting room", [21, 30, 35, 44, 52]), Series("Assessment", [8, 10, 12, 15, 15])], "stacked", "Hospital", "Minutes")
+hospitals = ["St. Mary's Regional Medical Center", "Lakeside Community Hospital", "University Hospital North Campus", "Riverside General", "Mercy Children's Hospital"]

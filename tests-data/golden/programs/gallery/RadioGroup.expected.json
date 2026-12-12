@@ -1,0 +1,138 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "TextContent",
+          "props": {
+            "text": "Checkout — 3 items, $184.97",
+            "size": "large-heavy"
+          }
+        },
+        {
+          "type": "Form",
+          "props": {
+            "name": "payment",
+            "buttons": {
+              "type": "Buttons",
+              "props": {
+                "buttons": [
+                  {
+                    "type": "Button",
+                    "props": {
+                      "label": "Place order",
+                      "action": {
+                        "actions": [
+                          {
+                            "action": "ToAssistant",
+                            "args": [
+                              "Place order"
+                            ]
+                          }
+                        ]
+                      },
+                      "variant": "primary"
+                    }
+                  }
+                ]
+              }
+            },
+            "fields": [
+              {
+                "type": "FormControl",
+                "props": {
+                  "label": "Payment method",
+                  "input": {
+                    "type": "RadioGroup",
+                    "props": {
+                      "name": "method",
+                      "items": [
+                        {
+                          "type": "RadioItem",
+                          "props": {
+                            "label": "Credit card",
+                            "description": "Visa, Mastercard, Amex",
+                            "value": "card"
+                          }
+                        },
+                        {
+                          "type": "RadioItem",
+                          "props": {
+                            "label": "PayPal",
+                            "description": "You'll be redirected",
+                            "value": "paypal"
+                          }
+                        },
+                        {
+                          "type": "RadioItem",
+                          "props": {
+                            "label": "Bank transfer",
+                            "description": "2–3 business days",
+                            "value": "bank"
+                          }
+                        }
+                      ],
+                      "defaultValue": "card",
+                      "rules": {
+                        "required": true
+                      },
+                      "value": {
+                        "$binding": "$payment"
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "type": "FormControl",
+                "props": {
+                  "label": "Shipping",
+                  "input": {
+                    "type": "RadioGroup",
+                    "props": {
+                      "name": "shipping",
+                      "items": [
+                        {
+                          "type": "RadioItem",
+                          "props": {
+                            "label": "Standard",
+                            "description": "Free, 4–6 days",
+                            "value": "standard"
+                          }
+                        },
+                        {
+                          "type": "RadioItem",
+                          "props": {
+                            "label": "Express",
+                            "description": "$14.99, 1–2 days",
+                            "value": "express"
+                          }
+                        }
+                      ]
+                    }
+                  }
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "TextContent",
+          "props": {
+            "text": "You'll pay securely at the next step.",
+            "size": "small"
+          }
+        }
+      ]
+    }
+  },
+  "errors": [],
+  "errorObjects": [],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": false,
+  "state": {
+    "$payment": "card"
+  }
+}

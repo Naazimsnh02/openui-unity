@@ -1,0 +1,928 @@
+/*
+ * Forms: Form, FormControl, Label, Input, TextArea, Select, DatePicker, Slider, CheckBoxGroup,
+ * RadioGroup, SwitchGroup, Chips, OptionCards, and the shared popup layer and calendar.
+ * Only --oui-* tokens are used, so the dark and light themes both apply.
+ */
+
+/* Form -------------------------------------------------------------------------------------- */
+
+.oui-form {
+    flex-direction: column;
+    flex-shrink: 0;
+}
+
+.oui-form__fields {
+    flex-direction: column;
+    flex-shrink: 0;
+}
+
+.oui-form__fields > * {
+    margin-bottom: var(--oui-space-4);
+}
+
+.oui-form__buttons {
+    flex-shrink: 0;
+    margin-top: var(--oui-space-1);
+}
+
+/* FormControl ------------------------------------------------------------------------------- */
+
+.oui-form-control {
+    flex-direction: column;
+    flex-shrink: 0;
+}
+
+.oui-form-control__header {
+    flex-direction: row;
+    align-items: center;
+    margin-bottom: var(--oui-space-1-5);
+}
+
+.oui-form-control__label,
+.oui-label {
+    color: var(--oui-color-foreground);
+    font-size: var(--oui-font-size-sm);
+    -unity-font-style: bold;
+    white-space: normal;
+    padding: 0;
+    margin: 0;
+}
+
+.oui-form-control__required {
+    color: var(--oui-color-danger);
+    font-size: var(--oui-font-size-sm);
+    -unity-font-style: bold;
+    padding: 0;
+    margin: 0 0 0 var(--oui-space-0-5);
+}
+
+.oui-form-control__input {
+    flex-direction: column;
+    flex-shrink: 0;
+}
+
+.oui-form-control__message,
+.oui-field__error {
+    flex-direction: row;
+    align-items: center;
+    margin-top: var(--oui-space-1-5);
+}
+
+.oui-form-control__message-text,
+.oui-field__error-text {
+    color: var(--oui-color-muted-foreground);
+    font-size: var(--oui-font-size-sm);
+    white-space: normal;
+    flex-shrink: 1;
+    padding: 0;
+    margin: 0;
+}
+
+.oui-form-control__message--error .oui-form-control__message-text,
+.oui-field__error-text {
+    color: var(--oui-color-danger);
+}
+
+.oui-alert-glyph {
+    width: 14px;
+    height: 14px;
+    flex-shrink: 0;
+    margin-right: var(--oui-space-1-5);
+    border-radius: var(--oui-radius-full);
+    background-color: var(--oui-color-danger);
+    align-items: center;
+    justify-content: center;
+}
+
+.oui-alert-glyph__mark {
+    color: var(--oui-color-background);
+    font-size: 10px;
+    -unity-font-style: bold;
+    -unity-text-align: middle-center;
+    padding: 0;
+    margin: 0;
+}
+
+/* Field base ---------------------------------------------------------------------------------- */
+
+.oui-field {
+    flex-direction: column;
+    flex-shrink: 0;
+    transition-property: opacity;
+    transition-duration: 160ms;
+}
+
+.oui-field:disabled {
+    opacity: 0.6;
+}
+
+.oui-field__body {
+    flex-direction: column;
+    flex-shrink: 0;
+}
+
+/* Input and TextArea -------------------------------------------------------------------------- */
+
+.oui-view .oui-input.unity-base-field:disabled {
+    opacity: 1;
+}
+
+.oui-view .oui-input .unity-base-text-field__input {
+    min-height: var(--oui-control-height-lg);
+    border-radius: var(--oui-radius-lg);
+    padding: var(--oui-space-1-5) var(--oui-space-3);
+}
+
+.oui-view .oui-input .unity-base-text-field__input--placeholder,
+.oui-view .oui-input .unity-base-text-field__input--placeholder > .unity-text-element {
+    color: var(--oui-color-subtle-foreground);
+}
+
+.oui-view .oui-input:focus .unity-base-text-field__input {
+    border-color: var(--oui-color-accent);
+    background-color: var(--oui-color-surface);
+}
+
+.oui-view .oui-field--invalid .oui-input .unity-base-text-field__input {
+    border-color: var(--oui-color-danger);
+}
+
+.oui-view .oui-textarea .unity-base-text-field__input {
+    flex-grow: 1;
+    align-items: flex-start;
+    padding-top: var(--oui-space-2);
+    padding-bottom: var(--oui-space-2);
+}
+
+.oui-view .oui-textarea .unity-text-element {
+    white-space: normal;
+}
+
+/* Select and DatePicker trigger --------------------------------------------------------------- */
+
+.oui-select__trigger {
+    flex-direction: row;
+    align-items: center;
+    min-height: var(--oui-control-height-lg);
+    padding: 0 var(--oui-space-3);
+    border-width: var(--oui-border-width);
+    border-color: var(--oui-color-border-strong);
+    border-radius: var(--oui-radius-lg);
+    background-color: var(--oui-color-input);
+    transition-property: border-color, background-color;
+    transition-duration: 120ms, 120ms;
+}
+
+.oui-select__trigger:hover {
+    border-color: var(--oui-color-muted-foreground);
+}
+
+.oui-select__trigger:focus,
+.oui-select__trigger--open {
+    border-color: var(--oui-color-accent);
+    background-color: var(--oui-color-surface);
+}
+
+.oui-field--invalid .oui-select__trigger {
+    border-color: var(--oui-color-danger);
+}
+
+.oui-select__trigger--small {
+    min-height: var(--oui-control-height-sm);
+    padding: 0 var(--oui-space-2);
+}
+
+.oui-select__trigger--small .oui-select__value {
+    font-size: var(--oui-font-size-sm);
+}
+
+.oui-select__trigger--large {
+    min-height: 46px;
+    padding: 0 var(--oui-space-4);
+}
+
+.oui-select__trigger--large .oui-select__value {
+    font-size: var(--oui-font-size-lg);
+}
+
+.oui-select__value {
+    flex-grow: 1;
+    flex-shrink: 1;
+    color: var(--oui-color-foreground);
+    font-size: var(--oui-font-size-md);
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    padding: 0;
+    margin: 0;
+}
+
+.oui-select__value--placeholder {
+    color: var(--oui-color-subtle-foreground);
+}
+
+.oui-select__trigger .oui-chevron {
+    margin-left: var(--oui-space-2);
+    transition-property: rotate;
+    transition-duration: 160ms;
+}
+
+.oui-select__trigger--open .oui-chevron--down {
+    rotate: 225deg;
+    margin-top: 4px;
+}
+
+/* Chevron and check glyphs -------------------------------------------------------------------- */
+
+.oui-chevron {
+    width: 7px;
+    height: 7px;
+    flex-shrink: 0;
+    border-right-width: 1.5px;
+    border-bottom-width: 1.5px;
+    border-color: var(--oui-color-muted-foreground);
+}
+
+.oui-chevron--down {
+    rotate: 45deg;
+    margin-top: -4px;
+}
+
+.oui-chevron--up {
+    rotate: 225deg;
+    margin-top: 4px;
+}
+
+.oui-chevron--left {
+    rotate: 135deg;
+    margin-left: 3px;
+}
+
+.oui-chevron--right {
+    rotate: -45deg;
+    margin-right: 3px;
+}
+
+.oui-checkmark {
+    width: 5px;
+    height: 9px;
+    border-right-width: 2px;
+    border-bottom-width: 2px;
+    border-color: var(--oui-color-accent-foreground);
+    rotate: 45deg;
+    margin-top: -2px;
+}
+
+.oui-calendar-glyph {
+    width: 14px;
+    height: 13px;
+    flex-shrink: 0;
+    margin-right: var(--oui-space-2);
+    border-width: 1.5px;
+    border-color: var(--oui-color-muted-foreground);
+    border-radius: 3px;
+}
+
+.oui-calendar-glyph__bar {
+    height: 3px;
+    background-color: var(--oui-color-muted-foreground);
+}
+
+/* Popup layer --------------------------------------------------------------------------------- */
+
+.oui-view.oui-popup-layer {
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    padding: 0;
+    background-color: rgba(0, 0, 0, 0);
+    flex-grow: 0;
+}
+
+.oui-popup {
+    position: absolute;
+    padding: var(--oui-space-1);
+    border-width: var(--oui-border-width);
+    border-color: var(--oui-color-border-strong);
+    border-radius: var(--oui-radius-lg);
+    background-color: var(--oui-color-surface-raised);
+    opacity: 1;
+    transition-property: opacity, translate;
+    transition-duration: 120ms, 140ms;
+    transition-timing-function: ease-out-cubic, ease-out-cubic;
+}
+
+.oui-select__list {
+    max-height: 280px;
+}
+
+.oui-select__option {
+    flex-direction: row;
+    align-items: center;
+    min-height: 32px;
+    padding: 0 var(--oui-space-2) 0 var(--oui-space-3);
+    border-radius: var(--oui-radius-md);
+}
+
+.oui-select__option--highlight {
+    background-color: var(--oui-color-muted);
+}
+
+.oui-select__option-text {
+    flex-grow: 1;
+    color: var(--oui-color-foreground);
+    font-size: var(--oui-font-size-md);
+    padding: 0;
+    margin: 0;
+    white-space: nowrap;
+}
+
+.oui-select__check {
+    border-color: var(--oui-color-accent);
+    margin-left: var(--oui-space-3);
+    margin-right: var(--oui-space-1);
+    visibility: hidden;
+}
+
+.oui-select__option--selected .oui-select__check {
+    visibility: visible;
+}
+
+.oui-select__option--selected .oui-select__option-text {
+    -unity-font-style: bold;
+}
+
+/* Calendar ------------------------------------------------------------------------------------ */
+
+.oui-calendar {
+    padding: var(--oui-space-2);
+}
+
+.oui-calendar__header {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: var(--oui-space-2);
+}
+
+.oui-calendar__title {
+    color: var(--oui-color-foreground);
+    font-size: var(--oui-font-size-md);
+    -unity-font-style: bold;
+    padding: 0;
+    margin: 0;
+}
+
+.oui-calendar__nav {
+    width: 28px;
+    height: 28px;
+    align-items: center;
+    justify-content: center;
+    border-radius: var(--oui-radius-md);
+    border-width: var(--oui-border-width);
+    border-color: var(--oui-color-border);
+}
+
+.oui-calendar__nav:hover {
+    background-color: var(--oui-color-muted);
+}
+
+.oui-calendar__nav:active {
+    background-color: var(--oui-color-muted-strong);
+}
+
+.oui-calendar__row {
+    flex-direction: row;
+}
+
+.oui-calendar__weekday,
+.oui-calendar__day {
+    width: 34px;
+    height: 34px;
+    margin: 1px;
+    padding: 0;
+    -unity-text-align: middle-center;
+    font-size: var(--oui-font-size-sm);
+}
+
+.oui-calendar__weekday {
+    height: 24px;
+    color: var(--oui-color-subtle-foreground);
+}
+
+.oui-calendar__day {
+    color: var(--oui-color-foreground);
+    border-radius: var(--oui-radius-md);
+    border-width: var(--oui-border-width);
+    border-color: rgba(0, 0, 0, 0);
+    transition-property: background-color;
+    transition-duration: 100ms;
+}
+
+.oui-calendar__day:hover {
+    background-color: var(--oui-color-muted);
+}
+
+.oui-calendar__day--outside {
+    color: var(--oui-color-subtle-foreground);
+    opacity: 0.6;
+}
+
+.oui-calendar__day--today {
+    border-color: var(--oui-color-border-strong);
+    -unity-font-style: bold;
+}
+
+.oui-calendar__day--cursor {
+    border-color: var(--oui-color-ring);
+}
+
+.oui-calendar__day--in-range {
+    background-color: var(--oui-color-accent-soft);
+    border-radius: 0;
+}
+
+.oui-calendar__day--selected,
+.oui-calendar__day--selected:hover {
+    background-color: var(--oui-color-accent);
+    color: var(--oui-color-accent-foreground);
+    -unity-font-style: bold;
+}
+
+/* Slider -------------------------------------------------------------------------------------- */
+
+.oui-slider-block__header {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: var(--oui-space-1);
+}
+
+.oui-slider-block__label {
+    color: var(--oui-color-muted-foreground);
+    font-size: var(--oui-font-size-sm);
+    padding: 0;
+    margin: 0;
+}
+
+.oui-slider-block__value {
+    color: var(--oui-color-foreground);
+    font-size: var(--oui-font-size-sm);
+    -unity-font-style: bold;
+    padding: 2px var(--oui-space-2);
+    margin: 0;
+    border-radius: var(--oui-radius-sm);
+    background-color: var(--oui-color-muted);
+}
+
+.oui-slider-block__scale {
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.oui-slider-block__bound {
+    color: var(--oui-color-subtle-foreground);
+    font-size: var(--oui-font-size-xs);
+    padding: 0;
+    margin: 0;
+}
+
+.oui-slider {
+    height: 28px;
+    justify-content: center;
+    padding: 0 9px;
+}
+
+.oui-slider__track {
+    height: 6px;
+    border-radius: var(--oui-radius-full);
+    background-color: var(--oui-color-muted-strong);
+}
+
+.oui-slider__fill {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    border-radius: var(--oui-radius-full);
+    background-color: var(--oui-color-accent);
+}
+
+.oui-slider__ticks {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 0;
+    bottom: 0;
+}
+
+.oui-slider__tick {
+    position: absolute;
+    top: 1px;
+    width: 4px;
+    height: 4px;
+    margin-left: -2px;
+    border-radius: var(--oui-radius-full);
+    background-color: var(--oui-color-border-strong);
+}
+
+.oui-slider__tick--on {
+    background-color: var(--oui-color-accent-foreground);
+    opacity: 0.7;
+}
+
+.oui-slider__thumb {
+    position: absolute;
+    top: -6px;
+    width: 18px;
+    height: 18px;
+    margin-left: -9px;
+    border-radius: var(--oui-radius-full);
+    border-width: 2px;
+    border-color: var(--oui-color-accent);
+    background-color: var(--oui-color-background);
+    transition-property: scale, border-width;
+    transition-duration: 120ms, 120ms;
+}
+
+.oui-slider:hover .oui-slider__thumb {
+    scale: 1.08 1.08;
+}
+
+.oui-slider:focus .oui-slider__thumb--active {
+    border-width: 5px;
+}
+
+/* Choice rows: checkbox, radio, switch -------------------------------------------------------- */
+
+.oui-choice-group {
+    flex-direction: column;
+}
+
+.oui-choice {
+    flex-direction: row;
+    align-items: flex-start;
+    padding: var(--oui-space-1-5) var(--oui-space-1);
+    border-radius: var(--oui-radius-md);
+    border-width: var(--oui-border-width);
+    border-color: rgba(0, 0, 0, 0);
+}
+
+.oui-choice:focus {
+    border-color: var(--oui-color-ring);
+}
+
+.oui-choice__text {
+    flex-direction: column;
+    flex-grow: 1;
+    flex-shrink: 1;
+}
+
+.oui-choice__label {
+    color: var(--oui-color-foreground);
+    font-size: var(--oui-font-size-md);
+    white-space: normal;
+    padding: 0;
+    margin: 0;
+}
+
+.oui-choice__description {
+    color: var(--oui-color-muted-foreground);
+    font-size: var(--oui-font-size-sm);
+    white-space: normal;
+    padding: 0;
+    margin: 2px 0 0 0;
+}
+
+.oui-choice__indicator {
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    transition-property: background-color, border-color;
+    transition-duration: 120ms, 120ms;
+}
+
+.oui-choice--checkbox .oui-choice__indicator,
+.oui-choice--radio .oui-choice__indicator {
+    width: 18px;
+    height: 18px;
+    margin: 1px var(--oui-space-3) 0 0;
+    border-width: 1.5px;
+    border-color: var(--oui-color-border-strong);
+    background-color: var(--oui-color-input);
+}
+
+.oui-choice--checkbox .oui-choice__indicator {
+    border-radius: var(--oui-radius-sm);
+}
+
+.oui-choice--radio .oui-choice__indicator {
+    border-radius: var(--oui-radius-full);
+}
+
+.oui-choice:hover .oui-choice__indicator {
+    border-color: var(--oui-color-muted-foreground);
+}
+
+.oui-choice--checkbox .oui-choice__mark {
+    opacity: 0;
+    scale: 0.6 0.6;
+    transition-property: opacity, scale;
+    transition-duration: 120ms, 120ms;
+}
+
+.oui-choice--checkbox.oui-choice--checked .oui-choice__indicator {
+    background-color: var(--oui-color-accent);
+    border-color: var(--oui-color-accent);
+}
+
+.oui-choice--checkbox.oui-choice--checked .oui-choice__mark {
+    opacity: 1;
+    scale: 1 1;
+}
+
+.oui-choice--radio .oui-choice__mark {
+    width: 8px;
+    height: 8px;
+    border-radius: var(--oui-radius-full);
+    background-color: var(--oui-color-accent-foreground);
+    scale: 0 0;
+    transition-property: scale;
+    transition-duration: 120ms;
+}
+
+.oui-choice--radio.oui-choice--checked .oui-choice__indicator {
+    background-color: var(--oui-color-accent);
+    border-color: var(--oui-color-accent);
+}
+
+.oui-choice--radio.oui-choice--checked .oui-choice__mark {
+    scale: 1 1;
+}
+
+.oui-field--invalid .oui-choice__indicator {
+    border-color: var(--oui-color-danger);
+}
+
+/* Switch */
+.oui-choice--switch {
+    align-items: center;
+    padding: var(--oui-space-2) var(--oui-space-1);
+}
+
+.oui-choice--switch .oui-choice__indicator {
+    width: 36px;
+    height: 20px;
+    margin-left: var(--oui-space-4);
+    padding: 2px;
+    justify-content: center;
+    align-items: flex-start;
+    border-radius: var(--oui-radius-full);
+    background-color: var(--oui-color-border-strong);
+}
+
+/* A light thumb on a gray track when off (as react-ui), in both themes. */
+.oui-choice--switch .oui-choice__mark {
+    width: 16px;
+    height: 16px;
+    border-radius: var(--oui-radius-full);
+    background-color: var(--oui-color-thumb);
+    transition-property: translate, background-color;
+    transition-duration: 160ms, 160ms;
+    transition-timing-function: ease-out-cubic, linear;
+}
+
+.oui-choice--switch.oui-choice--checked .oui-choice__indicator {
+    background-color: var(--oui-color-accent);
+}
+
+.oui-choice--switch.oui-choice--checked .oui-choice__mark {
+    translate: 16px 0;
+    background-color: var(--oui-color-accent-foreground);
+}
+
+.oui-switch-group--card {
+    padding: var(--oui-space-1) var(--oui-space-3);
+    border-width: var(--oui-border-width);
+    border-color: var(--oui-color-border);
+    border-radius: var(--oui-radius-xl);
+    background-color: var(--oui-color-surface);
+}
+
+.oui-switch-group--sunk {
+    padding: var(--oui-space-1) var(--oui-space-3);
+    border-radius: var(--oui-radius-xl);
+    background-color: var(--oui-color-muted);
+}
+
+.oui-switch-group--card > .oui-choice,
+.oui-switch-group--sunk > .oui-choice {
+    border-bottom-width: var(--oui-border-width);
+    border-bottom-color: var(--oui-color-border);
+    border-radius: 0;
+}
+
+.oui-switch-group--card > .oui-choice--last,
+.oui-switch-group--sunk > .oui-choice--last {
+    border-bottom-width: 0;
+}
+
+/* Chips --------------------------------------------------------------------------------------- */
+
+.oui-chip-group {
+    flex-direction: row;
+    flex-wrap: wrap;
+    margin: -3px;
+}
+
+.oui-chip {
+    flex-direction: row;
+    align-items: center;
+    margin: 3px;
+    padding: 0 var(--oui-space-3);
+    min-height: 30px;
+    border-width: var(--oui-border-width);
+    border-color: var(--oui-color-border-strong);
+    border-radius: var(--oui-radius-full);
+    background-color: rgba(0, 0, 0, 0);
+    transition-property: background-color, border-color, scale;
+    transition-duration: 120ms, 120ms, 80ms;
+}
+
+.oui-chip:hover {
+    background-color: var(--oui-color-muted);
+}
+
+.oui-chip:active {
+    scale: 0.97 0.97;
+}
+
+.oui-chip:focus {
+    border-color: var(--oui-color-accent);
+}
+
+.oui-chip__media {
+    margin-right: var(--oui-space-1-5);
+    align-items: center;
+    justify-content: center;
+}
+
+.oui-chip__title {
+    color: var(--oui-color-foreground);
+    font-size: var(--oui-font-size-sm);
+    white-space: nowrap;
+    padding: 0;
+    margin: 0;
+}
+
+.oui-chip.oui-selectable--selected {
+    border-color: var(--oui-color-accent);
+    background-color: var(--oui-color-accent-soft);
+}
+
+.oui-chip.oui-selectable--selected .oui-chip__title {
+    color: var(--oui-color-accent);
+    -unity-font-style: bold;
+}
+
+.oui-selectable--disabled,
+.oui-selectable--disabled:hover {
+    opacity: 0.45;
+    background-color: rgba(0, 0, 0, 0);
+}
+
+.oui-field--invalid .oui-chip,
+.oui-field--invalid .oui-option-card {
+    border-color: var(--oui-color-danger);
+}
+
+/* OptionCards --------------------------------------------------------------------------------- */
+
+.oui-option-card-group {
+    flex-direction: row;
+    flex-wrap: wrap;
+    margin: -5px;
+}
+
+.oui-option-card {
+    flex-grow: 1;
+    flex-shrink: 0;
+    flex-direction: column;
+    align-items: flex-start;
+    margin: 5px;
+    padding: var(--oui-space-3) var(--oui-space-4) var(--oui-space-4) var(--oui-space-4);
+    border-width: var(--oui-border-width);
+    border-color: var(--oui-color-border-strong);
+    border-radius: var(--oui-radius-xl);
+    background-color: var(--oui-color-surface);
+    transition-property: background-color, border-color, scale;
+    transition-duration: 140ms, 140ms, 80ms;
+}
+
+.oui-option-card:hover {
+    border-color: var(--oui-color-muted-foreground);
+}
+
+.oui-option-card:active {
+    scale: 0.99 0.99;
+}
+
+.oui-option-card:focus {
+    border-color: var(--oui-color-accent);
+}
+
+.oui-option-card.oui-selectable--selected {
+    border-color: var(--oui-color-accent);
+    background-color: var(--oui-color-accent-soft);
+}
+
+.oui-option-card__media {
+    margin-bottom: var(--oui-space-3);
+    overflow: hidden;
+}
+
+.oui-option-card__media--icon {
+    width: 32px;
+    height: 32px;
+    align-items: center;
+    justify-content: center;
+    border-radius: var(--oui-radius-md);
+    background-color: var(--oui-color-muted);
+}
+
+/* The Icon component is a standalone icon (align-self: flex-start, 16px): center it in the tile. */
+.oui-option-card__media--icon .oui-icon {
+    align-self: center;
+    font-size: 16px;
+    color: var(--oui-color-foreground);
+}
+
+.oui-option-card__media--image {
+    width: 72px;
+    height: 72px;
+    border-radius: var(--oui-radius-lg);
+}
+
+/* A 72px tile has no room for a sentence: small alt text while the image loads or if it fails. */
+.oui-option-card__media--image .oui-image-tile__alt {
+    padding: var(--oui-space-1);
+    font-size: var(--oui-font-size-2xs);
+    overflow: hidden;
+}
+
+.oui-option-card__media--image > * {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+}
+
+.oui-option-card__text {
+    flex-direction: column;
+    padding-right: var(--oui-space-5);
+}
+
+.oui-option-card__title {
+    color: var(--oui-color-foreground);
+    font-size: var(--oui-font-size-md);
+    -unity-font-style: bold;
+    white-space: normal;
+    padding: 0;
+    margin: 0;
+}
+
+.oui-option-card__subtitle {
+    color: var(--oui-color-muted-foreground);
+    font-size: var(--oui-font-size-sm);
+    white-space: normal;
+    padding: 0;
+    margin: 2px 0 0 0;
+}
+
+.oui-option-card__badge {
+    position: absolute;
+    top: var(--oui-space-3);
+    right: var(--oui-space-3);
+    width: 18px;
+    height: 18px;
+    align-items: center;
+    justify-content: center;
+    border-radius: var(--oui-radius-full);
+    border-width: 1.5px;
+    border-color: var(--oui-color-border-strong);
+    transition-property: background-color, border-color;
+    transition-duration: 120ms, 120ms;
+}
+
+.oui-option-card__badge .oui-checkmark {
+    opacity: 0;
+}
+
+.oui-option-card.oui-selectable--selected .oui-option-card__badge {
+    background-color: var(--oui-color-accent);
+    border-color: var(--oui-color-accent);
+}
+
+.oui-option-card.oui-selectable--selected .oui-option-card__badge .oui-checkmark {
+    opacity: 1;
+}

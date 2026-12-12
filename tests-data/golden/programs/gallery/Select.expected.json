@@ -1,0 +1,172 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "TextContent",
+          "props": {
+            "text": "Shipping options",
+            "size": "large-heavy"
+          }
+        },
+        {
+          "type": "Form",
+          "props": {
+            "name": "shipping",
+            "buttons": {
+              "type": "Buttons",
+              "props": {
+                "buttons": [
+                  {
+                    "type": "Button",
+                    "props": {
+                      "label": "Continue to payment",
+                      "action": {
+                        "actions": [
+                          {
+                            "action": "ToAssistant",
+                            "args": [
+                              "Continue to payment"
+                            ]
+                          }
+                        ]
+                      },
+                      "variant": "primary"
+                    }
+                  }
+                ]
+              }
+            },
+            "fields": [
+              {
+                "type": "FormControl",
+                "props": {
+                  "label": "Country",
+                  "input": {
+                    "type": "Select",
+                    "props": {
+                      "name": "country",
+                      "items": [
+                        {
+                          "type": "SelectItem",
+                          "props": {
+                            "value": "de",
+                            "label": "Germany"
+                          }
+                        },
+                        {
+                          "type": "SelectItem",
+                          "props": {
+                            "value": "fr",
+                            "label": "France"
+                          }
+                        },
+                        {
+                          "type": "SelectItem",
+                          "props": {
+                            "value": "nl",
+                            "label": "Netherlands"
+                          }
+                        },
+                        {
+                          "type": "SelectItem",
+                          "props": {
+                            "value": "us",
+                            "label": "United States"
+                          }
+                        }
+                      ],
+                      "placeholder": "Select a country",
+                      "rules": {
+                        "required": true
+                      },
+                      "value": {
+                        "$binding": "$country"
+                      },
+                      "size": "large"
+                    }
+                  }
+                }
+              },
+              {
+                "type": "FormControl",
+                "props": {
+                  "label": "Carrier",
+                  "input": {
+                    "type": "Select",
+                    "props": {
+                      "name": "carrier",
+                      "items": [
+                        {
+                          "type": "SelectItem",
+                          "props": {
+                            "value": "dhl",
+                            "label": "DHL Express — €14.90"
+                          }
+                        },
+                        {
+                          "type": "SelectItem",
+                          "props": {
+                            "value": "ups",
+                            "label": "UPS Standard — €9.50"
+                          }
+                        }
+                      ],
+                      "placeholder": "Choose carrier",
+                      "size": "medium"
+                    }
+                  }
+                }
+              },
+              {
+                "type": "FormControl",
+                "props": {
+                  "label": "Delivery speed",
+                  "input": {
+                    "type": "Select",
+                    "props": {
+                      "name": "speed",
+                      "items": [
+                        {
+                          "type": "SelectItem",
+                          "props": {
+                            "value": "std",
+                            "label": "Standard (3–5 days)"
+                          }
+                        },
+                        {
+                          "type": "SelectItem",
+                          "props": {
+                            "value": "next",
+                            "label": "Next day"
+                          }
+                        }
+                      ],
+                      "size": "small"
+                    }
+                  }
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "TextContent",
+          "props": {
+            "text": "Free returns within the EU.",
+            "size": "small"
+          }
+        }
+      ]
+    }
+  },
+  "errors": [],
+  "errorObjects": [],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": false,
+  "state": {
+    "$country": "de"
+  }
+}

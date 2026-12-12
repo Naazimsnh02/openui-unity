@@ -1,0 +1,1 @@
+root = Stack(["a string child", 42, {k: 1}, TextContent("real child"), [TextContent("nested list")], true])

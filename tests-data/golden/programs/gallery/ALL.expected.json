@@ -1,0 +1,1131 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "Card",
+          "props": {
+            "children": [
+              {
+                "type": "CardHeader",
+                "props": {
+                  "title": "Northwind Cloud — Operations",
+                  "subtitle": "Week 49 · 2 Dec – 8 Dec 2024"
+                }
+              },
+              {
+                "type": "Stack",
+                "props": {
+                  "children": [
+                    {
+                      "type": "Tag",
+                      "props": {
+                        "text": "Live",
+                        "icon": {
+                          "type": "Icon",
+                          "props": {
+                            "name": "radio",
+                            "category": "status"
+                          }
+                        },
+                        "size": "sm",
+                        "variant": "success"
+                      }
+                    },
+                    {
+                      "type": "Tag",
+                      "props": {
+                        "text": "EU-West",
+                        "size": "sm",
+                        "variant": "info"
+                      }
+                    },
+                    {
+                      "type": "Tag",
+                      "props": {
+                        "text": "3 incidents",
+                        "icon": {
+                          "type": "Icon",
+                          "props": {
+                            "name": "triangle-alert",
+                            "category": "status"
+                          }
+                        },
+                        "size": "sm",
+                        "variant": "warning"
+                      }
+                    }
+                  ],
+                  "direction": "row",
+                  "gap": "s",
+                  "align": "center",
+                  "justify": "start",
+                  "wrap": true
+                }
+              }
+            ],
+            "variant": "card",
+            "direction": "column",
+            "gap": "s"
+          }
+        },
+        {
+          "type": "OverviewCardBlock",
+          "props": {
+            "items": [
+              {
+                "type": "OverviewCardItem",
+                "props": {
+                  "id": "mrr",
+                  "top": {
+                    "type": "IconText",
+                    "props": {
+                      "icon": {
+                        "type": "Icon",
+                        "props": {
+                          "name": "circle-dollar-sign",
+                          "category": "finance"
+                        }
+                      },
+                      "iconVariant": "success",
+                      "iconSize": "m",
+                      "title": "MRR",
+                      "subtitle": "Monthly recurring",
+                      "bold": false,
+                      "layout": "horizontal"
+                    }
+                  },
+                  "bottom": {
+                    "type": "MetricIndicatorInline",
+                    "props": {
+                      "value": "$482,910",
+                      "subtext": "vs last week",
+                      "trend": {
+                        "direction": "up",
+                        "value": 4.2
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "type": "OverviewCardItem",
+                "props": {
+                  "id": "users",
+                  "top": {
+                    "type": "IconText",
+                    "props": {
+                      "icon": {
+                        "type": "Icon",
+                        "props": {
+                          "name": "users",
+                          "category": "people"
+                        }
+                      },
+                      "iconVariant": "info",
+                      "iconSize": "m",
+                      "title": "Active users",
+                      "subtitle": "7-day",
+                      "bold": false,
+                      "layout": "horizontal"
+                    }
+                  },
+                  "bottom": {
+                    "type": "MetricIndicatorInline",
+                    "props": {
+                      "value": "18,204",
+                      "subtext": "vs last week",
+                      "trend": {
+                        "direction": "up",
+                        "value": 2.9
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "type": "OverviewCardItem",
+                "props": {
+                  "id": "churn",
+                  "top": {
+                    "type": "IconText",
+                    "props": {
+                      "icon": {
+                        "type": "Icon",
+                        "props": {
+                          "name": "user-minus",
+                          "category": "people"
+                        }
+                      },
+                      "iconVariant": "warning",
+                      "iconSize": "m",
+                      "title": "Churn",
+                      "subtitle": "Logo churn",
+                      "bold": false,
+                      "layout": "horizontal"
+                    }
+                  },
+                  "bottom": {
+                    "type": "MetricIndicatorInline",
+                    "props": {
+                      "value": "1.8%",
+                      "subtext": "vs last week",
+                      "trend": {
+                        "direction": "down",
+                        "value": 0.3
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "type": "OverviewCardItem",
+                "props": {
+                  "id": "latency",
+                  "top": {
+                    "type": "IconText",
+                    "props": {
+                      "icon": {
+                        "type": "Icon",
+                        "props": {
+                          "name": "gauge",
+                          "category": "tools"
+                        }
+                      },
+                      "iconVariant": "neutral",
+                      "iconSize": "m",
+                      "title": "p95 latency",
+                      "subtitle": "API gateway",
+                      "bold": false,
+                      "layout": "horizontal"
+                    }
+                  },
+                  "bottom": {
+                    "type": "MetricIndicatorInline",
+                    "props": {
+                      "value": "212 ms",
+                      "subtext": "vs last week",
+                      "trend": {
+                        "direction": "down",
+                        "value": 7.5
+                      }
+                    }
+                  }
+                }
+              }
+            ],
+            "layout": "grid",
+            "responsive": true,
+            "action": {
+              "actions": [
+                {
+                  "action": "ToAssistant",
+                  "args": [
+                    "Explain this KPI"
+                  ]
+                }
+              ]
+            },
+            "gap": "m"
+          }
+        },
+        {
+          "type": "Tabs",
+          "props": {
+            "items": [
+              {
+                "type": "TabItem",
+                "props": {
+                  "value": "revenue",
+                  "trigger": "Revenue",
+                  "content": [
+                    {
+                      "type": "InlineHeader",
+                      "props": {
+                        "heading": "Revenue by plan",
+                        "description": "Thousands of USD"
+                      }
+                    },
+                    {
+                      "type": "BarChart",
+                      "props": {
+                        "labels": [
+                          "W46",
+                          "W47",
+                          "W48",
+                          "W49"
+                        ],
+                        "series": [
+                          {
+                            "type": "Series",
+                            "props": {
+                              "category": "Starter",
+                              "values": [
+                                42,
+                                45,
+                                47,
+                                51
+                              ]
+                            }
+                          },
+                          {
+                            "type": "Series",
+                            "props": {
+                              "category": "Pro",
+                              "values": [
+                                188,
+                                196,
+                                205,
+                                214
+                              ]
+                            }
+                          },
+                          {
+                            "type": "Series",
+                            "props": {
+                              "category": "Enterprise",
+                              "values": [
+                                201,
+                                207,
+                                212,
+                                218
+                              ]
+                            }
+                          }
+                        ],
+                        "variant": "stacked",
+                        "xLabel": "Week",
+                        "yLabel": "Revenue ($k)",
+                        "height": 280
+                      }
+                    },
+                    {
+                      "type": "Table",
+                      "props": {
+                        "columns": [
+                          {
+                            "type": "Col",
+                            "props": {
+                              "label": "Plan",
+                              "data": [
+                                "Enterprise",
+                                "Pro",
+                                "Starter"
+                              ]
+                            }
+                          },
+                          {
+                            "type": "Col",
+                            "props": {
+                              "label": "Seats",
+                              "data": [
+                                4120,
+                                9870,
+                                4214
+                              ],
+                              "type": "number"
+                            }
+                          },
+                          {
+                            "type": "Col",
+                            "props": {
+                              "label": "ARR (USD)",
+                              "data": [
+                                2616000,
+                                2568000,
+                                612000
+                              ],
+                              "type": "number"
+                            }
+                          },
+                          {
+                            "type": "Col",
+                            "props": {
+                              "label": "Share",
+                              "data": [
+                                "45.1%",
+                                "44.3%",
+                                "10.6%"
+                              ]
+                            }
+                          }
+                        ]
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "type": "TabItem",
+                "props": {
+                  "value": "traffic",
+                  "trigger": "Traffic",
+                  "content": [
+                    {
+                      "type": "LineChart",
+                      "props": {
+                        "labels": [
+                          "Mon",
+                          "Tue",
+                          "Wed",
+                          "Thu",
+                          "Fri",
+                          "Sat",
+                          "Sun"
+                        ],
+                        "series": [
+                          {
+                            "type": "Series",
+                            "props": {
+                              "category": "Sessions",
+                              "values": [
+                                12040,
+                                13110,
+                                12870,
+                                14320,
+                                15010,
+                                9870,
+                                9120
+                              ]
+                            }
+                          },
+                          {
+                            "type": "Series",
+                            "props": {
+                              "category": "Signups",
+                              "values": [
+                                310,
+                                342,
+                                330,
+                                388,
+                                402,
+                                211,
+                                198
+                              ]
+                            }
+                          }
+                        ],
+                        "variant": "natural",
+                        "xLabel": "Day",
+                        "yLabel": "Count"
+                      }
+                    },
+                    {
+                      "type": "AreaChart",
+                      "props": {
+                        "labels": [
+                          "Mon",
+                          "Tue",
+                          "Wed",
+                          "Thu",
+                          "Fri",
+                          "Sat",
+                          "Sun"
+                        ],
+                        "series": [
+                          {
+                            "type": "Series",
+                            "props": {
+                              "category": "API calls (M)",
+                              "values": [
+                                41.2,
+                                43.8,
+                                42.1,
+                                47.5,
+                                49.9,
+                                30.4,
+                                28.7
+                              ]
+                            }
+                          }
+                        ],
+                        "variant": "step",
+                        "xLabel": "Day",
+                        "yLabel": "Millions",
+                        "height": 200
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "type": "TabItem",
+                "props": {
+                  "value": "mix",
+                  "trigger": "Mix",
+                  "content": [
+                    {
+                      "type": "PieChart",
+                      "props": {
+                        "labels": [
+                          "Card",
+                          "Invoice",
+                          "PayPal",
+                          "Wire"
+                        ],
+                        "values": [
+                          58,
+                          27,
+                          9,
+                          6
+                        ],
+                        "variant": "donut",
+                        "appearance": "semiCircular"
+                      }
+                    },
+                    {
+                      "type": "RadarChart",
+                      "props": {
+                        "labels": [
+                          "Speed",
+                          "Reliability",
+                          "Support",
+                          "Docs",
+                          "Price"
+                        ],
+                        "series": [
+                          {
+                            "type": "Series",
+                            "props": {
+                              "category": "Northwind",
+                              "values": [
+                                8,
+                                9,
+                                7,
+                                8,
+                                6
+                              ]
+                            }
+                          },
+                          {
+                            "type": "Series",
+                            "props": {
+                              "category": "Competitor",
+                              "values": [
+                                7,
+                                7,
+                                8,
+                                6,
+                                8
+                              ]
+                            }
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "type": "SingleStackedBarChart",
+                      "props": {
+                        "labels": [
+                          "Compute",
+                          "Storage",
+                          "Network",
+                          "Support"
+                        ],
+                        "values": [
+                          412000,
+                          188000,
+                          96000,
+                          54000
+                        ]
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "Stack",
+          "props": {
+            "children": [
+              {
+                "type": "Card",
+                "props": {
+                  "children": [
+                    {
+                      "type": "InlineHeader",
+                      "props": {
+                        "heading": "Incidents",
+                        "description": "Last 7 days"
+                      }
+                    },
+                    {
+                      "type": "Accordion",
+                      "props": {
+                        "items": [
+                          {
+                            "type": "AccordionItem",
+                            "props": {
+                              "value": "inc-1042",
+                              "trigger": "INC-1042 · Elevated 5xx on EU-West",
+                              "content": [
+                                {
+                                  "type": "Callout",
+                                  "props": {
+                                    "variant": "error",
+                                    "title": "Resolved after 38 min",
+                                    "description": "A bad config push on the edge tier returned 502s for 4.1% of requests."
+                                  }
+                                },
+                                {
+                                  "type": "Steps",
+                                  "props": {
+                                    "items": [
+                                      {
+                                        "type": "StepsItem",
+                                        "props": {
+                                          "title": "Detected",
+                                          "details": "Synthetic checks paged on-call at 09:14 UTC"
+                                        }
+                                      },
+                                      {
+                                        "type": "StepsItem",
+                                        "props": {
+                                          "title": "Mitigated",
+                                          "details": "Config rolled back at 09:41 UTC"
+                                        }
+                                      },
+                                      {
+                                        "type": "StepsItem",
+                                        "props": {
+                                          "title": "Resolved",
+                                          "details": "Error rate back to baseline at 09:52 UTC"
+                                        }
+                                      }
+                                    ]
+                                  }
+                                }
+                              ]
+                            }
+                          },
+                          {
+                            "type": "AccordionItem",
+                            "props": {
+                              "value": "inc-1043",
+                              "trigger": "INC-1043 · Slow dashboard queries",
+                              "content": [
+                                {
+                                  "type": "TextCallout",
+                                  "props": {
+                                    "variant": "warning",
+                                    "title": "Monitoring",
+                                    "description": "p95 for /reports rose to 1.9 s; index rebuild scheduled for Sunday 02:00 UTC."
+                                  }
+                                }
+                              ]
+                            }
+                          },
+                          {
+                            "type": "AccordionItem",
+                            "props": {
+                              "value": "inc-1044",
+                              "trigger": "INC-1044 · Webhook retries",
+                              "content": [
+                                {
+                                  "type": "MarkDownRenderer",
+                                  "props": {
+                                    "textMarkdown": "**Root cause:** a partner endpoint timed out.\n\n- 1,284 deliveries retried\n- 0 lost events",
+                                    "variant": "sunk"
+                                  }
+                                }
+                              ]
+                            }
+                          }
+                        ]
+                      }
+                    }
+                  ],
+                  "variant": "card"
+                }
+              },
+              {
+                "type": "Card",
+                "props": {
+                  "children": [
+                    {
+                      "type": "InlineHeader",
+                      "props": {
+                        "heading": "On call this week"
+                      }
+                    },
+                    {
+                      "type": "ListBlock",
+                      "props": {
+                        "items": [
+                          {
+                            "type": "ListItem",
+                            "props": {
+                              "title": "Priya Raman",
+                              "subtitle": "Primary · SRE",
+                              "image": {
+                                "src": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=128",
+                                "alt": "Priya Raman"
+                              },
+                              "actionLabel": "Page",
+                              "action": {
+                                "actions": [
+                                  {
+                                    "action": "ToAssistant",
+                                    "args": [
+                                      "Page Priya Raman"
+                                    ]
+                                  }
+                                ]
+                              }
+                            }
+                          },
+                          {
+                            "type": "ListItem",
+                            "props": {
+                              "title": "Tomás Oliveira",
+                              "subtitle": "Secondary · Backend",
+                              "image": {
+                                "src": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=128",
+                                "alt": "Tomás Oliveira"
+                              }
+                            }
+                          }
+                        ],
+                        "variant": "image",
+                        "size": "default"
+                      }
+                    },
+                    {
+                      "type": "EntityList",
+                      "props": {
+                        "rows": [
+                          {
+                            "left": "Open tickets",
+                            "right": "3",
+                            "rightVariant": "number"
+                          },
+                          {
+                            "left": "Escalated",
+                            "right": "2",
+                            "rightVariant": "number"
+                          }
+                        ],
+                        "size": "default",
+                        "header": {
+                          "left": "Queue",
+                          "right": "Count",
+                          "rightVariant": "text"
+                        },
+                        "footer": {
+                          "left": "Total",
+                          "right": "4",
+                          "rightVariant": "number"
+                        }
+                      }
+                    }
+                  ],
+                  "variant": "sunk"
+                }
+              }
+            ],
+            "direction": "row",
+            "gap": "m",
+            "align": "stretch",
+            "justify": "start",
+            "wrap": true
+          }
+        },
+        {
+          "type": "Card",
+          "props": {
+            "children": [
+              {
+                "type": "InlineHeader",
+                "props": {
+                  "heading": "Region capacity",
+                  "description": "Utilisation by availability zone"
+                }
+              },
+              {
+                "type": "HorizontalBarChart",
+                "props": {
+                  "labels": [
+                    "eu-west-1a",
+                    "eu-west-1b",
+                    "eu-west-1c"
+                  ],
+                  "series": [
+                    {
+                      "type": "Series",
+                      "props": {
+                        "category": "CPU %",
+                        "values": [
+                          71,
+                          64,
+                          83
+                        ]
+                      }
+                    },
+                    {
+                      "type": "Series",
+                      "props": {
+                        "category": "Memory %",
+                        "values": [
+                          58,
+                          61,
+                          77
+                        ]
+                      }
+                    }
+                  ],
+                  "variant": "grouped",
+                  "xLabel": "Utilisation (%)",
+                  "yLabel": "Zone"
+                }
+              },
+              {
+                "type": "ScatterChart",
+                "props": {
+                  "datasets": [
+                    {
+                      "type": "ScatterSeries",
+                      "props": {
+                        "name": "Customers",
+                        "points": [
+                          {
+                            "type": "Point",
+                            "props": {
+                              "x": 120,
+                              "y": 4.1,
+                              "z": 12
+                            }
+                          },
+                          {
+                            "type": "Point",
+                            "props": {
+                              "x": 340,
+                              "y": 6.8,
+                              "z": 30
+                            }
+                          },
+                          {
+                            "type": "Point",
+                            "props": {
+                              "x": 560,
+                              "y": 9.2,
+                              "z": 44
+                            }
+                          },
+                          {
+                            "type": "Point",
+                            "props": {
+                              "x": 880,
+                              "y": 13.5,
+                              "z": 61
+                            }
+                          }
+                        ]
+                      }
+                    }
+                  ],
+                  "xLabel": "Seats",
+                  "yLabel": "Monthly spend ($k)"
+                }
+              },
+              {
+                "type": "RadialChart",
+                "props": {
+                  "labels": [
+                    "Uptime",
+                    "SLO budget left"
+                  ],
+                  "values": [
+                    99.97,
+                    62
+                  ]
+                }
+              },
+              {
+                "type": "CodeBlock",
+                "props": {
+                  "language": "bash",
+                  "codeString": "kubectl -n edge rollout undo deploy/gateway --to-revision=41"
+                }
+              },
+              {
+                "type": "Separator",
+                "props": {
+                  "orientation": "horizontal",
+                  "decorative": true
+                }
+              },
+              {
+                "type": "TagBlock",
+                "props": {
+                  "tags": [
+                    "kubernetes",
+                    "postgres",
+                    "redis",
+                    "cloudflare"
+                  ],
+                  "size": "sm"
+                }
+              }
+            ],
+            "variant": "clear"
+          }
+        },
+        {
+          "type": "Modal",
+          "props": {
+            "title": "Dashboard settings",
+            "open": {
+              "$binding": "$showSettings"
+            },
+            "children": [
+              {
+                "type": "Form",
+                "props": {
+                  "name": "settings",
+                  "buttons": {
+                    "type": "Buttons",
+                    "props": {
+                      "buttons": [
+                        {
+                          "type": "Button",
+                          "props": {
+                            "label": "Save",
+                            "action": {
+                              "actions": [
+                                {
+                                  "action": "Set",
+                                  "args": [
+                                    "$showSettings",
+                                    false
+                                  ]
+                                },
+                                {
+                                  "action": "ToAssistant",
+                                  "args": [
+                                    "Saved dashboard settings"
+                                  ]
+                                }
+                              ]
+                            },
+                            "variant": "primary"
+                          }
+                        },
+                        {
+                          "type": "Button",
+                          "props": {
+                            "label": "Cancel",
+                            "action": {
+                              "actions": [
+                                {
+                                  "action": "Set",
+                                  "args": [
+                                    "$showSettings",
+                                    false
+                                  ]
+                                }
+                              ]
+                            },
+                            "variant": "secondary"
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  "fields": [
+                    {
+                      "type": "FormControl",
+                      "props": {
+                        "label": "Region",
+                        "input": {
+                          "type": "Select",
+                          "props": {
+                            "name": "region",
+                            "items": [
+                              {
+                                "type": "SelectItem",
+                                "props": {
+                                  "value": "eu-west",
+                                  "label": "EU West"
+                                }
+                              },
+                              {
+                                "type": "SelectItem",
+                                "props": {
+                                  "value": "us-east",
+                                  "label": "US East"
+                                }
+                              },
+                              {
+                                "type": "SelectItem",
+                                "props": {
+                                  "value": "ap-south",
+                                  "label": "Asia Pacific"
+                                }
+                              }
+                            ],
+                            "placeholder": "Choose a region",
+                            "rules": {
+                              "required": true
+                            },
+                            "value": {
+                              "$binding": "$region"
+                            }
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "type": "FormControl",
+                      "props": {
+                        "label": "Period",
+                        "input": {
+                          "type": "RadioGroup",
+                          "props": {
+                            "name": "period",
+                            "items": [
+                              {
+                                "type": "RadioItem",
+                                "props": {
+                                  "label": "7 days",
+                                  "description": "Rolling week",
+                                  "value": "7d"
+                                }
+                              },
+                              {
+                                "type": "RadioItem",
+                                "props": {
+                                  "label": "30 days",
+                                  "description": "Rolling month",
+                                  "value": "30d"
+                                }
+                              }
+                            ],
+                            "defaultValue": "7d",
+                            "rules": {
+                              "required": true
+                            },
+                            "value": {
+                              "$binding": "$period"
+                            }
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "type": "FormControl",
+                      "props": {
+                        "label": "Alert email",
+                        "input": {
+                          "type": "Input",
+                          "props": {
+                            "name": "alertEmail",
+                            "placeholder": "ops@northwind.io",
+                            "type": "email",
+                            "rules": {
+                              "required": true,
+                              "email": true
+                            }
+                          }
+                        },
+                        "hint": "Incidents are sent here"
+                      }
+                    }
+                  ]
+                }
+              }
+            ],
+            "size": "md"
+          }
+        },
+        {
+          "type": "Buttons",
+          "props": {
+            "buttons": [
+              {
+                "type": "Button",
+                "props": {
+                  "label": "Settings",
+                  "action": {
+                    "actions": [
+                      {
+                        "action": "Set",
+                        "args": [
+                          "$showSettings",
+                          true
+                        ]
+                      }
+                    ]
+                  },
+                  "variant": "secondary",
+                  "type": "normal",
+                  "size": "small"
+                }
+              },
+              {
+                "type": "Button",
+                "props": {
+                  "label": "Export PDF",
+                  "action": {
+                    "actions": [
+                      {
+                        "action": "OpenUrl",
+                        "args": [
+                          "https://ops.northwind.io/reports/w49.pdf"
+                        ]
+                      }
+                    ]
+                  },
+                  "variant": "tertiary",
+                  "type": "normal",
+                  "size": "small"
+                }
+              },
+              {
+                "type": "IconButton",
+                "props": {
+                  "name": "Refresh",
+                  "icon": {
+                    "type": "Icon",
+                    "props": {
+                      "name": "refresh-cw",
+                      "category": "arrows"
+                    }
+                  },
+                  "action": {
+                    "actions": [
+                      {
+                        "action": "ToAssistant",
+                        "args": [
+                          "Refresh the dashboard"
+                        ]
+                      }
+                    ]
+                  },
+                  "variant": "secondary",
+                  "size": "small",
+                  "shape": "circle"
+                }
+              }
+            ],
+            "direction": "row"
+          }
+        }
+      ],
+      "direction": "column",
+      "gap": "l"
+    }
+  },
+  "errors": [],
+  "errorObjects": [],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": false,
+  "state": {
+    "$showSettings": false,
+    "$region": "eu-west",
+    "$period": "7d"
+  }
+}

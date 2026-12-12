@@ -1,0 +1,3 @@
+```openui root = Stack([t])
+t = TextContent("Code on the fence line")
+```

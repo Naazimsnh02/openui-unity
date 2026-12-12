@@ -1,0 +1,191 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "TextContent",
+          "props": {
+            "text": "Apply: Senior Backend Engineer (Berlin, hybrid)",
+            "size": "large-heavy"
+          }
+        },
+        {
+          "type": "Form",
+          "props": {
+            "name": "application",
+            "buttons": {
+              "type": "Buttons",
+              "props": {
+                "buttons": [
+                  {
+                    "type": "Button",
+                    "props": {
+                      "label": "Submit application",
+                      "action": {
+                        "actions": [
+                          {
+                            "action": "ToAssistant",
+                            "args": [
+                              "Submit application"
+                            ]
+                          }
+                        ]
+                      },
+                      "variant": "primary"
+                    }
+                  },
+                  {
+                    "type": "Button",
+                    "props": {
+                      "label": "Save draft",
+                      "action": {
+                        "actions": [
+                          {
+                            "action": "ToAssistant",
+                            "args": [
+                              "Save draft"
+                            ]
+                          }
+                        ]
+                      },
+                      "variant": "secondary"
+                    }
+                  }
+                ]
+              }
+            },
+            "fields": [
+              {
+                "type": "FormControl",
+                "props": {
+                  "label": "Full name",
+                  "input": {
+                    "type": "Input",
+                    "props": {
+                      "name": "fullName",
+                      "placeholder": "Jordan Rivera",
+                      "type": "text",
+                      "rules": {
+                        "required": true,
+                        "minLength": 2
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "type": "FormControl",
+                "props": {
+                  "label": "Email",
+                  "input": {
+                    "type": "Input",
+                    "props": {
+                      "name": "email",
+                      "placeholder": "jordan@example.com",
+                      "type": "email",
+                      "rules": {
+                        "required": true,
+                        "email": true
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "type": "FormControl",
+                "props": {
+                  "label": "Seniority",
+                  "input": {
+                    "type": "Select",
+                    "props": {
+                      "name": "seniority",
+                      "items": [
+                        {
+                          "type": "SelectItem",
+                          "props": {
+                            "value": "senior",
+                            "label": "Senior (5+ years)"
+                          }
+                        },
+                        {
+                          "type": "SelectItem",
+                          "props": {
+                            "value": "staff",
+                            "label": "Staff (8+ years)"
+                          }
+                        }
+                      ],
+                      "placeholder": "Select a level",
+                      "rules": {
+                        "required": true
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "type": "FormControl",
+                "props": {
+                  "label": "Why Northwind?",
+                  "input": {
+                    "type": "TextArea",
+                    "props": {
+                      "name": "cover",
+                      "placeholder": "Tell us about a system you scaled...",
+                      "rows": 5,
+                      "rules": {
+                        "required": true,
+                        "minLength": 50
+                      }
+                    }
+                  },
+                  "hint": "50 characters minimum"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "Form",
+          "props": {
+            "name": "newsletter",
+            "buttons": {
+              "type": "Buttons",
+              "props": {
+                "buttons": [
+                  {
+                    "type": "Button",
+                    "props": {
+                      "label": "Subscribe",
+                      "action": {
+                        "actions": [
+                          {
+                            "action": "ToAssistant",
+                            "args": [
+                              "Subscribe to engineering blog"
+                            ]
+                          }
+                        ]
+                      },
+                      "variant": "primary",
+                      "type": "normal",
+                      "size": "small"
+                    }
+                  }
+                ]
+              }
+            },
+            "fields": []
+          }
+        }
+      ]
+    }
+  },
+  "errors": [],
+  "errorObjects": [],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": false,
+  "state": {}
+}

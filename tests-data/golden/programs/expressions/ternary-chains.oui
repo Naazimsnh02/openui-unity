@@ -1,0 +1,5 @@
+$tier = "gold"
+root = Stack([badge, note])
+badge = Tag($tier == "gold" ? "Gold member" : $tier == "silver" ? "Silver member" : "Member", null, "md", $tier == "gold" ? "warning" : "neutral")
+note = TextContent(@Count(items) > 2 ? "Many items" : @Count(items) > 0 ? "A few items" : "No items")
+items = [1, 2, 3]

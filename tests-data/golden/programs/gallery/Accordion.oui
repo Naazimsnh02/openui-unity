@@ -1,0 +1,7 @@
+// Accordion: collapsible FAQ sections for a logistics customer portal.
+root = Stack([title, faq])
+title = TextContent("Shipping FAQ", "large-heavy")
+faq = Accordion([a1, a2, a3])
+a1 = AccordionItem("transit", "How long does EU ground shipping take?", [TextContent("Standard ground delivery within the EU takes 2–5 business days. Express arrives next business day if booked before 14:00 CET.")])
+a2 = AccordionItem("customs", "Do I pay customs for UK deliveries?", [MarkDownRenderer("Since 2021, parcels to the UK may incur **import VAT (20%)** and duty. Choose *DDP* at checkout to prepay.", "clear"), Callout("info", "DDP recommended", "Prepaid duties avoid a 3–5 day hold at the border.")])
+a3 = AccordionItem("claims", "How do I file a damage claim?", [Steps([StepsItem("Photograph the parcel", "Outer box and contents, within 48 hours."), StepsItem("Open a claim", "Portal → Shipments → Report a problem."), StepsItem("Keep packaging", "Until the claim is settled (typically 10 days).")])])

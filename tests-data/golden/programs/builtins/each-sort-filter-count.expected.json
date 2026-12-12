@@ -1,0 +1,64 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "TextContent",
+          "props": {
+            "text": "EU products: 2"
+          }
+        },
+        {
+          "type": "Table",
+          "props": {
+            "columns": [
+              {
+                "type": "Col",
+                "props": {
+                  "label": "Product",
+                  "data": [
+                    "Widget Pro",
+                    "Gadget",
+                    "Widget Mini",
+                    "Gizmo"
+                  ]
+                }
+              },
+              {
+                "type": "Col",
+                "props": {
+                  "label": "Units",
+                  "data": [
+                    2410,
+                    1520,
+                    980,
+                    310
+                  ],
+                  "type": "number"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "TagBlock",
+          "props": {
+            "tags": [
+              "Widget Pro (EU)",
+              "Gadget (EU)",
+              "Widget Mini (US)",
+              "Gizmo (APAC)"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "errors": [],
+  "errorObjects": [],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": false,
+  "state": {}
+}

@@ -1,0 +1,58 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "EntityList",
+          "props": {
+            "rows": [
+              {
+                "left": "Visits",
+                "right": "12,480",
+                "rightVariant": "number"
+              },
+              {
+                "left": "Bounce rate",
+                "right": "41%",
+                "rightVariant": "text"
+              }
+            ],
+            "size": "default",
+            "header": {
+              "left": "Metric",
+              "right": "Value",
+              "rightVariant": "text"
+            },
+            "footer": {
+              "left": "Total",
+              "right": "12521",
+              "rightVariant": "number"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "errors": [
+    {
+      "code": "null-required",
+      "statementId": "root"
+    }
+  ],
+  "errorObjects": [
+    {
+      "source": "parser",
+      "code": "null-required",
+      "statementId": "root",
+      "component": "EntityList",
+      "path": "/rows/2/left"
+    }
+  ],
+  "unresolved": [
+    "Stack"
+  ],
+  "orphans": [],
+  "incomplete": false,
+  "state": {}
+}

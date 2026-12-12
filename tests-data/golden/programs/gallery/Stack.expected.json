@@ -1,0 +1,289 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "TextContent",
+          "props": {
+            "text": "Northwind Cloud · December 2024 overview",
+            "size": "large-heavy"
+          }
+        },
+        {
+          "type": "Stack",
+          "props": {
+            "children": [
+              {
+                "type": "Card",
+                "props": {
+                  "children": [
+                    {
+                      "type": "TextContent",
+                      "props": {
+                        "text": "MRR",
+                        "size": "small"
+                      }
+                    },
+                    {
+                      "type": "TextContent",
+                      "props": {
+                        "text": "$412,870",
+                        "size": "large-heavy"
+                      }
+                    },
+                    {
+                      "type": "TextContent",
+                      "props": {
+                        "text": "+6.4% vs November",
+                        "size": "small"
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "type": "Card",
+                "props": {
+                  "children": [
+                    {
+                      "type": "TextContent",
+                      "props": {
+                        "text": "ARR",
+                        "size": "small"
+                      }
+                    },
+                    {
+                      "type": "TextContent",
+                      "props": {
+                        "text": "$4.95M",
+                        "size": "large-heavy"
+                      }
+                    },
+                    {
+                      "type": "TextContent",
+                      "props": {
+                        "text": "+38% YoY",
+                        "size": "small"
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "type": "Card",
+                "props": {
+                  "children": [
+                    {
+                      "type": "TextContent",
+                      "props": {
+                        "text": "Logo churn",
+                        "size": "small"
+                      }
+                    },
+                    {
+                      "type": "TextContent",
+                      "props": {
+                        "text": "1.9%",
+                        "size": "large-heavy"
+                      }
+                    },
+                    {
+                      "type": "TextContent",
+                      "props": {
+                        "text": "-0.4 pts",
+                        "size": "small"
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "type": "Card",
+                "props": {
+                  "children": [
+                    {
+                      "type": "TextContent",
+                      "props": {
+                        "text": "Net revenue retention",
+                        "size": "small"
+                      }
+                    },
+                    {
+                      "type": "TextContent",
+                      "props": {
+                        "text": "118%",
+                        "size": "large-heavy"
+                      }
+                    },
+                    {
+                      "type": "TextContent",
+                      "props": {
+                        "text": "Target 115%",
+                        "size": "small"
+                      }
+                    }
+                  ]
+                }
+              }
+            ],
+            "direction": "row",
+            "gap": "m",
+            "align": "start",
+            "justify": "between",
+            "wrap": true
+          }
+        },
+        {
+          "type": "Stack",
+          "props": {
+            "children": [
+              {
+                "type": "Stack",
+                "props": {
+                  "children": [
+                    {
+                      "type": "TextContent",
+                      "props": {
+                        "text": "Enterprise",
+                        "size": "small-heavy"
+                      }
+                    },
+                    {
+                      "type": "TextContent",
+                      "props": {
+                        "text": "214 accounts · $2.81M ARR"
+                      }
+                    }
+                  ],
+                  "direction": "column",
+                  "gap": "xs",
+                  "align": "end",
+                  "justify": "center"
+                }
+              },
+              {
+                "type": "Stack",
+                "props": {
+                  "children": [
+                    {
+                      "type": "TextContent",
+                      "props": {
+                        "text": "Self-serve",
+                        "size": "small-heavy"
+                      }
+                    },
+                    {
+                      "type": "TextContent",
+                      "props": {
+                        "text": "6,032 accounts · $2.14M ARR"
+                      }
+                    }
+                  ],
+                  "direction": "column",
+                  "gap": "s",
+                  "align": "baseline",
+                  "justify": "end"
+                }
+              }
+            ],
+            "direction": "row",
+            "gap": "xl",
+            "align": "center",
+            "justify": "around"
+          }
+        },
+        {
+          "type": "Stack",
+          "props": {
+            "children": [
+              {
+                "type": "Tag",
+                "props": {
+                  "text": "Q4 close",
+                  "size": "sm",
+                  "variant": "info"
+                }
+              },
+              {
+                "type": "Tag",
+                "props": {
+                  "text": "Board deck ready",
+                  "size": "sm",
+                  "variant": "success"
+                }
+              },
+              {
+                "type": "Tag",
+                "props": {
+                  "text": "2 invoices overdue",
+                  "size": "sm",
+                  "variant": "warning"
+                }
+              }
+            ],
+            "direction": "row",
+            "gap": "none",
+            "align": "center",
+            "justify": "evenly",
+            "wrap": true
+          }
+        },
+        {
+          "type": "Stack",
+          "props": {
+            "children": [
+              {
+                "type": "TextContent",
+                "props": {
+                  "text": "Updated 31 Dec 2024, 18:02 UTC",
+                  "size": "small"
+                }
+              },
+              {
+                "type": "TextContent",
+                "props": {
+                  "text": "Source: Stripe + Salesforce",
+                  "size": "small"
+                }
+              }
+            ],
+            "direction": "row",
+            "gap": "2xl",
+            "align": "baseline",
+            "justify": "start",
+            "wrap": false
+          }
+        },
+        {
+          "type": "Stack",
+          "props": {
+            "children": [
+              {
+                "type": "TextContent",
+                "props": {
+                  "text": "Next review: 7 Jan 2025"
+                }
+              }
+            ],
+            "direction": "column",
+            "gap": "s",
+            "align": "center",
+            "justify": "center"
+          }
+        }
+      ],
+      "direction": "column",
+      "gap": "l",
+      "align": "stretch",
+      "justify": "start",
+      "wrap": false
+    }
+  },
+  "errors": [],
+  "errorObjects": [],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": false,
+  "state": {}
+}

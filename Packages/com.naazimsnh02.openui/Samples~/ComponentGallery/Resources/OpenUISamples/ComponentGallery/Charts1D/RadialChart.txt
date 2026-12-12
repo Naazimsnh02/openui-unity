@@ -1,0 +1,4 @@
+// RadialChart: labels and values as radial bars.
+root = Stack([title, card])
+title = TextContent("Fitness rings · Tuesday 17 Dec", "large-heavy")
+card = Card([CardHeader("Goal completion (%)", "Move 620/700 kcal · Exercise 42/30 min · Stand 9/12 h"), RadialChart(["Move", "Exercise", "Stand"], [88.6, 140, 75])])

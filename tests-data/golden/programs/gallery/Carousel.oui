@@ -1,0 +1,8 @@
+// Carousel: slides of mixed content, both variants (card, sunk).
+root = Stack([title, tours, recap])
+title = TextContent("Explore Iceland · winter tours", "large-heavy")
+tours = Carousel([slide1, slide2, slide3], "card")
+slide1 = [ImageBlock("https://images.unsplash.com/photo-1531366936337-7c912a4589a7?w=800", "Northern lights over Kirkjufell"), TextContent("Northern Lights Hunt · ISK 14,900", "small-heavy")]
+slide2 = [ImageBlock("https://images.unsplash.com/photo-1504829857797-ddff29c27927?w=800", "Blue ice cave"), TextContent("Vatnajökull Ice Cave · ISK 29,500", "small-heavy")]
+slide3 = [ImageBlock("https://images.unsplash.com/photo-1476610182048-b716b8518aae?w=800", "Golden Circle"), TextContent("Golden Circle Day Trip · ISK 11,990", "small-heavy")]
+recap = Carousel([[TextContent("2023 bookings: 18,420")], [TextContent("Average rating: 4.8 / 5")], [PieChart(["EU", "US", "Asia"], [52, 31, 17], "donut")]], "sunk")

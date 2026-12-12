@@ -1,0 +1,182 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "CardHeader",
+          "props": {
+            "title": "Portfolio summary",
+            "subtitle": "As of market close, 13 Dec 2024"
+          }
+        },
+        {
+          "type": "Card",
+          "props": {
+            "children": [
+              {
+                "type": "InlineHeader",
+                "props": {
+                  "heading": "Holdings",
+                  "description": "Top positions by market value"
+                }
+              },
+              {
+                "type": "EntityList",
+                "props": {
+                  "rows": [
+                    {
+                      "left": "Apple Inc. (AAPL)",
+                      "right": "$48,212.40",
+                      "rightVariant": "number"
+                    },
+                    {
+                      "left": "Microsoft (MSFT)",
+                      "right": "$39,870.15",
+                      "rightVariant": "number"
+                    },
+                    {
+                      "left": "Vanguard Total Bond (BND)",
+                      "right": "$22,004.88",
+                      "rightVariant": "number"
+                    },
+                    {
+                      "left": "Risk profile",
+                      "right": "Balanced growth",
+                      "rightVariant": "text"
+                    },
+                    {
+                      "left": "Rebalanced",
+                      "right": "2 Dec 2024",
+                      "rightVariant": "text"
+                    }
+                  ],
+                  "size": "default",
+                  "header": {
+                    "left": "Position",
+                    "right": "Value",
+                    "rightVariant": "text"
+                  },
+                  "footer": {
+                    "left": "Total",
+                    "right": "$110,087.43",
+                    "rightVariant": "number"
+                  }
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "CompositeCardBlock",
+          "props": {
+            "items": [
+              {
+                "type": "CompositeCardItem",
+                "props": {
+                  "id": "growth",
+                  "header": {
+                    "type": "Text",
+                    "props": {
+                      "variant": "text",
+                      "value": "Global Growth Fund",
+                      "subtext": "Equity · 0.18% fee",
+                      "subtextVariant": "text",
+                      "size": "sm"
+                    }
+                  },
+                  "body": [
+                    {
+                      "type": "MetricIndicatorInline",
+                      "props": {
+                        "value": "+14.2%",
+                        "subtext": "1-year return",
+                        "trend": {
+                          "direction": "up",
+                          "value": 14.2
+                        }
+                      }
+                    },
+                    {
+                      "type": "EntityList",
+                      "props": {
+                        "rows": [
+                          {
+                            "left": "AUM",
+                            "right": "$4.1B",
+                            "rightVariant": "number"
+                          },
+                          {
+                            "left": "Holdings",
+                            "right": "1,284",
+                            "rightVariant": "number"
+                          }
+                        ],
+                        "size": "small"
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "type": "CompositeCardItem",
+                "props": {
+                  "id": "income",
+                  "header": {
+                    "type": "Text",
+                    "props": {
+                      "variant": "text",
+                      "value": "Steady Income Fund",
+                      "subtext": "Bonds · 0.07% fee",
+                      "subtextVariant": "text",
+                      "size": "sm"
+                    }
+                  },
+                  "body": [
+                    {
+                      "type": "MetricIndicatorInline",
+                      "props": {
+                        "value": "+4.8%",
+                        "subtext": "1-year return",
+                        "trend": {
+                          "direction": "up",
+                          "value": 4.8
+                        }
+                      }
+                    },
+                    {
+                      "type": "EntityList",
+                      "props": {
+                        "rows": [
+                          {
+                            "left": "AUM",
+                            "right": "$9.6B",
+                            "rightVariant": "number"
+                          },
+                          {
+                            "left": "Yield",
+                            "right": "4.31%",
+                            "rightVariant": "number"
+                          }
+                        ],
+                        "size": "small"
+                      }
+                    }
+                  ]
+                }
+              }
+            ],
+            "layout": "grid",
+            "responsive": true
+          }
+        }
+      ]
+    }
+  },
+  "errors": [],
+  "errorObjects": [],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": false,
+  "state": {}
+}

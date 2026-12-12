@@ -1,0 +1,99 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "TextContent",
+          "props": {
+            "text": "Account settings — Nova Mail",
+            "size": "large-heavy"
+          }
+        },
+        {
+          "type": "SwitchGroup",
+          "props": {
+            "name": "privacy",
+            "items": [
+              {
+                "type": "SwitchItem",
+                "props": {
+                  "label": "Usage analytics",
+                  "description": "Help us improve Nova Mail",
+                  "name": "analytics",
+                  "defaultChecked": true
+                }
+              },
+              {
+                "type": "SwitchItem",
+                "props": {
+                  "label": "Personalized ads",
+                  "description": "Based on your activity",
+                  "name": "personalizedAds"
+                }
+              }
+            ],
+            "variant": "card",
+            "value": {
+              "$binding": "$privacyFlags"
+            }
+          }
+        },
+        {
+          "type": "SwitchGroup",
+          "props": {
+            "name": "security",
+            "items": [
+              {
+                "type": "SwitchItem",
+                "props": {
+                  "label": "Two-factor authentication",
+                  "description": "Authenticator app",
+                  "name": "twoFactor",
+                  "defaultChecked": true
+                }
+              },
+              {
+                "type": "SwitchItem",
+                "props": {
+                  "label": "Login alerts",
+                  "description": "Email me about new sign-ins",
+                  "name": "loginAlerts",
+                  "defaultChecked": true
+                }
+              }
+            ],
+            "variant": "sunk"
+          }
+        },
+        {
+          "type": "SwitchGroup",
+          "props": {
+            "name": "labs",
+            "items": [
+              {
+                "type": "SwitchItem",
+                "props": {
+                  "label": "Smart compose",
+                  "name": "smartCompose"
+                }
+              }
+            ],
+            "variant": "clear"
+          }
+        }
+      ]
+    }
+  },
+  "errors": [],
+  "errorObjects": [],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": false,
+  "state": {
+    "$privacyFlags": {
+      "analytics": true,
+      "personalizedAds": false
+    }
+  }
+}

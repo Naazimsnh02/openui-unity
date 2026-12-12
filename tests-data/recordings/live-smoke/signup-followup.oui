@@ -1,0 +1,10 @@
+root = Stack([successCallout, summaryCard, nextBtns])
+successCallout = Callout("success", "Welcome aboard, Jane!", "Your account has been created successfully.")
+summaryCard = Card([summaryHeader, details])
+summaryHeader = CardHeader("Signup Details", "Here's what you submitted")
+details = EntityList([nameRow, emailRow], "default")
+nameRow = { left: "Name", right: "Jane Doe" }
+emailRow = { left: "Email", right: "jane.doe@example.com" }
+nextBtns = Buttons([editBtn, continueBtn])
+editBtn = Button("Edit Details", @ToAssistant("Show the signup form again so I can edit my details"), "secondary")
+continueBtn = Button("Get Started", @ToAssistant("What should I do next after signing up?"), "primary")

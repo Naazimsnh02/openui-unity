@@ -1,0 +1,432 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "InlineHeader",
+          "props": {
+            "heading": "Choose a plan",
+            "description": "Billed annually · cancel anytime"
+          }
+        },
+        {
+          "type": "CompositeCardBlock",
+          "props": {
+            "items": [
+              {
+                "type": "CompositeCardItem",
+                "props": {
+                  "id": "pro",
+                  "header": {
+                    "type": "IconText",
+                    "props": {
+                      "icon": {
+                        "type": "Icon",
+                        "props": {
+                          "name": "rocket",
+                          "category": "business"
+                        }
+                      },
+                      "iconVariant": "filled",
+                      "iconSize": "l",
+                      "title": "Pro",
+                      "subtitle": "For freelancers",
+                      "bold": true,
+                      "layout": "horizontal"
+                    }
+                  },
+                  "body": [
+                    {
+                      "type": "BoldText",
+                      "props": {
+                        "variant": "number",
+                        "value": "$12 / month",
+                        "subtextVariant": "text",
+                        "size": "sm"
+                      }
+                    },
+                    {
+                      "type": "ListBlock",
+                      "props": {
+                        "items": [
+                          {
+                            "type": "ListItem",
+                            "props": {
+                              "title": "Unlimited projects"
+                            }
+                          },
+                          {
+                            "type": "ListItem",
+                            "props": {
+                              "title": "10 GB storage"
+                            }
+                          }
+                        ],
+                        "variant": "number",
+                        "size": "small"
+                      }
+                    },
+                    {
+                      "type": "TagBlock",
+                      "props": {
+                        "tags": [
+                          "Most popular"
+                        ],
+                        "size": "sm"
+                      }
+                    }
+                  ],
+                  "footer": {
+                    "price": {
+                      "type": "BoldText",
+                      "props": {
+                        "variant": "number",
+                        "value": "$144 / year",
+                        "subtextVariant": "text",
+                        "size": "sm"
+                      }
+                    },
+                    "button": {
+                      "type": "Button",
+                      "props": {
+                        "label": "Start free trial",
+                        "action": {
+                          "actions": [
+                            {
+                              "action": "ToAssistant",
+                              "args": [
+                                "Start Pro trial"
+                              ]
+                            }
+                          ]
+                        },
+                        "variant": "primary"
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "type": "CompositeCardItem",
+                "props": {
+                  "id": "team",
+                  "header": {
+                    "type": "ImageText",
+                    "props": {
+                      "src": "https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=96",
+                      "alt": "Team at a table",
+                      "title": "Team",
+                      "subtitle": "For growing teams",
+                      "bold": true,
+                      "layout": "horizontal"
+                    }
+                  },
+                  "body": [
+                    {
+                      "type": "BoldText",
+                      "props": {
+                        "variant": "number",
+                        "value": "$29 / seat / month",
+                        "subtextVariant": "text",
+                        "size": "sm"
+                      }
+                    },
+                    {
+                      "type": "IconText",
+                      "props": {
+                        "icon": {
+                          "type": "Icon",
+                          "props": {
+                            "name": "users",
+                            "category": "people"
+                          }
+                        },
+                        "iconVariant": "info",
+                        "iconSize": "s",
+                        "title": "Up to 50 seats",
+                        "bold": false,
+                        "layout": "horizontal"
+                      }
+                    },
+                    {
+                      "type": "EntityList",
+                      "props": {
+                        "rows": [
+                          {
+                            "left": "Storage",
+                            "right": "1 TB",
+                            "rightVariant": "number"
+                          },
+                          {
+                            "left": "SSO",
+                            "right": "Included",
+                            "rightVariant": "text"
+                          }
+                        ],
+                        "size": "small"
+                      }
+                    }
+                  ],
+                  "footer": {
+                    "price": {
+                      "type": "MetricIndicatorWithStrikethrough",
+                      "props": {
+                        "value": "$348 / seat / year",
+                        "subtext": "Save 20%",
+                        "previousValue": "$435"
+                      }
+                    }
+                  }
+                }
+              }
+            ],
+            "layout": "grid",
+            "responsive": true
+          }
+        },
+        {
+          "type": "CompositeCardBlock",
+          "props": {
+            "items": [
+              {
+                "type": "CompositeCardItem",
+                "props": {
+                  "id": "cabin",
+                  "header": {
+                    "type": "ImageTextLarge",
+                    "props": {
+                      "src": "https://images.unsplash.com/photo-1449158743715-0a90ebb6d2d8?w=1200",
+                      "alt": "Log cabin by a lake",
+                      "title": "Lakeside cabin, Lake Tahoe",
+                      "subtitle": "Sleeps 6 · hot tub",
+                      "bold": true
+                    }
+                  },
+                  "body": [
+                    {
+                      "type": "Image",
+                      "props": {
+                        "alt": "Cabin interior",
+                        "src": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=800"
+                      }
+                    },
+                    {
+                      "type": "MetricIndicatorInline",
+                      "props": {
+                        "value": "$389 / night",
+                        "subtext": "4.92 ★ · 148 reviews"
+                      }
+                    }
+                  ],
+                  "footer": {
+                    "button": {
+                      "type": "Button",
+                      "props": {
+                        "label": "Reserve",
+                        "action": {
+                          "actions": [
+                            {
+                              "action": "OpenUrl",
+                              "args": [
+                                "https://stays.example.com/tahoe-cabin"
+                              ]
+                            }
+                          ]
+                        },
+                        "variant": "primary"
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "type": "CompositeCardItem",
+                "props": {
+                  "header": {
+                    "type": "Image",
+                    "props": {
+                      "alt": "Glass treehouse in the forest",
+                      "src": "https://images.unsplash.com/photo-1488462237308-ecaa28b729d7?w=800"
+                    }
+                  },
+                  "body": [
+                    {
+                      "type": "Text",
+                      "props": {
+                        "variant": "text",
+                        "value": "Treehouse, Asheville",
+                        "subtextVariant": "text",
+                        "size": "sm"
+                      }
+                    },
+                    {
+                      "type": "MetricIndicatorInline",
+                      "props": {
+                        "value": "$245 / night",
+                        "subtext": "4.88 ★ · 96 reviews"
+                      }
+                    }
+                  ],
+                  "footer": {
+                    "button": {
+                      "type": "Button",
+                      "props": {
+                        "label": "Reserve",
+                        "action": {
+                          "actions": [
+                            {
+                              "action": "OpenUrl",
+                              "args": [
+                                "https://stays.example.com/asheville-treehouse"
+                              ]
+                            }
+                          ]
+                        },
+                        "variant": "primary"
+                      }
+                    }
+                  }
+                }
+              }
+            ],
+            "layout": "grid",
+            "responsive": true
+          }
+        },
+        {
+          "type": "CompositeCardBlock",
+          "props": {
+            "items": [
+              {
+                "type": "CompositeCardItem",
+                "props": {
+                  "id": "signups",
+                  "header": {
+                    "type": "Text",
+                    "props": {
+                      "variant": "text",
+                      "value": "Sign-ups",
+                      "subtext": "Last 6 months",
+                      "subtextVariant": "text",
+                      "size": "sm"
+                    }
+                  },
+                  "body": [
+                    {
+                      "type": "AreaChart",
+                      "props": {
+                        "labels": [
+                          "Jul",
+                          "Aug",
+                          "Sep",
+                          "Oct",
+                          "Nov",
+                          "Dec"
+                        ],
+                        "series": [
+                          {
+                            "type": "Series",
+                            "props": {
+                              "category": "Sign-ups",
+                              "values": [
+                                820,
+                                940,
+                                1105,
+                                1260,
+                                1490,
+                                1720
+                              ]
+                            }
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "type": "BarChart",
+                      "props": {
+                        "labels": [
+                          "Free",
+                          "Pro",
+                          "Team"
+                        ],
+                        "series": [
+                          {
+                            "type": "Series",
+                            "props": {
+                              "category": "Plans",
+                              "values": [
+                                5120,
+                                1840,
+                                375
+                              ]
+                            }
+                          }
+                        ]
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "type": "CompositeCardItem",
+                "props": {
+                  "id": "revenue",
+                  "header": {
+                    "type": "Text",
+                    "props": {
+                      "variant": "text",
+                      "value": "MRR",
+                      "subtext": "Last 6 months",
+                      "subtextVariant": "text",
+                      "size": "sm"
+                    }
+                  },
+                  "body": [
+                    {
+                      "type": "LineChart",
+                      "props": {
+                        "labels": [
+                          "Jul",
+                          "Aug",
+                          "Sep",
+                          "Oct",
+                          "Nov",
+                          "Dec"
+                        ],
+                        "series": [
+                          {
+                            "type": "Series",
+                            "props": {
+                              "category": "MRR ($K)",
+                              "values": [
+                                48.2,
+                                51.9,
+                                55.4,
+                                60.1,
+                                63.8,
+                                69.5
+                              ]
+                            }
+                          }
+                        ]
+                      }
+                    }
+                  ]
+                }
+              }
+            ],
+            "layout": "grid",
+            "responsive": true
+          }
+        }
+      ]
+    }
+  },
+  "errors": [],
+  "errorObjects": [],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": false,
+  "state": {}
+}

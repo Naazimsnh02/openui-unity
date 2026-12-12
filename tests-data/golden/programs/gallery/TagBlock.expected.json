@@ -1,0 +1,85 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "CardHeader",
+          "props": {
+            "title": "Villa Serena, Amalfi Coast",
+            "subtitle": "4 bedrooms · sleeps 8 · from €640 / night"
+          }
+        },
+        {
+          "type": "Card",
+          "props": {
+            "children": [
+              {
+                "type": "InlineHeader",
+                "props": {
+                  "heading": "Amenities",
+                  "description": "Everything included in the nightly rate"
+                }
+              },
+              {
+                "type": "TagBlock",
+                "props": {
+                  "tags": [
+                    "Infinity pool",
+                    "Sea view",
+                    "Air conditioning",
+                    "Wi-Fi 500 Mbps",
+                    "Private chef on request",
+                    "Free parking"
+                  ],
+                  "size": "sm"
+                }
+              },
+              {
+                "type": "InlineHeader",
+                "props": {
+                  "heading": "Nearby",
+                  "description": "Within a 10 minute walk"
+                }
+              },
+              {
+                "type": "TagBlock",
+                "props": {
+                  "tags": [
+                    "Positano beach",
+                    "Ferry to Capri",
+                    "Da Vincenzo trattoria",
+                    "Pharmacy"
+                  ],
+                  "size": "md"
+                }
+              },
+              {
+                "type": "InlineHeader",
+                "props": {
+                  "heading": "Highlights"
+                }
+              },
+              {
+                "type": "TagBlock",
+                "props": {
+                  "tags": [
+                    "Superhost",
+                    "4.97 ★ (212 reviews)"
+                  ],
+                  "size": "lg"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "errors": [],
+  "errorObjects": [],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": false,
+  "state": {}
+}

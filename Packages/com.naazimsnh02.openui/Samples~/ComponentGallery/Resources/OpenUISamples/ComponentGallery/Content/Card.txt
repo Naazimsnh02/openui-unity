@@ -1,0 +1,11 @@
+// Card: every variant (card, sunk, clear), direction, gap, align, justify value and wrap.
+root = Stack([summary, kpis, detail, notes, centered])
+summary = Card([CardHeader("Fleet status · 18 Dec 2024", "Rotterdam depot"), TextContent("142 of 150 trucks on the road; 8 in scheduled maintenance.")], "card", "column", "m", "stretch", "start")
+kpis = Card([k1, k2, k3, k4], "sunk", "row", "l", "center", "between", true)
+k1 = Card([TextContent("On-time", "small"), TextContent("96.2%", "large-heavy")], "clear", "column", "xs", "start", "center")
+k2 = Card([TextContent("Avg. load", "small"), TextContent("18.4 t", "large-heavy")], "clear", "column", "none", "end", "end")
+k3 = Card([TextContent("Fuel", "small"), TextContent("31.7 L/100km", "large-heavy")], "clear", "column", "s", "baseline", "around")
+k4 = Card([TextContent("Incidents", "small"), TextContent("2", "large-heavy")], "clear", "column", "xl", "stretch", "evenly")
+detail = Card([Image("Route map Rotterdam–Antwerp", "https://images.unsplash.com/photo-1524661135-423995f22d0b?w=800"), Stack([TextContent("Route NL-BE-07"), TextContent("Rotterdam → Antwerp · 101 km · 1 h 22 min", "small")])], "card", "row", "2xl", "center", "start", false)
+notes = Card([TextContent("Driver shift handover moved to 06:30 from 6 Jan 2025.")], "clear")
+centered = Card([TextContent("No open alerts", "small-heavy")], "sunk", "column", "m", "center", "center")

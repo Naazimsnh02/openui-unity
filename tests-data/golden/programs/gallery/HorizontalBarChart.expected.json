@@ -1,0 +1,108 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "TextContent",
+          "props": {
+            "text": "Hospital emergency departments · median wait, Nov 2024",
+            "size": "large-heavy"
+          }
+        },
+        {
+          "type": "HorizontalBarChart",
+          "props": {
+            "labels": [
+              "St. Mary's Regional Medical Center",
+              "Lakeside Community Hospital",
+              "University Hospital North Campus",
+              "Riverside General",
+              "Mercy Children's Hospital"
+            ],
+            "series": [
+              {
+                "type": "Series",
+                "props": {
+                  "category": "Median wait (min)",
+                  "values": [
+                    38,
+                    52,
+                    61,
+                    74,
+                    88
+                  ]
+                }
+              }
+            ],
+            "variant": "grouped",
+            "xLabel": "Hospital",
+            "yLabel": "Minutes"
+          }
+        },
+        {
+          "type": "HorizontalBarChart",
+          "props": {
+            "labels": [
+              "St. Mary's Regional Medical Center",
+              "Lakeside Community Hospital",
+              "University Hospital North Campus",
+              "Riverside General",
+              "Mercy Children's Hospital"
+            ],
+            "series": [
+              {
+                "type": "Series",
+                "props": {
+                  "category": "Triage",
+                  "values": [
+                    9,
+                    12,
+                    14,
+                    15,
+                    21
+                  ]
+                }
+              },
+              {
+                "type": "Series",
+                "props": {
+                  "category": "Waiting room",
+                  "values": [
+                    21,
+                    30,
+                    35,
+                    44,
+                    52
+                  ]
+                }
+              },
+              {
+                "type": "Series",
+                "props": {
+                  "category": "Assessment",
+                  "values": [
+                    8,
+                    10,
+                    12,
+                    15,
+                    15
+                  ]
+                }
+              }
+            ],
+            "variant": "stacked",
+            "xLabel": "Hospital",
+            "yLabel": "Minutes"
+          }
+        }
+      ]
+    }
+  },
+  "errors": [],
+  "errorObjects": [],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": false,
+  "state": {}
+}
