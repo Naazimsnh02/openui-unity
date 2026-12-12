@@ -348,7 +348,9 @@
     overflow: hidden;
 }
 
-/* The value keeps its natural width (up to 60% of the card); the label wraps around it instead. */
+/* The value keeps its natural width (60% at most); the label wraps around it at word boundaries. SnippetShell sets
+   the label side's min-width to its icon plus its longest word, so no word is broken ("transpond/er"); when that
+   does not fit beside the value, the label goes to one line with an ellipsis, as in react-ui. */
 .oui-snippet-card__rhs {
     flex-shrink: 0;
     max-width: 60%;
@@ -359,6 +361,13 @@
 
 .oui-snippet-card__rhs .oui-tb {
     align-items: flex-end;
+    max-width: 100%;
+}
+
+.oui-snippet-card__lhs .oui-snippet-card__label--clip {
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    overflow: hidden;
 }
 
 .oui-snippet-card__rhs .oui-tb__primary,

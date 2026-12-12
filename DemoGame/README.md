@@ -98,3 +98,11 @@ The script runs the editor in batch mode with a graphics device (`-force-d3d11`)
 `NeonOutpost.Editor.DemoCapture.Run`, which enters Play mode with `Time.captureFramerate = 60`. The camera and the HUD
 panel render into RenderTextures that are composited and written as 1920x1080 PNGs, so every frame is the same on
 every run. ffmpeg then encodes H.264 (CRF 18, yuv420p, 60 fps). `Recordings/` is git-ignored.
+
+On Windows, URP's package cache can push paths past 260 characters when the project sits deep in a folder tree
+(a git worktree, for example), and the import fails with `DirectoryNotFoundException`. Record through a short
+junction to the repository root instead, e.g. `mklink /J C:\ou <repo>` and run `C:\ou\DemoGame\Tools\record-video.ps1`.
+
+`demo.mp4` is the silent cut. The director holds each beat long enough for one voiceover line and writes the times
+it places them on (`title`, `briefing`, `validate`, `launch`, `shield`, `themes`, `end`, ...) to
+`Recordings/markers.json`; the narrated `demo-final.mp4` is mixed from those markers outside the project.

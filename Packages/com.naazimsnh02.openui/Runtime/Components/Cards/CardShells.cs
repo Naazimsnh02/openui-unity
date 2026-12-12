@@ -128,6 +128,8 @@ namespace OpenUI.Components
             _lhs = ComponentKit.Box("oui-snippet-card__lhs", Card);
             _rhs = ComponentKit.Box("oui-snippet-card__rhs", Card);
             Chevron(Card);
+            _lhs.RegisterCallback<GeometryChangedEvent>(_ => FitLabelWords());
+            Card.RegisterCallback<GeometryChangedEvent>(_ => FitLabelWords());
         }
 
         public override string ItemType => "SnippetCardItem";
@@ -142,6 +144,71 @@ namespace OpenUI.Components
             _hasRhs = rhs != null;
             ctx.RenderChildren(_rhs, rhs);
             ComponentKit.Show(_rhs, rhs != null);
+            _lhs.schedule.Execute(FitLabelWords); // after styles resolve; streamed text can grow a longer word
+        }
+
+        internal const string ClipClass = "oui-snippet-card__label--clip";
+
+        /// <summary>
+        /// UI Toolkit breaks a word that is wider than its label ("transpond/er"), where CSS would not. Like react-ui,
+        /// the value comes first: it keeps its natural width (up to 60% of the card). The label then wraps at word
+        /// boundaries when its longest word fits beside the value (the label side gets that as its min-width);
+        /// when it does not, the label falls back to react-ui's single line with an ellipsis instead of a broken word.
+        /// </summary>
+        internal void FitLabelWords()
+        {
+            if (_lhs.panel == null) return;
+            var origin = _lhs.worldBound;
+            float card = Card.contentRect.width;
+            if (float.IsNaN(origin.x) || float.IsNaN(card) || card <= 0f) return;
+
+            float value = 0f;
+            if (_hasRhs)
+            {
+                foreach (var label in _rhs.Query<Label>().Build())
+                {
+                    if (string.IsNullOrEmpty(label.text) || label.resolvedStyle.display == DisplayStyle.None) continue;
+                    var size = label.MeasureTextSize(label.text, 0, VisualElement.MeasureMode.Undefined, 0, VisualElement.MeasureMode.Undefined);
+                    if (!float.IsNaN(size.x)) value = Mathf.Max(value, size.x + label.resolvedStyle.paddingLeft + label.resolvedStyle.paddingRight);
+                }
+                value = Mathf.Ceil(Mathf.Min(value + 1f + _rhs.resolvedStyle.paddingLeft + _rhs.resolvedStyle.paddingRight, card * 0.6f));
+                value += _rhs.resolvedStyle.marginLeft;
+            }
+            float room = Mathf.Floor(card - value);
+
+            float need = 0f;
+            foreach (var label in _lhs.Query<Label>().Build())
+            {
+                if (string.IsNullOrEmpty(label.text) || label.resolvedStyle.display == DisplayStyle.None) continue;
+                float word = LongestWordWidth(label);
+                float left = label.worldBound.xMin - origin.xMin;
+                if (word <= 0f || float.IsNaN(left)) continue;
+                float labelNeed = Mathf.Ceil(left + word + label.resolvedStyle.paddingRight + 1f +
+                                             _lhs.resolvedStyle.paddingRight + _lhs.resolvedStyle.borderRightWidth);
+                bool clip = labelNeed > room;
+                if (label.ClassListContains(ClipClass) != clip) label.EnableInClassList(ClipClass, clip);
+                if (!clip) need = Mathf.Max(need, labelNeed);
+            }
+            SetPixels(_lhs.style.minWidth, v => _lhs.style.minWidth = v, need);
+            if (_hasRhs) SetPixels(_rhs.style.maxWidth, v => _rhs.style.maxWidth = v, Mathf.Max(0f, Mathf.Floor(Mathf.Min(card * 0.6f, card - need - _rhs.resolvedStyle.marginLeft))));
+        }
+
+        private static void SetPixels(StyleLength current, Action<StyleLength> set, float px)
+        {
+            if (current.keyword == StyleKeyword.Undefined && current.value.unit == LengthUnit.Pixel &&
+                Mathf.Abs(current.value.value - px) < 0.5f) return;
+            set(px);
+        }
+
+        private static float LongestWordWidth(Label label)
+        {
+            float max = 0f;
+            foreach (var word in label.text.Split((char[])null, StringSplitOptions.RemoveEmptyEntries))
+            {
+                var size = label.MeasureTextSize(word, 0, VisualElement.MeasureMode.Undefined, 0, VisualElement.MeasureMode.Undefined);
+                if (!float.IsNaN(size.x)) max = Mathf.Max(max, size.x);
+            }
+            return max;
         }
 
         public override void Release(RenderContext ctx)

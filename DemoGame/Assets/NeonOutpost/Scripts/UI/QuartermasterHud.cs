@@ -160,22 +160,25 @@ namespace NeonOutpost
             Montage = new GalleryMontage(components);
             Add(Montage);
 
-            // Title and end cards.
+            // Title and end cards: a vignette over the whole frame plus a dark scrim panel behind the text, so every
+            // line stays readable over the bright 3D scene.
             _titleCard = UiKit.Box("card", this);
-            UiKit.Box("card-shade", _titleCard);
-            UiKit.Text("A GENERATIVE-UI GAME DEMO", "card-kicker", _titleCard);
-            UiKit.Text("NEON OUTPOST", "card-title", _titleCard);
-            UiKit.Box("card-rule", _titleCard);
-            UiKit.Text("An AI quartermaster answers in OpenUI Lang. Unity renders every token as native UI Toolkit, on your HUD and on screens in the world.", "card-sub", _titleCard);
-            UiKit.Text("Real claude-opus-5-5 answers, recorded once and replayed chunk by chunk on the game clock (" + OutpostGame.DirectorReplaySpeed.ToString("0.0#") + "× speed)", "card-small", _titleCard);
+            CardBackdrop(_titleCard);
+            var title = UiKit.Box("card-panel", _titleCard);
+            UiKit.Text("A GENERATIVE-UI GAME DEMO", "card-kicker", title);
+            UiKit.Text("NEON OUTPOST", "card-title", title);
+            UiKit.Box("card-rule", title);
+            UiKit.Text("An AI quartermaster answers in OpenUI Lang. Unity renders every token as native UI Toolkit, on your HUD and on screens in the world.", "card-sub", title);
+            UiKit.Text("Real claude-opus-5-5 answers, recorded once and replayed chunk by chunk on the game clock (" + OutpostGame.DirectorReplaySpeed.ToString("0.0#") + "× speed)", "card-small", title);
 
             _endCard = UiKit.Box("card", this);
-            UiKit.Box("card-shade", _endCard);
-            UiKit.Text("OpenUI for Unity", "card-end-title", _endCard);
-            UiKit.Box("card-rule", _endCard);
-            UiKit.Text("native UI Toolkit renderer  ·  82 / 82 components  ·  streaming, forms, charts, tools", "card-end-line", _endCard);
-            UiKit.Text("github.com/Naazimsnh02/openui-unity", "card-end-url", _endCard);
-            UiKit.Text("OpenUI for Unity · native UI Toolkit renderer · github.com/Naazimsnh02/openui-unity", "card-small", _endCard);
+            CardBackdrop(_endCard);
+            var end = UiKit.Box("card-panel", _endCard);
+            UiKit.Text("OpenUI for Unity", "card-end-title", end);
+            UiKit.Box("card-rule", end);
+            UiKit.Text("Native UI Toolkit renderer  ·  82 / 82 components  ·  streaming, forms, charts, tools", "card-end-line", end);
+            UiKit.Text("github.com/Naazimsnh02/openui-unity", "card-end-url", end);
+            UiKit.Text("Open source (MIT)  ·  install with the Unity Package Manager from the git URL", "card-small", end);
 
             _pointer = new Pointer();
             Add(_pointer);
@@ -189,6 +192,32 @@ namespace NeonOutpost
                 blink++;
                 _commsCaret.style.opacity = blink % 2 == 0 ? 1f : 0f;
             }).Every(450);
+        }
+
+        private static Texture2D _vignette;
+
+        /// <summary>Full-frame shade with a radial vignette (darkest at the center, where the text sits).</summary>
+        private static void CardBackdrop(VisualElement card)
+        {
+            UiKit.Box("card-shade", card);
+            if (_vignette == null)
+            {
+                const int w = 128, h = 72;
+                _vignette = new Texture2D(w, h, TextureFormat.RGBA32, false) { wrapMode = TextureWrapMode.Clamp, name = "Card vignette" };
+                var px = new Color32[w * h];
+                for (int y = 0; y < h; y++)
+                for (int x = 0; x < w; x++)
+                {
+                    float dx = (x + 0.5f) / w * 2f - 1f, dy = (y + 0.5f) / h * 2f - 1f;
+                    float d = Mathf.Sqrt(dx * dx * 0.8f + dy * dy * 1.4f);
+                    float a = Mathf.Lerp(0.72f, 0.25f, Mathf.SmoothStep(0f, 1f, d / 1.25f));
+                    px[y * w + x] = new Color32(1, 3, 10, (byte)(a * 255f));
+                }
+                _vignette.SetPixels32(px);
+                _vignette.Apply(false, true);
+            }
+            var v = UiKit.Box("card-vignette", card);
+            v.style.backgroundImage = _vignette;
         }
 
         // ── Chrome ─────────────────────────────────────────────────────────────────────
