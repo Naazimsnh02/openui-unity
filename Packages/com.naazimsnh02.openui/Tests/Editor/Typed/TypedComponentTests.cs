@@ -108,7 +108,7 @@ namespace OpenUI.UIToolkit.Tests
         [Test]
         public void StandardPromptMatchesReactUi()
         {
-            var expected = UnityEngine.Resources.Load<UnityEngine.TextAsset>("OpenUI/standard.prompt").text;
+            var expected = UnityEngine.Resources.Load<UnityEngine.TextAsset>("OpenUI/standard.prompt").text.Replace("\r\n", "\n");
             Assert.That(StandardLibrary.SystemPrompt(), Is.EqualTo(expected));
             Assert.That(ReferenceEquals(StandardLibrary.Create(), StandardLibrary.Create()), Is.True);
         }
